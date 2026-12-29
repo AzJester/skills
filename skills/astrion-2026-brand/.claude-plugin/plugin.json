@@ -1,0 +1,9 @@
+{
+  "name": "astrion-2026-brand",
+  "version": "0.1.0",
+  "description": "Astrion 2026 brand system for Claude: palette, type, wordmark, voice, the Astrion Edge PowerPoint template, Word and HTML builders, brand imagery and a brand checker. Built from Astrion Brand Kit v1.0 (2026-10-01).",
+  "author": {
+    "name": "Shane Turner"
+  },
+  "keywords": ["astrion", "brand", "branding", "design system", "powerpoint", "docx", "html"]
+}

@@ -1,0 +1,146 @@
+/* Astrion 2026 brand tokens: the full web system.
+   Palette: brand kit v1.0 (2026-10-01), identical to the astrion.us stylesheet.
+   Component styles (display, label, flare button, seam): copied from the astrion.us stylesheet.
+   Three surfaces (from the kit's presentation guide): cinematic dark (Void plus imagery),
+   operational dark (Void or Carbon, the default here), signal light (class="surface-light"),
+   used for data, tables and print.
+
+   Fonts: the @font-face rules point at ../fonts/web/. To make a single self-contained
+   HTML file, run scripts/embed_fonts.py, which swaps these URLs for data URIs. */
+
+@font-face { font-family: "Archivo"; font-style: normal; font-display: swap;
+  font-weight: 100 900; font-stretch: 62% 125%;
+  src: url("../fonts/web/Archivo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Archivo"; font-style: normal; font-display: swap;
+  font-weight: 100 900; font-stretch: 62% 125%;
+  src: url("../fonts/web/Archivo-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Space Grotesk"; font-style: normal; font-display: swap; font-weight: 300 700;
+  src: url("../fonts/web/SpaceGrotesk-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Space Grotesk"; font-style: normal; font-display: swap; font-weight: 300 700;
+  src: url("../fonts/web/SpaceGrotesk-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-display: swap; font-weight: 100 800;
+  src: url("../fonts/web/JetBrainsMono-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-display: swap; font-weight: 100 800;
+  src: url("../fonts/web/JetBrainsMono-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+:root {
+  /* Named palette (site names) */
+  --color-void:     #050607;  /* oklch(12.1% .0039 245.47)  page background */
+  --color-carbon:   #0B0D10;  /* oklch(15.82% .0072 258.37) cards, alternate sections, button fill */
+  --color-gunmetal: #171B22;  /* oklch(22.12% .015 261.62)  raised surfaces, muted fills */
+  --color-steel:    #8A8F99;  /* oklch(64.91% .016 264.46)  labels, metadata, secondary text on dark */
+  --color-bone:     #EEEDE7;  /* oklch(94.52% .0081 98.88)  primary text on dark, light surface */
+  --color-ion:      #23CEF0;  /* oklch(78.56% .1345 216.5)  the single accent: glow, seams, focus */
+  --color-flare:    #E2FDFF;  /* oklch(97.57% .0288 205.5)  hover text, hottest point of a glow */
+  --color-alert:    #FF777B;  /* risk / error text on dark (site uses #ff777b); not a kit colour, use sparingly */
+  --color-signal-light: #F3F4F1; /* kit template's light surface for data and print */
+  --color-ink:      #111418;  /* kit template's text colour on light surfaces */
+  --color-ion-tint: #E6F8FA;  /* kit template's highlighted table row on light */
+
+  /* Semantic roles (dark surface) */
+  --background: var(--color-void);
+  --foreground: var(--color-bone);
+  --card: var(--color-carbon);
+  --muted: var(--color-gunmetal);
+  --muted-foreground: var(--color-steel);
+  --primary: var(--color-ion);
+  --primary-foreground: var(--color-void);
+  --ring: var(--color-ion);
+  --border: rgb(238 237 231 / .10);       /* bone at 10% */
+  --border-strong: rgb(238 237 231 / .45); /* bone at 45%: button outline */
+  --text-body: rgb(238 237 231 / .70);     /* bone at 70%: paragraph copy */
+  --text-nav: rgb(238 237 231 / .75);      /* bone at 75%: footer and nav links */
+
+  /* Type */
+  --font-display: "Archivo", "Arial Narrow", sans-serif;
+  --font-sans: "Archivo", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-wordmark: "Space Grotesk", "Archivo", system-ui, sans-serif;
+  --radius: .625rem;     /* cards */
+  --radius-button: 4px;  /* buttons */
+  --ease-out-expo: cubic-bezier(.16, 1, .3, 1);
+}
+
+.surface-light, [data-surface="light"] {
+  --background: var(--color-signal-light);
+  --foreground: var(--color-ink);
+  --card: #FFFFFF;
+  --muted-foreground: rgb(17 20 24 / .70); /* ink at 70%; Steel and Ion both fail as text on light */
+  --border: rgb(17 20 24 / .12);
+  --text-body: rgb(17 20 24 / .72);
+  background: var(--background);
+  color: var(--foreground);
+}
+
+html { background: var(--background); }
+body { margin: 0; background: var(--background); color: var(--foreground);
+  font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+::selection { background: rgb(35 206 240 / .45); color: var(--color-flare); }
+
+/* Type classes, copied from the site */
+.wordmark { font-family: var(--font-wordmark); font-weight: 400; letter-spacing: .32em; text-transform: uppercase; }
+.display { font-family: var(--font-display); font-weight: 800; font-stretch: 78%; text-transform: uppercase; letter-spacing: -.01em; line-height: .92; }
+.editorial { font-family: var(--font-display); font-weight: 600; font-stretch: 96%; letter-spacing: -.005em; line-height: 1.15; }
+.label-mono { font-family: var(--font-mono); font-size: .6875rem; letter-spacing: .22em; text-transform: uppercase; color: var(--color-steel); }
+.surface-light .label-mono, [data-surface="light"] .label-mono { color: rgb(17 20 24 / .70); }
+.body-copy { font-size: 1rem; line-height: 1.625; color: var(--text-body); max-width: 46ch; }
+.nav-mono { font-family: var(--font-mono); font-size: 12px; letter-spacing: .24em; text-transform: uppercase; }
+
+/* Primary button: outlined carbon glass with an ion "flare" under-glow */
+.flare-cta { position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center;
+  padding: 1rem 2rem; border: 1px solid var(--border-strong); border-radius: var(--radius-button);
+  background: rgb(11 13 16 / .60); backdrop-filter: blur(8px); color: var(--color-bone);
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: .24em; text-transform: uppercase; text-decoration: none;
+  transition: border-color .5s, background-color .5s; }
+.flare-cta:hover { border-color: rgb(238 237 231 / .80); background: rgb(11 13 16 / .90); }
+.flare-cta::after { content: ""; position: absolute; left: 12%; right: 12%; bottom: -1px; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-flare), var(--color-ion), transparent);
+  box-shadow: 0 0 22px 3px rgb(35 206 240 / .55); opacity: .75; transition: opacity .5s; }
+.flare-cta:hover::after { opacity: 1; }
+
+/* Secondary link: mono caps with a bone underline and an arrow */
+.link-arrow { display: inline-flex; gap: .5rem; align-items: center; padding-bottom: .25rem;
+  border-bottom: 1px solid rgb(238 237 231 / .40); color: var(--foreground); text-decoration: none;
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: .24em; text-transform: uppercase; }
+.surface-light .link-arrow, [data-surface="light"] .link-arrow { border-bottom-color: rgb(17 20 24 / .40); }
+
+/* The seam: the brand's one graphic device, a horizontal ion line that fades at both ends */
+.seam-line { height: 1px; background: linear-gradient(90deg, transparent, rgb(35 206 240 / .85), transparent); }
+
+/* Animated SVG seams and nodes (set --seam-len to the path length) */
+@keyframes seam-draw { from { stroke-dashoffset: var(--seam-len, 900); } to { stroke-dashoffset: 0; } }
+@keyframes seam-flow { to { stroke-dashoffset: -240px; } }
+@keyframes node-pulse { 0%, 100% { opacity: .35; } 50% { opacity: .9; } }
+.seam-draw { stroke-dasharray: var(--seam-len, 900); stroke-dashoffset: var(--seam-len, 900);
+  animation: seam-draw 2.4s var(--ease-out-expo) forwards; animation-delay: var(--seam-delay, 0s); }
+.seam-flow { stroke-dasharray: 5 16; animation: seam-flow 4s linear infinite; }
+.node-pulse { animation: node-pulse 4.5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .seam-draw, .seam-flow, .node-pulse { animation: none; stroke-dashoffset: 0; }
+  * { scroll-behavior: auto !important; }
+}
+
+/* Tables (from the site's contract pages) */
+.brand-table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.5; border-top: 1px solid rgb(238 237 231 / .15); }
+.brand-table th { text-align: left; font-family: var(--font-mono); font-size: 10px; font-weight: 400; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--color-steel); }
+.brand-table th, .brand-table td { padding: .75rem 1rem .75rem 0; border-bottom: 1px solid rgb(238 237 231 / .10); vertical-align: top; }
+.surface-light .brand-table, [data-surface="light"] .brand-table { border-top-color: var(--color-ion); border-top-width: 2px; }
+.surface-light .brand-table th, [data-surface="light"] .brand-table th { color: rgb(17 20 24 / .70); }
+.surface-light .brand-table th, .surface-light .brand-table td,
+[data-surface="light"] .brand-table th, [data-surface="light"] .brand-table td { border-bottom-color: rgb(17 20 24 / .12); }
+.brand-table tr.is-signal td { background: rgb(35 206 240 / .10); }
+.surface-light .brand-table tr.is-signal td, [data-surface="light"] .brand-table tr.is-signal td { background: var(--color-ion-tint); }
+.brand-table tr.is-signal td:first-child { box-shadow: inset 3px 0 0 var(--color-ion); padding-left: .85rem; }
+
+/* Prose */
+.brand-prose ul { list-style: square; padding-left: 1.1rem; }
+.brand-prose li::marker { color: var(--color-ion); }
+.brand-prose a { color: inherit; text-decoration: underline; text-decoration-color: rgb(35 206 240 / .70); text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--color-ion); outline-offset: 2px; }

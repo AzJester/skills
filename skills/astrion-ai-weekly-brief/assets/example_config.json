@@ -1,0 +1,57 @@
+{
+  "date": "01 May 2026",
+  "headline": "From Theoretical AI to Combat-Resilient Edge Autonomy",
+  "bluf": "The operational picture this week shifts from theoretical AI integration toward deployment of hardened, autonomous maritime logistics under Replicator. DoD is accelerating procurement through updated CDAO frameworks, and contractors face an immediate mandate to secure the tactical edge against novel prompt injection and hardware-level interference. Winning requires moving past general AI capability to combat-resilient intelligence that holds integrity under electronic warfare.",
+
+  "section1_cards": [
+    {
+      "eyebrow": "Program Acceleration",
+      "title": "Maritime Autonomy Acceleration",
+      "body": "Recent emphasis on Replicator 2 signals a shift toward autonomous surface vessels built to sustain distributed maritime operations in contested near-peer environments. Expect rapid down-select pressure on platforms that prove logistics resilience at scale.",
+      "accent": "refraction"
+    },
+    {
+      "eyebrow": "CDAO Procurement Shift",
+      "title": "Tactical Edge LLMs",
+      "body": "New CDAO procurement guidelines push small, optimized language models for real-time mission planning on handheld devices, cutting reliance on high-bandwidth cloud connectivity. Compression, quantization, and on-device inference become RFP-relevant capabilities.",
+      "accent": "force"
+    }
+  ],
+
+  "section2_cards": [
+    {
+      "eyebrow": "Emerging Threat",
+      "title": "Data Link Injection",
+      "body": "Indirect prompt injection delivered through tactical data packets can bypass traditional firewalls and manipulate decision-making logic inside autonomous drone swarms. Trust boundaries between sensor feeds and inference layers are now an attack surface.",
+      "accent": "twilight",
+      "severity": "HIGH"
+    },
+    {
+      "eyebrow": "Hardware Vulnerability",
+      "title": "Bit-Flip Attacks on Edge AI",
+      "body": "Research surfaced this week shows low-power chips used for edge AI are increasingly susceptible to environmental and intentional bit-flip attacks. Result: catastrophic loss of target identification reliability under thermal, radiation, or directed interference.",
+      "accent": "supernova",
+      "severity": "ELEVATED"
+    }
+  ],
+
+  "section3_actions": [
+    {
+      "title": "Integrity-First R&D",
+      "body": "Move from accurate models to defensible ones. Build hardware-level verification and adversarial robustness training into the standard development lifecycle, not as a post-hoc audit step."
+    },
+    {
+      "title": "JADC2 Interoperability",
+      "body": "Prioritize open-architecture AI frameworks that enable cross-branch data sharing. Systems that fail CDAO interoperability standards will lose relevance regardless of standalone performance."
+    },
+    {
+      "title": "Aggressive Red-Teaming",
+      "body": "Acquire AI red-team specialists who stress-test natural language interfaces inside command and control systems before final procurement. Pre-acceptance failure is cheap. Post-fielding failure is not."
+    }
+  ],
+
+  "so_what": {
+    "statement": "Defensible beats accurate.",
+    "body": "Capture and proposal teams should reframe AI value propositions around survivability under contested conditions. Past performance demonstrating adversarial robustness, hardware integrity validation, and CDAO-aligned open architecture wins faster than benchmark accuracy claims. Realign T&E investment toward red-team capacity and bit-flip resilience testing now, before RFPs make it explicit."
+  }
+}

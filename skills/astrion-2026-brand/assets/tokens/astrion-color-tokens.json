@@ -1,0 +1,81 @@
+{
+  "name": "Astrion current website palette",
+  "source": "src/styles.css",
+  "version": "1.0",
+  "date": "2026-10-01",
+  "colors": {
+    "void": {
+      "oklch": "oklch(0.121 0.0039 245.47)",
+      "hex": "#050607",
+      "rgb": {
+        "r": 5,
+        "g": 6,
+        "b": 7
+      }
+    },
+    "carbon": {
+      "oklch": "oklch(0.1582 0.0072 258.37)",
+      "hex": "#0B0D10",
+      "rgb": {
+        "r": 11,
+        "g": 13,
+        "b": 16
+      }
+    },
+    "gunmetal": {
+      "oklch": "oklch(0.2212 0.015 261.62)",
+      "hex": "#171B22",
+      "rgb": {
+        "r": 23,
+        "g": 27,
+        "b": 34
+      }
+    },
+    "bone": {
+      "oklch": "oklch(0.9452 0.0081 98.88)",
+      "hex": "#EEEDE7",
+      "rgb": {
+        "r": 238,
+        "g": 237,
+        "b": 231
+      }
+    },
+    "steel": {
+      "oklch": "oklch(0.6491 0.016 264.46)",
+      "hex": "#8A8F99",
+      "rgb": {
+        "r": 138,
+        "g": 143,
+        "b": 153
+      }
+    },
+    "ion": {
+      "oklch": "oklch(0.7856 0.1345 216.5)",
+      "hex": "#23CEF0",
+      "rgb": {
+        "r": 35,
+        "g": 206,
+        "b": 240
+      }
+    },
+    "flare": {
+      "oklch": "oklch(0.9757 0.0288 205.5)",
+      "hex": "#E2FDFF",
+      "rgb": {
+        "r": 226,
+        "g": 253,
+        "b": 255
+      }
+    }
+  },
+  "typography": {
+    "displayAndBody": "Archivo",
+    "digitalWordmark": {
+      "family": "Space Grotesk",
+      "weight": 400,
+      "letterSpacing": "0.32em",
+      "case": "uppercase"
+    },
+    "utility": "JetBrains Mono"
+  }
+}

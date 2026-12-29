@@ -1,0 +1,7 @@
+ASTRION TYPOGRAPHY
+
+Archivo — display and body copy.
+Space Grotesk — digital web wordmark only: weight 400, uppercase, letter-spacing 0.32em.
+JetBrains Mono — utility labels and metadata.
+
+For PowerPoint and general office use, install each family’s Regular and Bold static TTF files through your operating system font manager, then restart the application. Variable TTFs are also included for modern design applications. The static files are exact instances generated from the included official Google Fonts variable sources under the same SIL OFL license. Use each family’s bundled @font-face CSS beside its WOFF2 files for web projects. Keep the supplied OFL license with redistributed font files. The outlined SVG is font-independent.
