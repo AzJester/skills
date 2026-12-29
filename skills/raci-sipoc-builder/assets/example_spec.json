@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "Vendor onboarding",
+    "owner": "Procurement Ops",
+    "date": "2026-07-07"
+  },
+  "sipoc": {
+    "process_name": "Vendor onboarding",
+    "start": "Signed contract received",
+    "end": "Vendor active in ERP and able to invoice",
+    "suppliers": ["Sales", "Vendor", "Legal"],
+    "inputs": ["Signed contract", "W-9 / tax forms", "Bank details"],
+    "process": ["Intake request", "Validate documents", "Risk & compliance check", "Create vendor record", "Activate in ERP"],
+    "outputs": ["Active vendor record", "Payment terms set"],
+    "customers": ["Accounts Payable", "Requesting business unit"]
+  },
+  "raci": {
+    "variant": "raci",
+    "overload_threshold": 0.6,
+    "roles": ["Procurement", "Finance", "Legal", "IT", "Business Unit"],
+    "activities": [
+      {"name": "Intake request", "priority": "High",
+       "assignments": {"Procurement": "A,R", "Business Unit": "C", "Finance": "I"}},
+      {"name": "Validate documents", "priority": "Medium",
+       "assignments": {"Procurement": "R", "Finance": "A", "Legal": "C"}},
+      {"name": "Risk & compliance check", "priority": "High",
+       "assignments": {"Legal": "A,R", "Procurement": "C", "Finance": "I"}},
+      {"name": "Create vendor record", "priority": "Medium",
+       "assignments": {"Finance": "A", "IT": "R", "Procurement": "I"}},
+      {"name": "Activate in ERP", "priority": "High",
+       "assignments": {"IT": "A,R", "Finance": "C", "Business Unit": "I"}}
+    ]
+  }
+}

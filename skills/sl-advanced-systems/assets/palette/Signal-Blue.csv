@@ -1,0 +1,12 @@
+Name,Role,HEX,Red,Green,Blue,Cyan %,Magenta %,Yellow %,Black %,Reference print profile
+Porcelain,Page,#F7F9FD,247,249,253,2,2,0,0,Artifex CMYK SWOP
+Midnight,Text,#102541,16,37,65,96,83,46,51,Artifex CMYK SWOP
+Cobalt,Accent,#174ED1,23,78,209,86,73,0,0,Artifex CMYK SWOP
+Steel,Secondary text,#415873,65,88,115,79,62,37,18,Artifex CMYK SWOP
+Ice,Tint,#DDEAFF,221,234,255,11,4,0,0,Artifex CMYK SWOP
+White,Surface,#FFFFFF,255,255,255,0,0,0,0,Artifex CMYK SWOP
+Storm,Control edge,#6F84A0,111,132,160,61,43,25,2,Artifex CMYK SWOP
+Mist,Divider,#CFDBEA,207,219,234,16,9,3,0,Artifex CMYK SWOP
+Clay,Caution,#A43817,164,56,23,24,89,100,18,Artifex CMYK SWOP
+Deep teal,Second series,#075D66,7,93,102,90,49,50,24,Artifex CMYK SWOP
+Sky,Artwork,#5C9DFF,92,157,255,58,34,0,0,Artifex CMYK SWOP

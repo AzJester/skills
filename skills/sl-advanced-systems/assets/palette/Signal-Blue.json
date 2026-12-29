@@ -1,0 +1,53 @@
+{
+  "brand": "S&L Advanced Systems",
+  "name": "Signal Blue",
+  "version": "5.0",
+  "colors": {
+    "porcelain": "#F7F9FD",
+    "midnight": "#102541",
+    "cobalt": "#174ED1",
+    "steel": "#415873",
+    "ice": "#DDEAFF",
+    "white": "#FFFFFF",
+    "storm": "#6F84A0",
+    "mist": "#CFDBEA",
+    "clay": "#A43817",
+    "deep-teal": "#075D66",
+    "sky": "#5C9DFF"
+  },
+  "light": {
+    "page": "#F7F9FD",
+    "ink": "#102541",
+    "accent": "#174ED1",
+    "muted": "#415873",
+    "tint": "#DDEAFF",
+    "surface": "#FFFFFF",
+    "edge": "#6F84A0",
+    "line": "#CFDBEA",
+    "warning": "#A43817",
+    "series": "#075D66",
+    "bright": "#5C9DFF"
+  },
+  "dark": {
+    "page": "#102541",
+    "ink": "#F7F9FD",
+    "accent": "#5C9DFF",
+    "muted": "#CFDBEA",
+    "surface": "#182F50",
+    "edge": "#9DB3D0",
+    "line": "#415873",
+    "tint": "#213F69",
+    "warning": "#FFC09E",
+    "series": "#88DCD8",
+    "bright": "#5C9DFF"
+  },
+  "type": {
+    "headings": "Manrope",
+    "reading": "Inter",
+    "labels": "DM Mono",
+    "articleSizePx": 19,
+    "articleLineHeight": 1.7,
+    "maxWidth": "64ch"
+  },
+  "messaging": "Brand-Messaging.json"
+}

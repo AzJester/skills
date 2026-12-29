@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "Shift to a Data-Driven Decision Culture",
+    "author": "Shane Turner",
+    "date": "2026-07-07"
+  },
+  "change": {
+    "from": "Decisions are made by gut feel and seniority, with data pulled in afterward to justify the call",
+    "to": "Decisions are made from shared data and evidence first, with judgment applied on top of it"
+  },
+  "levers": {
+    "role_modeling": {
+      "score": 3,
+      "interventions": [
+        "Senior leaders open every planning review by walking through the metrics before the narrative",
+        "Publish two short case studies per quarter where a data point changed a leader's prior decision",
+        "Leadership team commits, in writing, to citing a data source for every major call they make in public forums"
+      ],
+      "owner": "VP Operations",
+      "notes": "A few leaders already do this informally and well. It is not yet consistent across the leadership team, so most staff still see mixed signals depending on which meeting they are in."
+    },
+    "understanding_conviction": {
+      "score": 3,
+      "interventions": [
+        "Run a roadshow explaining why the shift matters and what changes day to day for each team",
+        "Share before-and-after examples showing a better outcome from a data-led call versus the old way",
+        "Open forum each month where skeptics can raise concerns and get a direct answer from leadership, not a deflection"
+      ],
+      "owner": "Head of Strategy",
+      "notes": "Understanding is reasonable among managers. Conviction is weaker on the front line, where this is currently seen as extra reporting rather than a better way to decide."
+    },
+    "reinforcement": {
+      "score": 2,
+      "interventions": [
+        "Add a required data-source field to the decision memo template so a call cannot be submitted without it",
+        "Tie a portion of quarterly team recognition to demonstrated use of data in a real decision, not just dashboard views",
+        "Retire the legacy status report that still rewards speed of decision over quality of evidence"
+      ],
+      "owner": "COO",
+      "notes": "This is the weak link. No formal mechanism currently rewards the new behavior. Performance reviews, incentive design, and the standard templates still reward speed and seniority over evidence, which actively works against the other three levers."
+    },
+    "skills": {
+      "score": 3,
+      "interventions": [
+        "Run a two-day data literacy workshop for all people managers this quarter",
+        "Pair each team with an analyst for its first two quarters of data-led decisions",
+        "Build a self-serve dashboard so teams are not blocked waiting on a report to make a routine call"
+      ],
+      "owner": "Head of Analytics",
+      "notes": "Most managers can read a dashboard. Fewer can interpret it critically or know which question to ask next. Plan to close this over the next two quarters with pairing and practice, not a single training session."
+    }
+  }
+}

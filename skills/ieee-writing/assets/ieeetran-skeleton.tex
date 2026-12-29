@@ -1,0 +1,136 @@
+% IEEEtran skeleton. Starting point only.
+% For a real submission, download the venue's own template from the IEEE
+% Author Center, which may carry publication-specific options and a
+% copyright notice block.
+%
+% Switch the class option to match the venue:
+%   [conference]  conference paper, no biographies
+%   [journal]     Transactions, with biographies and first-page footnote
+%   [letter]      Letters
+% Add [draftcls,onecolumn] for a wide double-spaced review copy.
+
+\documentclass[conference]{IEEEtran}
+
+% Safe, commonly needed packages.
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{algorithmic}
+\usepackage{cite}
+\usepackage{url}
+\usepackage{balance}   % \balance before the bibliography evens the last page
+
+% Do NOT load geometry, setspace, titlesec or fancyhdr. They fight IEEEtran
+% and produce a document that looks close to correct and is not.
+
+\begin{document}
+
+\title{Concise Specific Title Under Twelve Words}
+
+% Conference author block. For [journal], move affiliations into the
+% \thanks{} footnote instead.
+\author{
+\IEEEauthorblockN{First A. Author\IEEEauthorrefmark{1}, Second B. Author\IEEEauthorrefmark{2}}
+\IEEEauthorblockA{\IEEEauthorrefmark{1}Department, Institution, City, State, Country \\
+Email: first.author@example.org}
+\IEEEauthorblockA{\IEEEauthorrefmark{2}Department, Institution, City, Country}
+}
+
+% For double-blind submission, comment out the \author block above and use:
+% \author{Anonymous Submission}
+
+\maketitle
+
+\begin{abstract}
+One paragraph, 150 to 250 words. No citations, no equations, no undefined
+acronyms. One sentence of context, one of the gap, two or three on what was
+done, two on the quantified result, one on the implication. Report numbers.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Alphabetized, comma separated, sentence capitalized, five to eight terms.
+\end{IEEEkeywords}
+
+\section{Introduction}
+State the problem, why it matters, what is missing in prior work, what this
+paper contributes, and how the paper is organized. The contribution belongs
+in an explicit list or an explicit sentence. Cite as shown in \cite{ref1},
+and for multiple sources \cite{ref1}, \cite{ref2}.
+
+\section{Related Work}
+Group by approach rather than listing papers chronologically. End with the
+gap this paper fills.
+
+\section{Method}
+The received signal is modeled as
+\begin{equation}
+    \mathbf{y} = \mathbf{H}\mathbf{x} + \mathbf{n},
+    \label{eq:model}
+\end{equation}
+where $\mathbf{H}$ is the channel matrix and $\mathbf{n}$ is additive noise.
+Reference equations with \eqref{eq:model}, which renders as a bare (1). Do not
+prefix it with an abbreviation or the spelled-out word, except at the start of
+a sentence.
+
+\section{Experimental Setup}
+Enough detail to reproduce. Hardware, parameters, dataset, metrics, baselines.
+
+\section{Results}
+
+% Figure caption goes BELOW the figure.
+\begin{figure}[t]
+    \centering
+    % \includegraphics[width=\columnwidth]{figure1.pdf}
+    \caption{Block diagram of the proposed estimator.}
+    \label{fig:block}
+\end{figure}
+
+% Table caption goes ABOVE the table.
+\begin{table}[t]
+    \caption{Convergence Time by Sensor Configuration}
+    \label{tab:convergence}
+    \centering
+    \begin{tabular}{lrr}
+        \toprule
+        Configuration & Iterations & Time (ms) \\
+        \midrule
+        Baseline  & 24 & 18.2 \\
+        Proposed  &  9 &  6.7 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Reference floats as Fig.~\ref{fig:block} and Table~\ref{tab:convergence}.
+Every float must be cited in the text before it appears.
+
+\section{Discussion}
+What the numbers mean, where the method fails, what threatens validity.
+
+\section{Conclusion}
+What was shown, in what quantity, and what follows. No new claims.
+
+\appendices
+\section{Proof of Theorem 1}
+Appendices sit after the Conclusion and before the Acknowledgment.
+
+\section*{Acknowledgment}
+Singular, American spelling, unnumbered. Funding with grant number, then
+people who helped, then any generative AI use with the tool and version.
+
+\balance
+\bibliographystyle{IEEEtran}
+% Use a .bib file in practice:
+% \bibliography{references}
+
+\begin{thebibliography}{00}
+\bibitem{ref1} J. K. Author, ``Name of paper,'' \emph{IEEE Trans. Signal Process.}, vol. 62, no. 4, pp. 1023--1031, Feb. 2014, doi: 10.1109/TSP.2014.2298415.
+\bibitem{ref2} A. B. Writer and C. D. Coauthor, ``Title of paper,'' in \emph{Proc. IEEE Int. Conf. Robot. Autom. (ICRA)}, Yokohama, Japan, 2024, pp. 331--338.
+\end{thebibliography}
+
+% Journal papers only. Delete for conference papers.
+% \begin{IEEEbiography}[{\includegraphics[width=1in,height=1.25in,clip,keepaspectratio]{photo.jpg}}]{First A. Author}
+% received the B.S. degree in ... Third person, 100 words or less.
+% \end{IEEEbiography}
+
+\end{document}

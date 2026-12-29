@@ -1,0 +1,1700 @@
+<title>Personal Brand Options</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,700;14..32,800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600&display=swap">
+<style>
+/* Layout: a proofing board. A neutral ground, with each option's pages sitting on it like printed proofs and live screens. */
+:root {
+  --ground: #E8E9EB;
+  --panel: #F6F6F7;
+  --ink: #15171A;
+  --ink-2: #464B53;
+  --ink-3: #5B6169;
+  --line: #CDD0D5;
+  --line-2: #B4B8BF;
+  --sel: #15171A;
+  --ok: #1D6B3A;
+  --mid: #6E5A00;
+  --warn: #8C4A00;
+  --bad: #A3271C;
+  --shadow: 0 1px 2px rgba(20, 22, 26, .10), 0 8px 22px rgba(20, 22, 26, .10);
+  --font-ui: 'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+  --font-code: 'DM Mono', ui-monospace, 'SF Mono', Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #101113; --panel: #18191C; --ink: #ECEDEF; --ink-2: #B9BEC5; --ink-3: #959CA5;
+    --line: #2C2F34; --line-2: #42464D; --sel: #ECEDEF; --ok: #72CF92; --mid: #E2C35A; --warn: #F2A764; --bad: #FF8E7E;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 10px 26px rgba(0, 0, 0, .4);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #101113; --panel: #18191C; --ink: #ECEDEF; --ink-2: #B9BEC5; --ink-3: #959CA5;
+  --line: #2C2F34; --line-2: #42464D; --sel: #ECEDEF; --ok: #72CF92; --mid: #E2C35A; --warn: #F2A764; --bad: #FF8E7E;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 10px 26px rgba(0, 0, 0, .4);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: var(--ground); color: var(--ink); font-family: var(--font-ui);
+  font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--ground); }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--sel); outline-offset: 2px; }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+p { margin: 0; }
+.wrap {
+  max-width: 1200px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.code { font-family: var(--font-code); font-variant-numeric: tabular-nums; }
+.label { font-family: var(--font-code); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+
+/* Header */
+.top { padding-block: 40px 12px; display: grid; gap: 18px; }
+.top h1 { font-size: clamp(2.4rem, 7vw, 4.2rem); line-height: .98; letter-spacing: -.025em; font-weight: 700; }
+.top .lede { font-size: 1.125rem; color: var(--ink-2); max-width: 62ch; }
+.pick {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 6px;
+}
+.pick button {
+  text-align: left; display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: center;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; cursor: pointer;
+}
+.pick button:hover { border-color: var(--line-2); }
+.pick .dots { grid-row: span 2; display: flex; }
+.pick .dots i { width: 22px; height: 44px; display: block; }
+.pick .dots i:first-child { border-radius: 6px 0 0 6px; }
+.pick .dots i:last-child { border-radius: 0 6px 6px 0; }
+.pick strong { font-size: 1.05rem; }
+.pick span { font-size: .9rem; color: var(--ink-3); }
+.note-tie { font-size: .95rem; color: var(--ink-2); max-width: 70ch; }
+.jump { display: flex; flex-wrap: wrap; gap: 6px 18px; padding-top: 4px; }
+.jump a { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 4px; }
+.jump a:hover { text-decoration-color: var(--ink); }
+
+section.blk { padding-block: 44px 8px; }
+.sec-head { display: grid; gap: 6px; margin-bottom: 20px; }
+.sec-head h2 { font-size: clamp(1.5rem, 3.6vw, 2.1rem); letter-spacing: -.015em; line-height: 1.1; }
+.sec-head p { color: var(--ink-2); max-width: 68ch; }
+.set-label { display: flex; align-items: baseline; gap: 10px; margin: 22px 0 10px; }
+.set-label h3 { font-size: 1.05rem; }
+.set-label span { color: var(--ink-3); font-size: .92rem; }
+
+/* Overview cards */
+.ov-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.ov-grid > :last-child:nth-child(odd) { grid-column: span 2; }
+@media (min-width: 760px) {
+  .ov-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ov-grid.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ov-grid > :last-child:nth-child(odd) { grid-column: auto; }
+}
+.ov-card { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; min-width: 0; }
+.ov-card.is-sel { outline: 2px solid var(--sel); outline-offset: 1px; }
+.ov-open { all: unset; box-sizing: border-box; display: block; width: 100%; cursor: pointer; }
+.ov-open:focus-visible { outline: 2px solid var(--sel); outline-offset: -2px; }
+.ov-bar { display: flex; height: 70px; }
+.ov-bar i { display: block; min-width: 7px; }
+.ov-body { padding: 12px 14px 14px; display: grid; gap: 3px; }
+.ov-name { font-size: 1.3rem; line-height: 1.15; overflow-wrap: anywhere; }
+.ov-tag { font-size: .88rem; color: var(--ink-3); }
+.ov-font { font-size: .8rem; color: var(--ink-2); margin-top: 4px; }
+.badge {
+  display: inline-block; font-family: var(--font-code); font-size: 11px; letter-spacing: .06em; text-transform: uppercase;
+  padding: 2px 7px; border-radius: 99px; border: 1px solid currentColor; color: var(--ink-2); justify-self: start;
+}
+.star {
+  position: absolute; top: 8px; left: 8px; width: 34px; height: 34px; border-radius: 99px; display: grid; place-items: center;
+  background: rgba(255, 255, 255, .86); color: #15171A; border: 1px solid rgba(0, 0, 0, .12); cursor: pointer; padding: 0;
+}
+.star svg { width: 18px; height: 18px; }
+.star[aria-pressed="true"] svg path { fill: currentColor; }
+
+/* Option switcher */
+.switch {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--ground);
+  border-bottom: 1px solid var(--line); padding-block: 8px;
+}
+.switch-row { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-block: 2px; }
+.switch-row::-webkit-scrollbar { display: none; }
+.chip {
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px; padding: 7px 12px; border-radius: 99px;
+  border: 1px solid var(--line); background: var(--panel); cursor: pointer; font-size: .88rem; font-weight: 600; white-space: nowrap;
+}
+.chip i { width: 12px; height: 12px; border-radius: 99px; display: block; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .15); }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--panel); border-color: var(--ink); }
+
+/* Detail band (drawn in the option's own dark color) */
+.band { border-radius: 14px; overflow: hidden; margin-top: 18px; }
+.band-in { padding: clamp(22px, 4vw, 44px); display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 860px) { .band-in { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: end; } }
+.band-code { font-family: var(--font-code); font-size: 12.5px; letter-spacing: .1em; text-transform: uppercase; opacity: .85; }
+.band-name { font-size: clamp(2.4rem, 8vw, 4.6rem); line-height: 1; margin-top: 8px; letter-spacing: -.01em; overflow-wrap: anywhere; }
+.band-bar { width: 64px; height: 5px; margin-top: 18px; }
+.band-txt { display: grid; gap: 10px; font-size: 1rem; line-height: 1.55; }
+.band-txt b { font-weight: 600; }
+.band-tools { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.band-tools button {
+  border: 1px solid currentColor; background: transparent; border-radius: 99px; padding: 7px 14px; cursor: pointer; font-size: .88rem; font-weight: 600;
+  display: inline-flex; gap: 6px; align-items: center;
+}
+.band-tools svg { width: 16px; height: 16px; }
+.band-tools button[aria-pressed="true"] svg path { fill: currentColor; }
+
+.sub { padding-block: 34px 0; }
+.sub > h3 { font-size: 1.2rem; margin-bottom: 4px; }
+.sub > .hint { color: var(--ink-3); font-size: .93rem; margin-bottom: 16px; max-width: 70ch; }
+
+/* Swatches styled like printer's chips */
+.sw-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (min-width: 900px) { .sw-grid { grid-template-columns: repeat(var(--swc, 4), minmax(0, 1fr)); } }
+.sw-grid.odd .sw:first-child { grid-column: span 2; }
+.sw { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; min-width: 0; }
+.sw-color { height: 92px; box-shadow: inset 0 -1px 0 rgba(0, 0, 0, .08); }
+.sw-body { padding: 10px 12px 12px; display: grid; gap: 1px; }
+.sw-name { font-weight: 700; font-size: .98rem; line-height: 1.25; }
+.sw-role { font-size: .8rem; color: var(--ink-3); margin-bottom: 6px; }
+.sw-vals { display: grid; grid-template-columns: auto 1fr; gap: 1px 10px; font-family: var(--font-code); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.sw-vals dt { color: var(--ink-3); }
+.sw-vals dd { margin: 0; overflow-wrap: anywhere; }
+.copy { all: unset; cursor: pointer; border-bottom: 1px dashed var(--line-2); }
+.copy:hover { border-bottom-color: var(--ink); }
+.copy:focus-visible { outline: 2px solid var(--sel); outline-offset: 2px; }
+
+.prop { display: flex; height: 54px; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); }
+.prop i { display: block; min-width: 8px; }
+.prop-key { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 10px; font-size: .9rem; color: var(--ink-2); }
+.prop-key span { display: inline-flex; align-items: center; gap: 7px; }
+.prop-key i { width: 12px; height: 12px; border-radius: 3px; display: block; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .18); }
+.prop-key b { font-family: var(--font-code); font-weight: 500; color: var(--ink); }
+
+/* Type specimen proof */
+.spec { border-radius: 12px; padding: clamp(20px, 4.5vw, 52px); display: grid; gap: 14px; box-shadow: var(--shadow); overflow: hidden; }
+.spec .s-lab { font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; opacity: .9; }
+.spec .s-name { font-size: clamp(2.3rem, 8.5vw, 5.4rem); line-height: 1.02; overflow-wrap: anywhere; }
+.spec .s-h1 { font-size: clamp(1.55rem, 4.2vw, 2.6rem); line-height: 1.12; }
+.spec .s-h2 { font-size: clamp(1.15rem, 2.6vw, 1.45rem); line-height: 1.25; }
+.spec .s-body { font-size: 1.06rem; line-height: 1.62; max-width: 62ch; }
+.spec .s-mono { font-size: .98rem; }
+.spec table { border-collapse: collapse; font-size: .95rem; font-variant-numeric: tabular-nums; min-width: 300px; }
+.spec th, .spec td { text-align: left; padding: 6px 18px 6px 0; border-bottom: 1px solid; }
+.spec td.n, .spec th.n { text-align: right; }
+.spec-grid { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
+.t-scroll { overflow-x: auto; }
+
+.ft { width: 100%; border-collapse: collapse; font-size: .92rem; margin-top: 16px; min-width: 520px; }
+.ft th { text-align: left; font-weight: 600; color: var(--ink-3); font-size: .78rem; letter-spacing: .05em; text-transform: uppercase; padding: 8px 14px 8px 0; border-bottom: 1px solid var(--line-2); }
+.ft td { padding: 9px 14px 9px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+
+/* Icons and marks */
+.ic-wrap { display: grid; gap: 14px; }
+.ic-proof { border-radius: 12px; padding: clamp(16px, 3.5vw, 32px); box-shadow: var(--shadow); display: grid; gap: 16px; }
+.ic-proof .s-lab { font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; }
+.ic-groups { display: grid; gap: 22px; }
+.ic-group { display: grid; gap: 12px; }
+.ic-group + .ic-group { padding-top: 20px; border-top: 1px solid var(--ic-line, var(--line)); }
+.ic-gh { font-size: .95rem; line-height: 1.2; }
+.ic-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px 8px; }
+@media (min-width: 720px) { .ic-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
+.ic-cell { display: grid; justify-items: center; gap: 8px; text-align: center; min-width: 0; }
+.ic-cell span { font-size: 11.5px; line-height: 1.2; }
+.ic-tiles { display: flex; flex-wrap: wrap; gap: 12px; }
+.ic-tile { position: relative; display: inline-grid; place-items: center; flex: 0 0 auto; }
+.ic-tile i { position: absolute; top: 14%; right: 14%; width: 13%; height: 13%; border-radius: 50%; }
+.ic-feat { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+@media (min-width: 720px) { .ic-feat { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ic-feat > div { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: start; }
+.ic-feat b { display: block; font-size: 1.08rem; line-height: 1.25; }
+.ic-feat p { font-size: .95rem; line-height: 1.5; margin-top: 4px; }
+.marks { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 720px) { .marks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.mark-card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; display: grid; gap: 14px; align-content: start; }
+.mark-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.av { border-radius: 50%; display: grid; place-items: center; flex: 0 0 auto; overflow: hidden; }
+.av-badge { width: 74%; height: 74%; display: block; }
+.mark-note { font-size: .82rem; color: var(--ink-3); max-width: 26ch; }
+.cv-badge { position: absolute; left: 8.1cqw; top: 6.4cqw; width: 13.5cqw; height: auto; }
+.ts-badge { position: absolute; right: 4.6cqw; bottom: 3.6cqw; width: 5.6cqw; height: auto; }
+.chan { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.chan b { display: block; font-size: .95rem; }
+.chan span { display: block; font-size: .8rem; color: var(--ink-3); }
+.ic-mini { border-radius: 8px; padding: 12px; display: grid; gap: 12px; box-shadow: var(--shadow); }
+.ic-mini-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; justify-items: center; }
+.ic-mini-row { display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* Applications */
+.apps { display: grid; gap: 22px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 820px) {
+  .apps { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 26px 22px; }
+  .apps .a-ts, .apps .a-cs { grid-column: span 6; }
+  .apps .a-cv { grid-column: span 4; }
+  .apps .a-web { grid-column: span 8; }
+  .apps .a-th { grid-column: span 7; }
+  .apps .a-feed { grid-column: span 5; }
+}
+.fig { display: grid; gap: 9px; align-content: start; min-width: 0; }
+.fig figcaption { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: .86rem; color: var(--ink-2); }
+.fig figcaption .code { color: var(--ink-3); font-size: 12px; }
+figure { margin: 0; }
+.a-cv .proof { max-width: 330px; }
+@media (min-width: 820px) { .a-cv .proof { max-width: none; } }
+
+.mk { container-type: inline-size; position: relative; overflow: hidden; box-shadow: var(--shadow); max-width: 100%; }
+.mk * { box-sizing: border-box; }
+
+/* Print proof crop marks around the document cover */
+.proof { position: relative; padding: 14px; }
+.proof .crop { position: absolute; width: 12px; height: 12px; border-color: var(--ink-3); border-style: solid; border-width: 0; }
+.proof .c1 { top: 0; left: 0; border-right-width: 1px; border-bottom-width: 1px; }
+.proof .c2 { top: 0; right: 0; border-left-width: 1px; border-bottom-width: 1px; }
+.proof .c3 { bottom: 0; left: 0; border-right-width: 1px; border-top-width: 1px; }
+.proof .c4 { bottom: 0; right: 0; border-left-width: 1px; border-top-width: 1px; }
+
+.cv { aspect-ratio: 8.5 / 11; border-radius: 2px; }
+.cv-band { position: absolute; inset: 0 0 auto; height: 26.47cqw; }
+.cv-mono { position: absolute; left: 8.82cqw; top: 9.6cqw; font-size: 4.58cqw; line-height: 1; letter-spacing: .04em; }
+.cv-block { position: absolute; left: 8.82cqw; top: 41.2cqw; width: 64.7cqw; }
+.cv-kicker { font-size: 1.45cqw; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 2.4cqw; }
+.cv-title { font-size: 5.23cqw; line-height: 1.12; }
+.cv-sub { margin-top: 2.6cqw; font-size: 2.29cqw; line-height: 1.35; }
+.cv-rule { width: 17.6cqw; height: .65cqw; margin-top: 8cqw; }
+.cv-author { margin-top: 2.2cqw; font-size: 1.8cqw; }
+.cv-foot { position: absolute; left: 8.82cqw; right: 8.82cqw; bottom: 6cqw; display: flex; justify-content: space-between; font-size: 1.47cqw; }
+.cv-half { position: absolute; inset: 0 0 auto; height: 64.7cqw; }
+.cv-hr { height: max(1px, .1cqw); }
+
+.ts, .cs, .th { aspect-ratio: 16 / 9; border-radius: 4px; }
+.ts-bar { position: absolute; left: 6.75cqw; top: 15.6cqw; width: 9cqw; height: .6cqw; }
+.ts-block { position: absolute; left: 6.75cqw; top: 19.5cqw; width: 62cqw; }
+.ts-title { font-size: 4.17cqw; line-height: 1.1; }
+.ts-sub { margin-top: 2.1cqw; font-size: 2.08cqw; line-height: 1.3; }
+.ts-meta { position: absolute; left: 6.75cqw; bottom: 4.6cqw; font-size: 1.46cqw; }
+
+.cs-title { position: absolute; left: 5.6cqw; right: 5.6cqw; top: 4.6cqw; font-size: 2.92cqw; line-height: 1.15; }
+.cs-rule { position: absolute; left: 5.6cqw; right: 5.6cqw; top: 10.2cqw; height: max(1px, .08cqw); }
+.cs-bul { position: absolute; left: 5.6cqw; top: 14cqw; width: 48cqw; margin: 0; padding: 0; list-style: none; font-size: 2.08cqw; line-height: 1.3; }
+.cs-bul li { position: relative; padding-left: 2.6cqw; margin-bottom: 2.6cqw; }
+.cs-bul li::before { content: ""; position: absolute; left: 0; top: .52em; width: .9cqw; height: .9cqw; background: var(--dot); }
+.cs-chart { position: absolute; right: 5.6cqw; top: 13.2cqw; width: 36cqw; }
+.cs-chart svg { display: block; width: 100%; height: auto; }
+.cs-src { position: absolute; left: 5.6cqw; bottom: 3.4cqw; font-size: 1.25cqw; }
+.cs-num { position: absolute; right: 5.6cqw; bottom: 3.4cqw; font-size: 1.25cqw; }
+
+.web { border-radius: 8px; background: #DADDE1; }
+.web-bar { height: 3cqw; display: flex; align-items: center; gap: .55cqw; padding: 0 1.2cqw; background: #E4E6E9; }
+.web-bar i { width: .8cqw; height: .8cqw; border-radius: 99px; background: #B9BDC3; display: block; }
+.web-url { margin-left: 1.5cqw; flex: 1; max-width: 40cqw; height: 1.9cqw; border-radius: .95cqw; background: #FFFFFF; color: #5B6169; font: 1.05cqw/1.9cqw Arial, sans-serif; padding-left: 1.2cqw; }
+.web-body { aspect-ratio: 2 / 1; position: relative; }
+.web-nav { position: absolute; left: 5.5cqw; right: 5.5cqw; top: 2.6cqw; display: flex; justify-content: space-between; align-items: center; }
+.web-mark { font-size: 1.5cqw; }
+.web-links { display: flex; gap: 2.3cqw; font-size: 1.11cqw; }
+.web-hero { position: absolute; left: 5.5cqw; right: 5.5cqw; top: 10.5cqw; display: grid; grid-template-columns: 7fr 5fr; gap: 4cqw; align-items: start; }
+.web-eyebrow { font-size: .97cqw; letter-spacing: .14em; text-transform: uppercase; }
+.web-h1 { font-size: 4.17cqw; line-height: 1.06; margin-top: 1.5cqw; letter-spacing: -.01em; }
+.web-lede { font-size: 1.39cqw; line-height: 1.5; margin-top: 2.1cqw; max-width: 38.9cqw; }
+.web-act { display: flex; align-items: center; gap: 2.4cqw; margin-top: 3cqw; }
+.web-btn { height: 3.33cqw; padding: 0 2.3cqw; display: inline-flex; align-items: center; border-radius: .14cqw; font-size: 1.11cqw; }
+.web-link { font-size: 1.11cqw; text-decoration: underline; text-underline-offset: .3cqw; }
+.web-card { border: 1px solid; padding: 2.4cqw; display: grid; gap: 2cqw; margin-top: 1.2cqw; }
+.web-stat b { display: block; font-size: 3.2cqw; line-height: 1; }
+.web-stat span { display: block; font-size: .97cqw; margin-top: .6cqw; line-height: 1.35; }
+
+.th-head { position: absolute; left: 5.2cqw; top: 50%; transform: translateY(-50%); width: 60cqw; font-size: 11cqw; line-height: .95; letter-spacing: -.01em; }
+.th-head .u { text-decoration: underline; text-decoration-thickness: 1.2cqw; text-underline-offset: 1.3cqw; }
+.th-head .bx { display: inline-block; padding: .2cqw 1.4cqw .9cqw; margin-left: .3cqw; line-height: .95; }
+.th-face { position: absolute; right: 1cqw; bottom: 0; width: 36cqw; height: auto; }
+.th-time { position: absolute; right: 1.5cqw; bottom: 1.8cqw; background: rgba(0, 0, 0, .82); color: #FFFFFF; font: 600 2.7cqw/1 Arial, sans-serif; padding: .55cqw .8cqw; border-radius: .7cqw; }
+
+.feed { display: grid; gap: 14px; align-content: start; }
+.feed-row { display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 12px; align-items: start; }
+.feed-row .mk { box-shadow: none; border-radius: 8px; }
+.feed-row .th-time { display: none; }
+.feed-t { font-weight: 600; font-size: .95rem; line-height: 1.3; }
+.feed-m { font-size: .82rem; color: var(--ink-3); margin-top: 4px; }
+.feed-note { font-size: .88rem; color: var(--ink-2); }
+
+/* Contrast */
+.cx { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 10px; }
+.cx-row { display: grid; grid-template-columns: 62px minmax(0, 1fr) auto; gap: 12px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+.cx-s { height: 44px; border-radius: 6px; display: grid; place-items: center; font-weight: 700; font-size: 1.2rem; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .1); }
+.cx-l { font-size: .9rem; line-height: 1.3; }
+.cx-r { text-align: right; display: grid; gap: 4px; justify-items: end; }
+.cx-r .code { font-size: .95rem; }
+.grade { font-family: var(--font-code); font-size: 11px; letter-spacing: .04em; padding: 2px 7px; border-radius: 99px; border: 1px solid currentColor; white-space: nowrap; }
+.g-aaa, .g-aa { color: var(--ok); }
+.g-lg { color: var(--warn); }
+.g-fail { color: var(--bad); }
+
+/* Chart colors */
+.dv-chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 8px; }
+.dv-chip { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
+.dv-chip i { height: 34px; border-radius: 5px; display: grid; place-items: center; font: 600 12px var(--font-code); }
+.dv-chip b { display: block; font-size: .86rem; line-height: 1.2; }
+.dv-chip span { display: block; font-family: var(--font-code); font-size: 11.5px; color: var(--ink-3); }
+.dv-charts { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 14px; }
+@media (min-width: 760px) { .dv-charts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.dv-card { border-radius: 10px; padding: 16px 16px 10px; box-shadow: var(--shadow); position: relative; }
+.dv-card h4 { margin: 0; font-size: .95rem; }
+.dv-card p { font-size: .8rem; opacity: .9; margin-top: 2px; }
+.dv-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 10px; font-size: .8rem; }
+.dv-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.dv-legend i { width: 10px; height: 10px; border-radius: 2px; display: block; }
+.dv-card svg { display: block; width: 100%; height: auto; margin-top: 8px; }
+.dv-note { font-size: .9rem; color: var(--ink-2); margin-top: 12px; max-width: 74ch; }
+.tip {
+  position: fixed; z-index: 30; pointer-events: none; background: var(--ink); color: var(--panel); font-size: .82rem; line-height: 1.35;
+  padding: 6px 9px; border-radius: 6px; box-shadow: var(--shadow); max-width: 220px;
+}
+
+/* Rules */
+.rules { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 760px) { .rules { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.rules ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.rules li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; align-items: start; font-size: .98rem; }
+.rules svg { width: 20px; height: 20px; margin-top: 1px; }
+.rules .yes { color: var(--ok); }
+.rules .no { color: var(--bad); }
+.rules h4 { margin: 0 0 10px; font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.watch { margin-top: 14px; padding: 12px 14px; border: 1px solid var(--line-2); border-radius: 8px; font-size: .95rem; color: var(--ink-2); }
+.nav-opt { display: flex; justify-content: space-between; gap: 12px; margin-top: 30px; flex-wrap: wrap; }
+.nav-opt button { background: var(--panel); border: 1px solid var(--line); border-radius: 99px; padding: 10px 16px; cursor: pointer; font-weight: 600; font-size: .92rem; }
+.nav-opt button:hover { border-color: var(--line-2); }
+
+/* View as (color vision soft proof) */
+.cvd-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+body[data-cvd="protan"] :is(#all .ov-grid, #detail, #cmp-groups) { filter: url(#cvd-protan); }
+body[data-cvd="deutan"] :is(#all .ov-grid, #detail, #cmp-groups) { filter: url(#cvd-deutan); }
+body[data-cvd="tritan"] :is(#all .ov-grid, #detail, #cmp-groups) { filter: url(#cvd-tritan); }
+body[data-cvd="mono"] :is(#all .ov-grid, #detail, #cmp-groups) { filter: url(#cvd-mono); }
+.switch-in { display: flex; align-items: center; gap: 10px; }
+.switch-in .switch-row { flex: 1 1 auto; min-width: 0; }
+.cvd-pick { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; font-size: .82rem; color: var(--ink-2); }
+.cvd-pick select { font: inherit; font-weight: 600; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 99px; padding: 6px 10px; cursor: pointer; }
+.cvd-pick select.on { border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); }
+.cmp-tools { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 8px 16px; margin-bottom: 16px; }
+.cmp-tools .seg { margin-bottom: 0; }
+
+/* Color vision section */
+.cv-sum { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-bottom: 8px; }
+@media (min-width: 760px) { .cv-sum { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.cv-tally { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; align-items: center; align-content: start; }
+.cv-tally > b { font-size: 1.6rem; line-height: 1; justify-self: end; font-variant-numeric: tabular-nums; }
+.cv-tally p { grid-column: 1 / -1; font-size: .88rem; color: var(--ink-2); }
+.verdict { justify-self: start; font-family: var(--font-code); font-size: 11px; letter-spacing: .05em; text-transform: uppercase; padding: 2px 8px; border-radius: 99px; border: 1px solid currentColor; white-space: nowrap; }
+.v-ok { color: var(--ok); }
+.v-watch { color: var(--warn); }
+.v-fix { color: var(--bad); }
+.cv-group { margin-top: 24px; }
+.cv-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 900px) { .cv-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.cv-card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.cv-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.cv-head b { font-size: 1rem; }
+.cv-head span:not(.verdict) { color: var(--ink-3); font-size: .85rem; }
+.cv-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.cv-col { display: grid; gap: 4px; min-width: 0; align-content: start; }
+.cv-col small { font-size: 10.5px; line-height: 1.2; color: var(--ink-3); }
+.cv-bar { display: flex; height: 34px; border-radius: 5px; overflow: hidden; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .12); }
+.cv-bar i { flex: 1 1 0; display: block; }
+.cv-chip { height: 30px; border-radius: 5px; display: grid; place-items: center; font: 600 12px/1 var(--font-ui); white-space: nowrap; overflow: hidden; }
+.cv-fixlab { font-size: .82rem; font-weight: 600; color: var(--ok); }
+.cv-note { font-size: .9rem; color: var(--ink-2); }
+
+/* Compare */
+.seg { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+.seg button { border: 1px solid var(--line); background: var(--panel); border-radius: 99px; padding: 7px 14px; cursor: pointer; font-weight: 600; font-size: .88rem; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--panel); border-color: var(--ink); }
+.seg label { display: inline-flex; align-items: center; gap: 8px; font-size: .88rem; color: var(--ink-2); margin-left: 6px; }
+.cmp-group + .cmp-group { margin-top: 28px; }
+.cmp-h { font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 10px; }
+.cmp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 14px; }
+.cmp-grid.wide { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 760px) {
+  .cmp-grid, .cmp-grid.wide { grid-template-columns: repeat(var(--n, 4), minmax(0, 1fr)); }
+}
+.cmp-cell { all: unset; box-sizing: border-box; display: grid; gap: 8px; cursor: pointer; min-width: 0; }
+.cmp-cell:focus-visible { outline: 2px solid var(--sel); outline-offset: 4px; }
+.cmp-cell .lab { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 8px; font-size: .88rem; font-weight: 600; }
+.cmp-cell .lab span { color: var(--ink-3); font-weight: 400; }
+.cmp-cell .proof { padding: 0; }
+.cmp-cell .crop { display: none; }
+.cmp-pal { display: grid; gap: 6px; }
+.cmp-pal .prop { height: 64px; }
+.cmp-empty { color: var(--ink-3); font-size: .95rem; }
+
+/* Scorecard */
+.sc-wrap { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.sc { border-collapse: collapse; width: 100%; min-width: 760px; font-size: .9rem; }
+.sc th, .sc td { padding: 11px 12px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+.sc thead th { font-size: .76rem; color: var(--ink-3); letter-spacing: .04em; text-transform: uppercase; font-weight: 600; vertical-align: bottom; }
+.sc tbody th { position: sticky; left: 0; background: var(--panel); font-weight: 600; }
+.sc tr:last-child th, .sc tr:last-child td { border-bottom: 0; }
+.sc .tot { font-family: var(--font-code); font-weight: 500; font-size: 1rem; }
+.sc tr.lead th, .sc tr.lead td { background: color-mix(in srgb, var(--ink) 5%, var(--panel)); }
+.meter { display: inline-flex; gap: 3px; vertical-align: middle; margin-right: 8px; }
+.meter i { width: 8px; height: 8px; border-radius: 99px; border: 1.5px solid var(--ink-2); display: block; }
+.meter i.on { background: var(--ink); border-color: var(--ink); }
+.sc .n { font-family: var(--font-code); color: var(--ink-2); }
+.sc-note { font-size: .92rem; color: var(--ink-2); margin-top: 12px; max-width: 74ch; }
+
+/* Field */
+.field { display: grid; gap: 18px; }
+.fg h3 { font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 8px; }
+.fg-items { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+.fi { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: grid; gap: 9px; min-width: 0; }
+.fi b { font-size: .98rem; }
+.fi-chips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.fc i { display: block; height: 40px; border-radius: 6px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .12); }
+.fc i.unk { box-shadow: none; border: 1.5px dashed var(--line-2); }
+.fc span { display: block; font-size: .78rem; margin-top: 4px; line-height: 1.25; }
+.fc .code { font-size: 11.5px; color: var(--ink-3); }
+.fi small { font-size: .8rem; color: var(--ink-3); }
+.vs { display: grid; gap: 12px; margin-bottom: 22px; }
+.vs-row { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 12px; align-items: center; }
+.vs-row .label { font-size: 11px; }
+.vs-strip { display: grid; grid-template-columns: repeat(var(--c, 8), minmax(0, 1fr)); gap: 4px; }
+.vs-strip i { display: block; height: 46px; border-radius: 5px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .12); position: relative; }
+.vs-strip i b { position: absolute; left: 0; right: 0; bottom: -18px; text-align: center; font: 500 10.5px var(--font-code); color: var(--ink-3); }
+.vs-row + .vs-row { margin-top: 12px; }
+@media (max-width: 640px) {
+  .vs-row { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .vs-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 26px; padding-bottom: 18px; }
+  .ft, .ft tbody, .ft tr, .ft td { display: block; }
+  .ft { min-width: 0; }
+  .ft thead { display: none; }
+  .ft tr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .ft td { border: 0; padding: 1px 0; }
+  .ft td:first-child { font-size: .78rem; letter-spacing: .05em; text-transform: uppercase; color: var(--ink-3); }
+  .ft td:nth-child(n+3)::before { content: attr(data-l) ": "; color: var(--ink-3); }
+  .sc { min-width: 0; }
+  .sc th, .sc td { padding: 9px 5px; text-align: center; }
+  .sc tbody th { text-align: left; padding-left: 12px; }
+  .sc .nm, .sc tbody .badge, .sc .meter { display: none; }
+  .sc thead th { height: 118px; padding-bottom: 10px; }
+  .sc thead th span { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; display: inline-block; }
+  .sc .n { color: var(--ink); font-weight: 500; }
+}
+.open { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; margin-top: 8px; }
+.open div { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+.open b { display: block; font-size: .95rem; }
+.open span { font-size: .85rem; color: var(--ink-3); }
+
+.foot { padding-block: 44px 56px; color: var(--ink-3); font-size: .88rem; display: grid; gap: 8px; max-width: 80ch; }
+
+.toast {
+  position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%) translateY(20px);
+  background: var(--ink); color: var(--panel); padding: 9px 16px; border-radius: 99px; font-size: .9rem; font-weight: 600;
+  opacity: 0; transition: opacity .18s, transform .18s; z-index: 40; pointer-events: none;
+}
+.toast.on { opacity: 1; transform: translateX(-50%) translateY(0); }
+@media (prefers-reduced-motion: reduce) { .toast { transition: none; } html { scroll-behavior: auto; } }
+
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <span class="label">Personal brand system · October 2026</span>
+    <h1>Brand systems for Shane Turner, DBA</h1>
+    <p class="lede">Set A draws on defense contractor branding. Set B draws on top brands from other industries. Set C refines the recommended A3. Every swatch is the real color value and every font loads live, so this is how each system actually looks.</p>
+    <div class="pick">
+      <button data-open="A3"><span class="dots" aria-hidden="true"><i style="background:#2F3E46"></i><i style="background:#3A6EA5"></i><i style="background:#F2A900"></i></span>
+        <strong>Recommended: A3 Test Range</strong><span>Gunmetal, instrument blue, range amber · IBM Plex</span></button>
+      <button data-open="B1"><span class="dots" aria-hidden="true"><i style="background:#2B3FD6"></i><i style="background:#111827"></i><i style="background:#C9D0FF"></i></span>
+        <strong>Runner-up: B1 Ultramarine</strong><span>One saturated blue · Public Sans</span></button>
+      <button data-open="C1"><span class="dots" aria-hidden="true"><i style="background:#F2A900"></i><i style="background:#161D21"></i><i style="background:#2F3E46"></i></span>
+        <strong>New: C1 Amber Field</strong><span>A3 with full-field amber thumbnails</span></button>
+    </div>
+    <p class="note-tie">A3 and B1 tie at 32 points on the scorecard. A3 gets the nod because it scores higher on defense and government credibility. B1 scores higher on YouTube thumbnails.</p>
+    <nav class="jump" aria-label="Sections">
+      <a href="#all" data-jump="all">All options</a><a href="#detail-sec" data-jump="detail-sec">Option detail</a>
+      <a href="#compare" data-jump="compare">Compare</a><a href="#color-vision" data-jump="color-vision">Color vision</a><a href="#scorecard" data-jump="scorecard">Scorecard</a>
+      <a href="#field-sec" data-jump="field-sec">The defense field</a>
+    </nav>
+  </header>
+
+  <section class="blk" id="all">
+    <div class="sec-head"><h2>Every option at a glance</h2>
+      <p>Each bar shows the palette in its intended proportions. Tap an option to open it, or star it to build a shortlist.</p></div>
+    <div class="set-label"><h3>Set A</h3><span>Defense-informed</span></div>
+    <div class="ov-grid" id="ov-A"></div>
+    <div class="set-label"><h3>Set B</h3><span>Cross-industry</span></div>
+    <div class="ov-grid" id="ov-B"></div>
+    <div class="set-label"><h3>Set C</h3><span>Variations on A3</span></div>
+    <div class="ov-grid" id="ov-C"></div>
+  </section>
+</div>
+
+<section class="blk" id="detail-sec">
+  <div class="switch"><div class="wrap switch-in"><div class="switch-row" id="switch" aria-label="Choose an option"></div>
+    <label class="cvd-pick" for="cvd-a"><span>View as</span><select id="cvd-a" data-cvd-pick>
+      <option value="normal">Normal vision</option><option value="protan">Red-blind</option><option value="deutan">Green-blind</option>
+      <option value="tritan">Blue-blind</option><option value="mono">No color</option></select></label></div></div>
+  <div class="wrap" id="detail"></div>
+</section>
+
+<div class="wrap">
+  <section class="blk" id="compare">
+    <div class="sec-head"><h2>Compare every option</h2>
+      <p>The same page in every system. Switch the page type to see how each one holds up side by side.</p></div>
+    <div class="cmp-tools"><div class="seg" id="cmp-seg"></div>
+      <label class="cvd-pick" for="cvd-b"><span>View as</span><select id="cvd-b" data-cvd-pick>
+        <option value="normal">Normal vision</option><option value="protan">Red-blind</option><option value="deutan">Green-blind</option>
+        <option value="tritan">Blue-blind</option><option value="mono">No color</option></select></label></div>
+    <div id="cmp-groups"></div>
+  </section>
+
+  <section class="blk" id="color-vision">
+    <div class="sec-head"><h2>Color vision check</h2>
+      <p>About 1 in 12 men and 1 in 200 women are colorblind, most of them red-green. Each palette appears below the way people with each type see it, at full strength, which is the worst case. The chip shows whether a highlighted word still stands out.</p>
+      <p>Red-blind is protanopia, green-blind is deuteranopia, blue-blind is tritanopia, and no color is monochromacy, which also matches black-and-white printing. Use View as on the option pages and in Compare to see every mockup the same way.</p></div>
+    <div class="cv-sum" id="cv-sum"></div>
+    <div id="cv-groups"></div>
+    <p class="sc-note">Charts, icons and the ST badge pass for every type: the chart colors were ordered and tested for color blindness, and the icons and badge each use one color. Simulation uses the Machado, Oliveira and Fernandes (2009) model, the same one the chart colors were tested with.</p>
+  </section>
+
+  <section class="blk" id="scorecard">
+    <div class="sec-head"><h2>Scorecard</h2>
+      <p>Ratings from the research, where 5 is best. Every font is free, so licensing cost is the same for every option.</p></div>
+    <div class="sc-wrap"><table class="sc" id="scores"></table></div>
+    <p class="sc-note">Among the research's eight, A3 and B1 are the only options rated 4 or higher on every criterion, and they tie at 32. Choose A3 if proposals, briefings and government readers come first. Choose B1 if the YouTube channel becomes the main way people find you. C1 keeps A3's scores and adds B1-style thumbnails.</p>
+    <p class="sc-note">* Set C scores are my estimates against the research's criteria, not ratings from the research.</p>
+  </section>
+
+  <section class="blk" id="field-sec">
+    <div class="sec-head"><h2>The defense field</h2>
+      <p>Approximate colors from public brand-asset sources, shown so you can judge how far each option sits from the companies your audience already knows.</p></div>
+    <div class="vs" id="vs"></div>
+    <div class="field" id="field"></div>
+    <div class="sub"><h3>Open ground</h3><p class="hint">Approaches the survey found mostly unused in defense, and the options that take them.</p>
+      <div class="open" id="open"></div></div>
+  </section>
+
+  <footer class="foot">
+    <p>RGB and CMYK are calculated from each HEX value. CMYK is a straight device conversion, so have your printer convert from HEX with their own profile. Pantone values are nearest matches to confirm in a physical guide or Pantone Connect.</p>
+    <p>All fonts are free under the SIL Open Font License (Roboto Mono under Apache 2.0). Install the static TTF files before embedding them in Word or PowerPoint, and send a PDF alongside any file going to a locked-down government machine. For formal submissions, switch the theme fonts to what Section L requires, usually Times New Roman or Arial.</p>
+    <p>Icons come from Lucide (ISC license, free for commercial use), restyled for each option. Covers, title slides, avatars and favicons place your ST badge exactly as supplied: white on dark fields, black on light ones.</p>
+    <p>Astrion's 2026 colors come from third-party sources, not Astrion's published files. Competitor colors come from brand-asset aggregators and may differ from official guides.</p>
+  </footer>
+</div>
+
+<svg class="cvd-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <filter id="cvd-protan" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="0.152286 1.052583 -0.204868 0 0 0.114503 0.786281 0.099216 0 0 -0.003882 -0.048116 1.051998 0 0 0 0 0 1 0"/></filter>
+  <filter id="cvd-deutan" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="0.367322 0.860646 -0.227968 0 0 0.280085 0.672501 0.047413 0 0 -0.011820 0.042940 0.968881 0 0 0 0 0 1 0"/></filter>
+  <filter id="cvd-tritan" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="1.255528 -0.076749 -0.178779 0 0 -0.078411 0.930809 0.147602 0 0 0.004733 0.691367 0.303900 0 0 0 0 0 1 0"/></filter>
+  <filter id="cvd-mono" color-interpolation-filters="linearRGB"><feColorMatrix type="matrix" values="0.2126 0.7152 0.0722 0 0 0.2126 0.7152 0.0722 0 0 0.2126 0.7152 0.0722 0 0 0 0 0 1 0"/></filter>
+</svg>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="tip" id="tip" hidden></div>
+<script>
+const DVC = {
+  'OI-1': ['Black', '#000000'], 'OI-2': ['Orange', '#E69F00'], 'OI-3': ['Sky Blue', '#56B4E9'],
+  'OI-4': ['Bluish Green', '#009E73'], 'OI-5': ['Yellow', '#F0E442'], 'OI-6': ['Blue', '#0072B2'],
+  'OI-7': ['Vermillion', '#D55E00'], 'OI-8': ['Reddish Purple', '#CC79A7'],
+  'TB-1': ['Blue', '#4477AA'], 'TB-2': ['Red', '#EE6677'], 'TB-3': ['Green', '#228833'],
+  'TB-4': ['Yellow', '#CCBB44'], 'TB-5': ['Cyan', '#66CCEE'], 'TB-6': ['Purple', '#AA3377'],
+  'TB-7': ['Gray', '#BBBBBB']
+};
+
+const OPTIONS = [];
+
+OPTIONS.push({
+  id: 'A1', set: 'A', name: 'Flag Officer', tag: 'Traditional authority',
+  concept: "A senior officer's briefing book: deep ink navy, a serif headline and a single brick-red rule.",
+  informed: 'The blue-led primes (Lockheed Martin, Northrop Grumman) and the trust navy carries with government buyers.',
+  differs: 'A darker, grayer navy than corporate blue, a serif instead of a sans wordmark, and brick instead of red-on-blue patriotism.',
+  risk: { level: 'Low to moderate', tone: 'mid', note: "The navy sits near Astrion's older #1F2537. Brick, the serif and warm paper keep it apart. Never add gold or copper." },
+  colors: [
+    { role: 'Primary', name: 'Ink Navy', hex: '#14294B', pms: '2767 C' },
+    { role: 'Secondary', name: 'Steel', hex: '#4F6479', pms: '7545 C' },
+    { role: 'Accent', name: 'Brick', hex: '#A63A24', pms: '7580 C' },
+    { role: 'Accent on dark', name: 'Sky Steel', hex: '#9DB4C9', pms: '5435 C' },
+    { role: 'Text', name: 'Charcoal', hex: '#1B1F24', pms: '433 C' },
+    { role: 'Background', name: 'Paper', hex: '#F8F6F1', pms: 'Paper stock' },
+    { role: 'Mid-gray (text-safe)', name: 'Slate Gray', hex: '#5E6573', pms: 'Cool Gray 10 C' },
+    { role: 'Light gray', name: 'Mist', hex: '#D4D7DC', pms: 'Cool Gray 2 C' },
+    { role: 'Dark background', name: 'Night Navy', hex: '#0E1A2E', pms: '5395 C' }
+  ],
+  m: { bg: '#F8F6F1', text: '#1B1F24', primary: '#14294B', secondary: '#4F6479', accent: '#A63A24', accentText: '#A63A24',
+       darkAccent: '#9DB4C9', mid: '#5E6573', line: '#D4D7DC', dark: '#0E1A2E', onDark: '#F8F6F1' },
+  prop: [['bg', 60, 'Paper'], ['primary', 25, 'Ink Navy + Charcoal'], ['secondary', 10, 'Steel + grays'], ['accent', 5, 'Brick']],
+  dv: ['TB-1', 'TB-3', 'TB-2', 'TB-4', 'TB-5', 'TB-6', 'TB-7'],
+  dvChanged: true,
+  fonts: { head: "'Source Serif 4', Georgia, serif", headW: 700, body: "'Source Sans 3', Calibri, Arial, sans-serif",
+           ui: "'Source Sans 3', Calibri, Arial, sans-serif", mono: "'Source Code Pro', Consolas, monospace", cond: null },
+  fontRows: [['Headings', 'Source Serif 4', '600, 700', 'Georgia'], ['Body', 'Source Sans 3', '400, 600', 'Calibri (Arial for formal)'],
+             ['Data', 'Source Code Pro', '400, 500', 'Consolas']],
+  pairs: [['text', 'bg'], ['primary', 'bg'], ['#FFFFFF', 'primary'], ['accent', 'bg'], ['#FFFFFF', 'accent'], ['secondary', 'bg'],
+          ['mid', 'bg'], ['onDark', 'dark'], ['darkAccent', 'dark']],
+  rules: {
+    do: ['Use Brick for one rule, one key number or one call to action per page.', 'Keep headings in navy.'],
+    dont: ['Put Brick and navy in equal areas. It reads as a flag.', 'Add gold.']
+  },
+  mock: {
+    cover: { style: 'band', band: 'primary', title: 'text', rule: 'accent' },
+    slide: { bg: 'dark', title: 'onDark', sub: 'darkAccent', bar: 'accent' },
+    content: { title: 'primary', hi: 'primary' },
+    web: { eyebrow: 'accent', h1: 'primary', btnBg: 'primary', btnFg: '#FFFFFF', link: 'secondary', card: 'light', num: 'primary' },
+    thumb: { bg: 'primary', head: '#FFFFFF', em: 'darkAccent' }
+  }
+});
+
+OPTIONS.push({
+  id: 'A2', set: 'A', name: 'Autonomy', tag: 'Modern defense tech',
+  concept: 'The look of the venture-backed entrants (graphite, white, a tight grotesk) broken by one safety-orange signal.',
+  informed: "Anduril's black-and-white minimalism and Palantir's high-contrast restraint.",
+  differs: 'A deliberate orange accent where they use none, and Inter instead of Helvetica Now or Alliance.',
+  risk: { level: 'Moderate', tone: 'warn', note: "A dark-first, flat, single-accent system is structurally close to Astrion's 2026 direction. Lead with white, never use cyan, and avoid heavy all-caps headlines. Skip this option if you want zero overlap." },
+  watch: 'The research recommends dropping this option because of the Astrion resemblance.',
+  colors: [
+    { role: 'Primary + text', name: 'Graphite', hex: '#1D2024', pms: 'Black 6 C' },
+    { role: 'Secondary (non-text)', name: 'Concrete', hex: '#8A8F96', pms: 'Cool Gray 8 C' },
+    { role: 'Accent', name: 'Signal Orange', hex: '#E4570E', pms: '1665 C' },
+    { role: 'Accent text', name: 'Burnt Signal', hex: '#B4430A', pms: 'Screen only (print 1665 C)' },
+    { role: 'Background', name: 'White', hex: '#FFFFFF', pms: 'Paper' },
+    { role: 'Surface', name: 'Fog', hex: '#F1F2F3', pms: 'Cool Gray 1 C tint' },
+    { role: 'Mid-gray (text-safe)', name: 'Slate Gray', hex: '#5E6573', pms: 'Cool Gray 10 C' },
+    { role: 'Dark background', name: 'Carbon Black', hex: '#111315', pms: 'Black 6 C' }
+  ],
+  m: { bg: '#FFFFFF', text: '#1D2024', primary: '#1D2024', secondary: '#8A8F96', accent: '#E4570E', accentText: '#B4430A',
+       darkAccent: '#E4570E', mid: '#5E6573', line: '#8A8F96', dark: '#111315', onDark: '#FFFFFF' },
+  prop: [['bg', 70, 'White + Fog'], ['primary', 22, 'Graphite'], ['secondary', 6, 'Grays'], ['accent', 2, 'Signal Orange']],
+  dv: ['OI-6', 'OI-2', 'OI-4', 'OI-7', 'OI-8', 'OI-3', 'OI-5'],
+  dvChanged: true,
+  fonts: { head: 'Inter, Arial, sans-serif', headW: 700, thumbW: 800, track: '-0.01em', body: 'Inter, Arial, sans-serif',
+           ui: 'Inter, Arial, sans-serif', mono: "'IBM Plex Mono', Consolas, monospace", cond: null },
+  fontRows: [['Headings', 'Inter', '700, tracked -1%', 'Arial (Aptos for Microsoft 365 readers)'], ['Body', 'Inter', '400, 500', 'Arial'],
+             ['Data', 'IBM Plex Mono', '500', 'Consolas']],
+  pairs: [['primary', 'bg'], ['primary', '#F1F2F3'], ['accent', 'bg'], ['accentText', 'bg'], ['dark', 'accent'], ['accent', 'dark'],
+          ['#FFFFFF', 'dark'], ['mid', 'bg'], ['secondary', 'bg']],
+  rules: {
+    do: ['Use orange for one thing per screen: a status dot, a key metric or a button.'],
+    dont: ['Set body text in Signal Orange on white. Use Burnt Signal.', 'Put white text on orange buttons. Use Carbon Black.']
+  },
+  mock: {
+    cover: { style: 'band', band: 'primary', title: 'text', rule: 'accent' },
+    slide: { bg: 'dark', title: '#FFFFFF', sub: 'secondary', bar: 'accent' },
+    content: { title: 'primary', hi: 'accent' },
+    web: { eyebrow: 'accentText', h1: 'primary', btnBg: 'accent', btnFg: '#111315', link: 'primary', card: 'light', num: 'primary' },
+    thumb: { bg: 'dark', head: '#FFFFFF', em: 'accent' }
+  }
+});
+
+OPTIONS.push({
+  id: 'A3', set: 'A', name: 'Test Range', tag: 'Engineering precision', badge: 'Recommended',
+  concept: 'An instrumented test range: gunmetal hardware, instrument-panel blue and the amber of a range clock, set in a typeface an engineering company designed.',
+  informed: "The primes' blue-gray authority and the precision of Palantir's Blueprint interface work.",
+  differs: 'Gunmetal instead of corporate navy, and amber, an accent no surveyed contractor leads with.',
+  risk: { level: 'Low', tone: 'ok', note: 'No near-black plus cyan, no navy plus copper, IBM Plex instead of Archivo or JetBrains Mono, and light-first layouts.' },
+  colors: [
+    { role: 'Primary', name: 'Gunmetal', hex: '#2F3E46', pms: '7546 C' },
+    { role: 'Secondary', name: 'Instrument Blue', hex: '#3A6EA5', pms: '7683 C' },
+    { role: 'Accent', name: 'Range Amber', hex: '#F2A900', pms: '130 C' },
+    { role: 'Accent text', name: 'Amber Text', hex: '#8A5A00', pms: 'Screen only (print 130 C)' },
+    { role: 'Text', name: 'Ink', hex: '#1E2529', pms: '433 C' },
+    { role: 'Background', name: 'Clean Room', hex: '#F5F7F8', pms: 'Paper' },
+    { role: 'Mid-gray (text-safe)', name: 'Gauge Gray', hex: '#5D6B73', pms: '431 C' },
+    { role: 'Light gray', name: 'Grid', hex: '#CBD2D6', pms: '7541 C' },
+    { role: 'Dark background', name: 'Night Range', hex: '#161D21', pms: 'Black 6 C' }
+  ],
+  m: { bg: '#F5F7F8', text: '#1E2529', primary: '#2F3E46', secondary: '#3A6EA5', accent: '#F2A900', accentText: '#8A5A00',
+       darkAccent: '#F2A900', mid: '#5D6B73', line: '#CBD2D6', dark: '#161D21', onDark: '#F5F7F8' },
+  prop: [['bg', 60, 'Clean Room'], ['primary', 25, 'Gunmetal + Ink'], ['secondary', 10, 'Instrument Blue'], ['accent', 5, 'Range Amber']],
+  dv: ['OI-6', 'OI-2', 'OI-4', 'OI-7', 'OI-3', 'OI-8', 'OI-5'],
+  fonts: { head: "'IBM Plex Sans', Arial, sans-serif", headW: 600, slideW: 700, body: "'IBM Plex Sans', Arial, sans-serif",
+           ui: "'IBM Plex Sans', Arial, sans-serif", mono: "'IBM Plex Mono', Consolas, monospace",
+           cond: "'IBM Plex Sans Condensed', 'Arial Narrow', sans-serif" },
+  fontRows: [['Headings', 'IBM Plex Sans', '600 (slides 700)', 'Arial'], ['Body', 'IBM Plex Sans', '400, 500', 'Arial (Calibri works)'],
+             ['Tables', 'IBM Plex Sans Condensed', '400, 500', 'Arial Narrow'], ['Data', 'IBM Plex Mono', '400, 500', 'Consolas']],
+  pairs: [['text', 'bg'], ['primary', 'bg'], ['#FFFFFF', 'primary'], ['secondary', 'bg'], ['#FFFFFF', 'secondary'], ['accentText', 'bg'],
+          ['mid', 'bg'], ['accent', 'dark'], ['dark', 'accent'], ['onDark', 'dark'], ['accent', 'bg']],
+  rules: {
+    do: ['Use amber the way a range does: status, the one number that matters, the active item.', 'Use Instrument Blue for links and secondary headings.'],
+    dont: ['Put amber text on light backgrounds. Use Amber Text, or put amber on Night Range.', 'Tint photos amber.']
+  },
+  mock: {
+    cover: { style: 'band', band: 'primary', title: 'text', rule: 'accent' },
+    slide: { bg: 'dark', title: 'onDark', sub: 'line', bar: 'accent' },
+    content: { title: 'primary', hi: 'secondary' },
+    web: { eyebrow: 'secondary', eyebrowMono: true, h1: 'primary', btnBg: 'primary', btnFg: '#FFFFFF', link: 'secondary', card: 'dark', num: 'accent' },
+    thumb: { bg: 'dark', head: 'onDark', em: 'accent' }
+  }
+});
+
+OPTIONS.push({
+  id: 'A4', set: 'A', name: 'Counsel', tag: 'Executive advisor',
+  concept: "A trusted advisor's monograph: deep forest green, ivory paper and an ink-blue accent, like notes in fountain-pen ink, led by a serif.",
+  informed: 'The gap in the survey. Green and serif type are almost absent from defense branding.',
+  differs: "No surveyed contractor leads with green or a serif. Anduril's olive is lighter, grayer and paired with black.",
+  risk: { level: 'Low', tone: 'ok', note: 'Nothing in this system overlaps with Astrion old or new.' },
+  colors: [
+    { role: 'Primary', name: 'Forest', hex: '#1F4B3F', pms: '3435 C' },
+    { role: 'Secondary + mid-gray', name: 'Sage Gray', hex: '#5F6863', pms: '445 C' },
+    { role: 'Accent', name: 'Ink Blue', hex: '#3F5AA8', pms: 'Not matched yet' },
+    { role: 'Accent on dark', name: 'Pale Sage', hex: '#A9C2B5', pms: '5585 C' },
+    { role: 'Text', name: 'Black Green', hex: '#1F2421', pms: 'Black 3 C' },
+    { role: 'Background', name: 'Ivory', hex: '#FAF8F3', pms: 'Paper stock' },
+    { role: 'Light gray', name: 'Linen', hex: '#DAD8D1', pms: 'Warm Gray 1 C' },
+    { role: 'Dark background', name: 'Deep Forest', hex: '#13241F', pms: 'Black 3 C' }
+  ],
+  m: { bg: '#FAF8F3', text: '#1F2421', primary: '#1F4B3F', secondary: '#5F6863', accent: '#3F5AA8', accentText: '#3F5AA8',
+       darkAccent: '#A9C2B5', mid: '#5F6863', line: '#DAD8D1', dark: '#13241F', onDark: '#FAF8F3' },
+  prop: [['bg', 65, 'Ivory'], ['primary', 20, 'Forest'], ['text', 10, 'Black Green + grays'], ['accent', 5, 'Ink Blue']],
+  dv: ['TB-3', 'TB-1', 'TB-6', 'TB-4', 'TB-5', 'TB-2', 'TB-7'],
+  fonts: { head: 'Lora, Georgia, serif', headW: 700, body: 'Lato, Calibri, Arial, sans-serif', ui: 'Lato, Calibri, Arial, sans-serif',
+           mono: "'Roboto Mono', Consolas, monospace", cond: null },
+  fontRows: [['Headings', 'Lora', '600, 700', 'Georgia'], ['Body', 'Lato', '400, 700', 'Calibri (Arial for formal)'],
+             ['Data', 'Roboto Mono', '400, 500', 'Consolas']],
+  pairs: [['text', 'bg'], ['primary', 'bg'], ['#FFFFFF', 'primary'], ['accent', 'bg'], ['#FFFFFF', 'accent'], ['secondary', 'bg'],
+          ['onDark', 'dark'], ['darkAccent', 'dark']],
+  rules: {
+    do: ['Use Ink Blue for pull quotes, key findings, links and rules.', 'Switch to Pale Sage on Forest or Deep Forest.'],
+    dont: ['Put Ink Blue on Forest or Deep Forest. It disappears there.', 'Give Forest and Ink Blue equal weight. Ink Blue stays an accent.', 'Use bright greens.']
+  },
+  mock: {
+    cover: { style: 'band', band: 'primary', title: 'text', rule: 'accent' },
+    slide: { bg: 'dark', title: 'onDark', sub: 'darkAccent', bar: 'accent' },
+    content: { title: 'primary', hi: 'primary' },
+    web: { eyebrow: 'accent', h1: 'primary', btnBg: 'primary', btnFg: '#FFFFFF', link: 'accent', card: 'light', num: 'primary' },
+    thumb: { bg: 'dark', head: 'onDark', em: 'darkAccent' }
+  }
+});
+
+OPTIONS.push({
+  id: 'B1', set: 'B', name: 'Ultramarine', tag: 'Technology restraint', badge: 'Runner-up',
+  concept: "One saturated ultramarine plus black and white, used with IBM-like discipline and set in Public Sans, the U.S. Web Design System's open typeface.",
+  informed: 'Single-color ownership (IBM, Samsung) and the monochrome restraint of Apple and Palantir.',
+  differs: 'The primes use dark, grayed navy. This is a bright blue-violet used as a full field.',
+  risk: { level: 'Low', tone: 'ok', note: 'No cyan and no near-black-first system.' },
+  colors: [
+    { role: 'Primary', name: 'Ultramarine', hex: '#2B3FD6', pms: '2728 C' },
+    { role: 'Secondary + dark background', name: 'Deep Ultramarine', hex: '#1A2799', pms: '2736 C' },
+    { role: 'Accent on blue and dark', name: 'Ultramarine Tint', hex: '#C9D0FF', pms: '2706 C' },
+    { role: 'Text', name: 'Ink', hex: '#111827', pms: 'Black 6 C' },
+    { role: 'Background', name: 'White', hex: '#FFFFFF', pms: 'Paper' },
+    { role: 'Surface', name: 'Cloud', hex: '#F3F4F8', pms: 'Cool Gray 1 C tint' },
+    { role: 'Mid-gray (text-safe)', name: 'Slate Gray', hex: '#5E6573', pms: 'Cool Gray 10 C' },
+    { role: 'Light gray', name: 'Line', hex: '#D6D9E0', pms: 'Cool Gray 1 C' }
+  ],
+  m: { bg: '#FFFFFF', text: '#111827', primary: '#2B3FD6', secondary: '#1A2799', accent: '#2B3FD6', accentText: '#2B3FD6',
+       darkAccent: '#C9D0FF', mid: '#5E6573', line: '#D6D9E0', dark: '#1A2799', onDark: '#FFFFFF' },
+  prop: [['bg', 70, 'White + Cloud'], ['text', 20, 'Ink'], ['primary', 10, 'Ultramarine (full field on covers)']],
+  dv: ['OI-6', 'OI-2', 'OI-4', 'OI-7', 'OI-3', 'OI-8', 'OI-5'],
+  fonts: { head: "'Public Sans', Arial, sans-serif", headW: 700, thumbW: 800, body: "'Public Sans', Arial, sans-serif",
+           ui: "'Public Sans', Arial, sans-serif", mono: "'IBM Plex Mono', Consolas, monospace", cond: null },
+  fontRows: [['Headings', 'Public Sans', '700 (800 for thumbnails)', 'Arial'], ['Body', 'Public Sans', '400, 600', 'Arial'],
+             ['Data', 'IBM Plex Mono', '400', 'Consolas']],
+  pairs: [['text', 'bg'], ['primary', 'bg'], ['#FFFFFF', 'primary'], ['primary', '#F3F4F8'], ['#FFFFFF', 'secondary'],
+          ['darkAccent', 'secondary'], ['mid', 'bg']],
+  rules: {
+    do: ['Use Ultramarine as a whole surface on covers, title slides and thumbnails. That is how one color becomes yours.'],
+    dont: ['Introduce a second bright color.', 'Use gradients.']
+  },
+  mock: {
+    cover: { style: 'half', band: 'primary', title: '#FFFFFF', rule: 'darkAccent' },
+    slide: { bg: 'primary', title: '#FFFFFF', sub: 'darkAccent', bar: 'darkAccent' },
+    content: { title: 'text', hi: 'primary' },
+    web: { eyebrow: 'primary', h1: 'text', h1em: 'primary', btnBg: 'primary', btnFg: '#FFFFFF', link: 'primary', card: 'light', num: 'primary' },
+    thumb: { bg: 'primary', head: '#FFFFFF', em: 'darkAccent' }
+  }
+});
+
+OPTIONS.push({
+  id: 'B2', set: 'B', name: 'Broadsheet', tag: 'Media and publishing',
+  concept: 'A serious journal: ink on warm newsprint, an editorial serif and one deep-teal accent. Built for long-form research and white papers.',
+  informed: 'Editorial brands that win on typography and restraint rather than color.',
+  differs: 'The only option that leads with reading comfort over corporate signaling.',
+  risk: { level: 'Low to moderate', tone: 'mid', note: "Keep the teal dark and on light paper. Don't let it drift toward bright cyan, and don't run the site dark." },
+  colors: [
+    { role: 'Primary + text + dark', name: 'Ink', hex: '#1A1A1A', pms: 'Neutral Black C' },
+    { role: 'Secondary + mid-gray', name: 'Warm Gray', hex: '#645F57', pms: 'Warm Gray 11 C' },
+    { role: 'Accent', name: 'Deep Teal', hex: '#0E6E6E', pms: '7714 C' },
+    { role: 'Accent on dark', name: 'Sand', hex: '#D9C7A3', pms: '7501 C' },
+    { role: 'Background', name: 'Newsprint', hex: '#FBF9F4', pms: 'Paper stock' },
+    { role: 'Light gray', name: 'Rule', hex: '#E3DED3', pms: 'Warm Gray 1 C' }
+  ],
+  m: { bg: '#FBF9F4', text: '#1A1A1A', primary: '#1A1A1A', secondary: '#645F57', accent: '#0E6E6E', accentText: '#0E6E6E',
+       darkAccent: '#D9C7A3', mid: '#645F57', line: '#E3DED3', dark: '#1A1A1A', onDark: '#FBF9F4' },
+  prop: [['bg', 75, 'Newsprint'], ['primary', 20, 'Ink'], ['secondary', 4, 'Warm Gray rules'], ['accent', 1, 'Deep Teal (1 to 3)']],
+  dv: ['TB-1', 'TB-2', 'TB-3', 'TB-4', 'TB-5', 'TB-6', 'TB-7'],
+  dvChanged: true,
+  fonts: { head: "Newsreader, Georgia, Cambria, serif", headW: 600, body: "Newsreader, Georgia, Cambria, serif",
+           ui: "'Source Sans 3', Calibri, Arial, sans-serif", mono: "'Source Code Pro', Consolas, monospace", cond: null },
+  fontRows: [['Headings + long reads', 'Newsreader', '600 display, 400 text', 'Georgia (Times New Roman for formal)'],
+             ['Slides, captions, UI', 'Source Sans 3', '400, 600', 'Calibri or Arial'], ['Data', 'Source Code Pro', '400', 'Consolas']],
+  pairs: [['primary', 'bg'], ['accent', 'bg'], ['#FFFFFF', 'accent'], ['secondary', 'bg'], ['bg', 'primary'], ['darkAccent', 'primary']],
+  rules: {
+    do: ['Use hairline rules, generous margins and drop caps on long reads.'],
+    dont: ['Use Deep Teal for large fields.', 'Set slide bullets in the serif. Use Source Sans 3 on slides.']
+  },
+  mock: {
+    cover: { style: 'rules', title: 'text', rule: 'text' },
+    slide: { bg: 'dark', title: 'onDark', sub: 'darkAccent', bar: 'accent' },
+    content: { title: 'text', hi: 'accent' },
+    web: { eyebrow: 'secondary', h1: 'text', btnBg: 'primary', btnFg: '#FBF9F4', link: 'accent', card: 'light', num: 'text' },
+    thumb: { bg: 'dark', head: 'onDark', em: 'darkAccent' }
+  }
+});
+
+OPTIONS.push({
+  id: 'B3', set: 'B', name: 'Violet Mark', tag: 'AI-native consultancy',
+  concept: 'Strict black and white, with one small violet mark (a period, a dot, an underline) doing all the brand work. Geist adds a software accent.',
+  informed: 'Consultancies built on monochrome plus one ownable device, and the neutral look of AI-era tech brands.',
+  differs: "The primes don't use violet. Leidos's purple-magenta is redder, and here violet stays under 5% of any surface.",
+  risk: { level: 'Low to moderate', tone: 'mid', note: 'Astrion reportedly retired a green-to-violet gradient. Never use gradients here, and keep layouts light-led.' },
+  colors: [
+    { role: 'Primary + text + dark', name: 'Ink', hex: '#121212', pms: 'Neutral Black C' },
+    { role: 'Accent (the mark)', name: 'Violet', hex: '#5A3FD6', pms: '2725 C' },
+    { role: 'Accent on dark', name: 'Light Violet', hex: '#B8A9FF', pms: '2645 C' },
+    { role: 'Background', name: 'White', hex: '#FFFFFF', pms: 'Paper' },
+    { role: 'Surface', name: 'Porcelain', hex: '#F4F4F2', pms: 'Paper' },
+    { role: 'Mid-gray (text-safe)', name: 'Graphite Gray', hex: '#5B5E66', pms: 'Cool Gray 10 C' },
+    { role: 'Light gray', name: 'Hairline', hex: '#E2E2DF', pms: 'Cool Gray 1 C' },
+    { role: 'Dark surface', name: 'Off-Black', hex: '#1E1E21', pms: 'Black 6 C' }
+  ],
+  m: { bg: '#FFFFFF', text: '#121212', primary: '#121212', secondary: '#5B5E66', accent: '#5A3FD6', accentText: '#5A3FD6',
+       darkAccent: '#B8A9FF', mid: '#5B5E66', line: '#E2E2DF', dark: '#121212', onDark: '#FFFFFF' },
+  prop: [['bg', 75, 'White + Porcelain'], ['primary', 21, 'Ink'], ['accent', 4, 'Violet']],
+  dv: ['OI-6', 'OI-2', 'OI-4', 'OI-7', 'OI-8', 'OI-3', 'OI-5'],
+  dvChanged: true,
+  mark: true,
+  fonts: { head: "Geist, 'Segoe UI', Arial, sans-serif", headW: 700, body: "Geist, 'Segoe UI', Arial, sans-serif",
+           ui: "Geist, 'Segoe UI', Arial, sans-serif", mono: "'Geist Mono', Consolas, monospace", cond: null },
+  fontRows: [['Headings', 'Geist', '600, 700', 'Segoe UI or Arial'], ['Body', 'Geist', '400, 500', 'Arial'], ['Data', 'Geist Mono', '400', 'Consolas']],
+  pairs: [['primary', 'bg'], ['primary', '#F4F4F2'], ['accent', 'bg'], ['#FFFFFF', 'accent'], ['darkAccent', 'primary'], ['mid', 'bg']],
+  rules: {
+    do: ['Put the violet mark in the same place every time, like the period in "Shane Turner."'],
+    dont: ['Flood surfaces with violet.', 'Use neon or glow effects. They push the look toward a generic AI startup.']
+  },
+  mock: {
+    cover: { style: 'plain', title: 'text', rule: 'accent' },
+    slide: { bg: 'dark', title: '#FFFFFF', sub: 'darkAccent', bar: null },
+    content: { title: 'text', hi: 'accent' },
+    web: { eyebrow: 'secondary', h1: 'text', btnBg: 'primary', btnFg: '#FFFFFF', link: 'accent', card: 'light', num: 'text' },
+    thumb: { bg: 'dark', head: '#FFFFFF', em: 'darkAccent', emStyle: 'underline' }
+  }
+});
+
+OPTIONS.push({
+  id: 'B4', set: 'B', name: 'Stone and Sienna', tag: 'Premium advisory',
+  concept: 'Quiet luxury: warm stone, espresso and a sienna accent, with a high-contrast display serif.',
+  informed: 'Premium houses and luxury automotive, where color is warm and sparse and type carries the prestige.',
+  differs: 'The furthest of the eight from any contractor.',
+  risk: { level: 'None', tone: 'ok', note: 'Nothing here resembles Astrion.' },
+  watch: 'Can read as boutique to an acquisition audience. Better for a book, keynote or premium course than a capture briefing.',
+  colors: [
+    { role: 'Primary + text + dark', name: 'Espresso', hex: '#3A2E26', pms: 'Black 4 C' },
+    { role: 'Secondary', name: 'Slate Blue', hex: '#44576D', pms: '7545 C' },
+    { role: 'Accent', name: 'Sienna', hex: '#A5512A', pms: '7586 C' },
+    { role: 'Accent on dark', name: 'Pale Sienna', hex: '#E0A07E', pms: '7577 C (verify)' },
+    { role: 'Background', name: 'Stone', hex: '#EFEBE4', pms: 'Warm white stock' },
+    { role: 'Mid-gray (text-safe)', name: 'Taupe', hex: '#6B625A', pms: 'Warm Gray 10 C' },
+    { role: 'Light gray', name: 'Limestone', hex: '#DAD8D1', pms: 'Warm Gray 1 C' }
+  ],
+  m: { bg: '#EFEBE4', text: '#3A2E26', primary: '#3A2E26', secondary: '#44576D', accent: '#A5512A', accentText: '#A5512A',
+       darkAccent: '#E0A07E', mid: '#6B625A', line: '#DAD8D1', dark: '#3A2E26', onDark: '#EFEBE4' },
+  prop: [['bg', 65, 'Stone'], ['primary', 25, 'Espresso'], ['secondary', 7, 'Slate Blue'], ['accent', 3, 'Sienna']],
+  dv: ['TB-1', 'TB-2', 'TB-3', 'TB-4', 'TB-5', 'TB-6', 'TB-7'],
+  dvChanged: true,
+  fonts: { head: "'Playfair Display', Georgia, serif", headW: 700, body: "'Libre Franklin', Arial, sans-serif",
+           ui: "'Libre Franklin', Arial, sans-serif", mono: "'IBM Plex Mono', Consolas, monospace", cond: null },
+  fontRows: [['Headings (20pt and up)', 'Playfair Display', '600, 700', 'Georgia'], ['Body', 'Libre Franklin', '400, 600', 'Arial'],
+             ['Data', 'IBM Plex Mono', '400', 'Consolas']],
+  pairs: [['primary', 'bg'], ['secondary', 'bg'], ['accent', 'bg'], ['#FFFFFF', 'accent'], ['mid', 'bg'], ['bg', 'primary'], ['darkAccent', 'primary']],
+  rules: {
+    do: ['Let type carry the prestige. Keep Sienna to rules and one highlight.'],
+    dont: ['Set Sienna text smaller than 12pt. At 4.6:1 it passes AA with little margin.', 'Add gold.']
+  },
+  mock: {
+    cover: { style: 'plain', title: 'text', rule: 'accent', big: true },
+    slide: { bg: 'dark', title: 'onDark', sub: 'darkAccent', bar: 'accent' },
+    content: { title: 'primary', hi: 'secondary' },
+    web: { eyebrow: 'accent', h1: 'primary', btnBg: 'primary', btnFg: '#EFEBE4', link: 'secondary', card: 'light', num: 'primary' },
+    thumb: { bg: 'dark', head: 'onDark', em: 'darkAccent' }
+  }
+});
+
+const CRITERIA = [
+  ['cred', 'Defense and government credibility', 'Gov credibility'],
+  ['primes', 'Distinct from the primes', 'vs primes'],
+  ['astrion', 'Distinct from Astrion', 'vs Astrion'],
+  ['tech', 'Technology and AI signal', 'Tech / AI'],
+  ['legible', 'Legibility and accessibility', 'Legibility'],
+  ['setup', 'Setup ease in Word, PowerPoint and web', 'Setup'],
+  ['thumb', 'Thumbnail strength', 'Thumbnail']
+];
+const SCORES = {
+  A1: [5, 3, 3, 2, 5, 5, 3], A2: [3, 4, 2, 5, 4, 5, 5], A3: [5, 4, 5, 4, 5, 5, 4], A4: [4, 5, 5, 2, 5, 5, 3],
+  B1: [4, 4, 5, 4, 5, 5, 5], B2: [3, 4, 4, 2, 5, 4, 3], B3: [3, 4, 4, 5, 5, 4, 4], B4: [2, 5, 5, 1, 4, 4, 2]
+};
+
+const FIELD = [
+  { group: 'Blue-led primes', items: [
+    { name: 'Lockheed Martin', chips: [['#003478', 'Blue'], ['#002E62', 'Navy'], ['#ADD0EE', 'Light blue']], note: 'Another source lists #005BAD as the blue.' },
+    { name: 'Northrop Grumman', chips: [[null, 'Dark blue']], note: 'Exact hex not verified.' }
+  ] },
+  { group: 'Red signal', items: [
+    { name: 'L3Harris', chips: [['#F0000A', 'Red'], ['#172430', 'Navy-black'], ['#EFEFEF', 'Light gray']] }
+  ] },
+  { group: 'Services firms with one bright accent', items: [
+    { name: 'Leidos', chips: [['#151641', 'Indigo'], ['#89188B', 'Purple'], ['#D7D4D4', 'Gray']] },
+    { name: 'Booz Allen Hamilton', chips: [['#141414', 'Near-black'], ['#23D2D7', 'Turquoise'], ['#EFEFEF', 'Light gray']] }
+  ] },
+  { group: 'Defense tech monochrome', items: [
+    { name: 'Palantir', chips: [['#1E2124', 'Near-black'], ['#FFFFFF', 'White'], ['#2D72D2', 'Product UI blue']] },
+    { name: 'Anduril', chips: [['#000000', 'Black'], ['#FFFFFF', 'White'], ['#505544', 'Kelp olive']] }
+  ] },
+  { group: 'Astrion', items: [
+    { name: 'Astrion, older palette', chips: [['#1F2537', 'Navy'], ['#B38638', 'Copper'], ['#FFFFFF', 'White']] },
+    { name: 'Astrion, 2026 guide (reported)', chips: [[null, 'Carbon'], [null, 'Bone'], [null, 'Ion Cyan']], note: 'Hex values unpublished. Confirm against the internal brand guide.' }
+  ] }
+];
+
+const OPEN_GROUND = [
+  ['Green', 'A4 Counsel'],
+  ['Warm earth tones', 'B4 Stone and Sienna'],
+  ['Amber', 'A3 Test Range'],
+  ['Serif headings', 'A1, A4, B2, B4'],
+  ['Light-first layouts', 'Every option except A2'],
+  ['Colorblind-safe chart colors', 'All eight']
+];
+
+(() => {
+  const A3 = OPTIONS.find(o => o.id === 'A3');
+  const clone = v => JSON.parse(JSON.stringify(v));
+
+  OPTIONS.push({
+    id: 'C1', set: 'C', name: 'Amber Field', tag: 'A3 with amber video art', est: true,
+    concept: 'Test Range for documents, slides and the website, with a full field of Range Amber on every thumbnail and channel graphic. The accent A3 already owns becomes what people spot in a feed.',
+    informed: "B1's full-field ownership of one color, applied to the amber A3 already has.",
+    differs: 'Same palette and type as A3. Only video art changes, so the brand never splits in two.',
+    risk: clone(A3.risk),
+    watch: 'Amber in large fields can read as caution or construction signage. Keep the full field to video art.',
+    colors: clone(A3.colors), m: clone(A3.m), prop: clone(A3.prop), dv: A3.dv.slice(), fonts: clone(A3.fonts), fontRows: clone(A3.fontRows),
+    pairs: A3.pairs.concat([['#FFFFFF', 'accent']]),
+    rules: {
+      do: ['Use the amber field only for video: thumbnails, the channel banner and end screens.', 'Set thumbnail text in Night Range. It passes AAA on amber.'],
+      dont: ['Put white text on amber. It fails at 2.0:1.', 'Carry the amber field into documents or slides. There it stays a 5% accent.']
+    },
+    strip: ['#F2A900', '#161D21'],
+    mock: Object.assign(clone(A3.mock), { thumb: { bg: 'accent', head: 'dark', em: 'accent', emStyle: 'box', box: 'dark' } })
+  });
+
+  OPTIONS.push({
+    id: 'C2', set: 'C', name: 'Range Report', tag: 'A3 with serif headings', est: true,
+    concept: 'Test Range with IBM Plex Serif headings. The serif brings the weight of a published researcher to white papers, reports and a future book, and it stays inside the Plex family so everything still matches.',
+    informed: 'The serif gap the survey found in defense branding, filled without leaving A3’s type family.',
+    differs: 'Same palette as A3. Headings move to the serif; body text, tables and thumbnails stay in Plex Sans.',
+    risk: clone(A3.risk),
+    colors: clone(A3.colors), m: clone(A3.m), prop: clone(A3.prop), dv: A3.dv.slice(),
+    fonts: Object.assign(clone(A3.fonts), { head: "'IBM Plex Serif', Georgia, serif", headW: 600, slideW: 600 }),
+    fontRows: [['Headings', 'IBM Plex Serif', '600', 'Georgia'], ['Body', 'IBM Plex Sans', '400, 500', 'Arial (Calibri works)'],
+               ['Tables', 'IBM Plex Sans Condensed', '400, 500', 'Arial Narrow'], ['Data', 'IBM Plex Mono', '400, 500', 'Consolas'],
+               ['Thumbnails', 'IBM Plex Sans', '700', 'Arial']],
+    pairs: clone(A3.pairs),
+    rules: {
+      do: ['Use the serif for titles and headings, and Plex Sans for everything people scan: body, tables, labels.'],
+      dont: ['Set body text or thumbnail headlines in the serif. It loses clarity at small sizes.']
+    },
+    mock: Object.assign(clone(A3.mock), { thumb: { bg: 'dark', head: 'onDark', em: 'accent', font: "'IBM Plex Sans', Arial, sans-serif", weight: 700 } })
+  });
+
+  OPTIONS.push({
+    id: 'C3', set: 'C', name: 'Steel and Brick', tag: 'A3 with a brick accent', est: true,
+    concept: 'Test Range with brick in place of amber: rust-red on gunmetal hardware. Brick is dark enough to set as text on light pages, so the accent works harder in documents.',
+    informed: "A1's brick accent, moved onto A3's gunmetal and instrument blue.",
+    differs: 'Warmer and quieter than amber. It gives up some of amber’s punch on dark slides and thumbnails, where a lighter Ember takes over.',
+    risk: { level: 'Low', tone: 'ok', note: 'No cyan, no copper and no gold. Brick is browner than Marine Corps scarlet or L3Harris red.' },
+    colors: [
+      { role: 'Primary', name: 'Gunmetal', hex: '#2F3E46', pms: '7546 C' },
+      { role: 'Secondary', name: 'Instrument Blue', hex: '#3A6EA5', pms: '7683 C' },
+      { role: 'Accent', name: 'Brick', hex: '#A63A24', pms: '7580 C' },
+      { role: 'Accent on dark (new)', name: 'Ember', hex: '#E58A6E', pms: 'Not matched yet' },
+      { role: 'Text', name: 'Ink', hex: '#1E2529', pms: '433 C' },
+      { role: 'Background', name: 'Clean Room', hex: '#F5F7F8', pms: 'Paper' },
+      { role: 'Mid-gray (text-safe)', name: 'Gauge Gray', hex: '#5D6B73', pms: '431 C' },
+      { role: 'Light gray', name: 'Grid', hex: '#CBD2D6', pms: '7541 C' },
+      { role: 'Dark background', name: 'Night Range', hex: '#161D21', pms: 'Black 6 C' }
+    ],
+    m: { bg: '#F5F7F8', text: '#1E2529', primary: '#2F3E46', secondary: '#3A6EA5', accent: '#A63A24', accentText: '#A63A24',
+         darkAccent: '#E58A6E', mid: '#5D6B73', line: '#CBD2D6', dark: '#161D21', onDark: '#F5F7F8' },
+    prop: [['bg', 60, 'Clean Room'], ['primary', 25, 'Gunmetal + Ink'], ['secondary', 10, 'Instrument Blue'], ['accent', 5, 'Brick']],
+    dv: A3.dv.slice(), fonts: clone(A3.fonts), fontRows: clone(A3.fontRows),
+    pairs: [['text', 'bg'], ['primary', 'bg'], ['#FFFFFF', 'primary'], ['secondary', 'bg'], ['accent', 'bg'], ['#FFFFFF', 'accent'],
+            ['mid', 'bg'], ['darkAccent', 'dark'], ['onDark', 'dark'], ['accent', 'dark']],
+    rules: {
+      do: ['Use Brick for one rule, one key number or one call to action per page.', 'Switch to Ember on dark backgrounds.'],
+      dont: ['Put Brick on Night Range. At 2.6:1 it disappears.', 'Give Brick and Instrument Blue equal weight on a page.']
+    },
+    mock: Object.assign(clone(A3.mock), {
+      slide: { bg: 'dark', title: 'onDark', sub: 'line', bar: 'darkAccent' },
+      content: { title: 'primary', hi: 'accent' },
+      web: Object.assign(clone(A3.mock.web), { num: 'darkAccent' }),
+      thumb: { bg: 'dark', head: 'onDark', em: 'darkAccent' }
+    })
+  });
+
+  SCORES.C1 = [5, 4, 5, 4, 5, 5, 5];
+  SCORES.C2 = [5, 4, 5, 3, 5, 5, 4];
+  SCORES.C3 = [5, 4, 5, 3, 5, 5, 4];
+  OPEN_GROUND[2][1] = 'A3, C1 and C2';
+  OPEN_GROUND[3][1] = 'A1, A4, B2, B4 and C2';
+})();
+
+/* Icons from Lucide v0.460.0 (ISC license, lucide.dev), restyled per option. */
+const ICONS = {"brain-circuit":"<path d=\"M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z\"/><path d=\"M9 13a4.5 4.5 0 0 0 3-4\"/><path d=\"M6.003 5.125A3 3 0 0 0 6.401 6.5\"/><path d=\"M3.477 10.896a4 4 0 0 1 .585-.396\"/><path d=\"M6 18a4 4 0 0 1-1.967-.516\"/><path d=\"M12 13h4\"/><path d=\"M12 18h6a2 2 0 0 1 2 2v1\"/><path d=\"M12 8h8\"/><path d=\"M16 8V5a2 2 0 0 1 2-2\"/><circle cx=\"16\" cy=\"13\" r=\".5\"/><circle cx=\"18\" cy=\"3\" r=\".5\"/><circle cx=\"20\" cy=\"21\" r=\".5\"/><circle cx=\"20\" cy=\"8\" r=\".5\"/>","cpu":"<rect width=\"16\" height=\"16\" x=\"4\" y=\"4\" rx=\"2\"/><rect width=\"6\" height=\"6\" x=\"9\" y=\"9\" rx=\"1\"/><path d=\"M15 2v2\"/><path d=\"M15 20v2\"/><path d=\"M2 15h2\"/><path d=\"M2 9h2\"/><path d=\"M20 15h2\"/><path d=\"M20 9h2\"/><path d=\"M9 2v2\"/><path d=\"M9 20v2\"/>","bot":"<path d=\"M12 8V4H8\"/><rect width=\"16\" height=\"12\" x=\"4\" y=\"8\" rx=\"2\"/><path d=\"M2 14h2\"/><path d=\"M20 14h2\"/><path d=\"M15 13v2\"/><path d=\"M9 13v2\"/>","sparkles":"<path d=\"M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z\"/><path d=\"M20 3v4\"/><path d=\"M22 5h-4\"/><path d=\"M4 17v2\"/><path d=\"M5 18H3\"/>","database":"<ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5V19A9 3 0 0 0 21 19V5\"/><path d=\"M3 12A9 3 0 0 0 21 12\"/>","server":"<rect width=\"20\" height=\"8\" x=\"2\" y=\"2\" rx=\"2\" ry=\"2\"/><rect width=\"20\" height=\"8\" x=\"2\" y=\"14\" rx=\"2\" ry=\"2\"/><line x1=\"6\" x2=\"6.01\" y1=\"6\" y2=\"6\"/><line x1=\"6\" x2=\"6.01\" y1=\"18\" y2=\"18\"/>","cloud":"<path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z\"/>","binary":"<rect x=\"14\" y=\"14\" width=\"4\" height=\"6\" rx=\"2\"/><rect x=\"6\" y=\"4\" width=\"4\" height=\"6\" rx=\"2\"/><path d=\"M6 20h4\"/><path d=\"M14 10h4\"/><path d=\"M6 14h2v6\"/><path d=\"M14 4h2v6\"/>","radar":"<path d=\"M19.07 4.93A10 10 0 0 0 6.99 3.34\"/><path d=\"M4 6h.01\"/><path d=\"M2.29 9.62A10 10 0 1 0 21.31 8.35\"/><path d=\"M16.24 7.76A6 6 0 1 0 8.23 16.67\"/><path d=\"M12 18h.01\"/><path d=\"M17.99 11.66A6 6 0 0 1 15.77 16.67\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"m13.41 10.59 5.66-5.66\"/>","radio-tower":"<path d=\"M4.9 16.1C1 12.2 1 5.8 4.9 1.9\"/><path d=\"M7.8 4.7a6.14 6.14 0 0 0-.8 7.5\"/><circle cx=\"12\" cy=\"9\" r=\"2\"/><path d=\"M16.2 4.8c2 2 2.26 5.11.8 7.47\"/><path d=\"M19.1 1.9a9.96 9.96 0 0 1 0 14.1\"/><path d=\"M9.5 18h5\"/><path d=\"m8 22 4-11 4 11\"/>","antenna":"<path d=\"M2 12 7 2\"/><path d=\"m7 12 5-10\"/><path d=\"m12 12 5-10\"/><path d=\"m17 12 5-10\"/><path d=\"M4.5 7h15\"/><path d=\"M12 16v6\"/>","satellite-dish":"<path d=\"M4 10a7.31 7.31 0 0 0 10 10Z\"/><path d=\"m9 15 3-3\"/><path d=\"M17 13a6 6 0 0 0-6-6\"/><path d=\"M21 13A10 10 0 0 0 11 3\"/>","satellite":"<path d=\"M13 7 9 3 5 7l4 4\"/><path d=\"m17 11 4 4-4 4-4-4\"/><path d=\"m8 12 4 4 6-6-4-4Z\"/><path d=\"m16 8 3-3\"/><path d=\"M9 21a6 6 0 0 0-6-6\"/>","audio-waveform":"<path d=\"M2 13a2 2 0 0 0 2-2V7a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0V4a2 2 0 0 1 4 0v13a2 2 0 0 0 4 0v-4a2 2 0 0 1 2-2\"/>","scan-eye":"<path d=\"M3 7V5a2 2 0 0 1 2-2h2\"/><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"/><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"/><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/><path d=\"M18.944 12.33a1 1 0 0 0 0-.66 7.5 7.5 0 0 0-13.888 0 1 1 0 0 0 0 .66 7.5 7.5 0 0 0 13.888 0\"/>","binoculars":"<path d=\"M10 10h4\"/><path d=\"M19 7V4a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3\"/><path d=\"M20 21a2 2 0 0 0 2-2v-3.851c0-1.39-2-2.962-2-4.829V8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11a2 2 0 0 0 2 2z\"/><path d=\"M 22 16 L 2 16\"/><path d=\"M4 21a2 2 0 0 1-2-2v-3.851c0-1.39 2-2.962 2-4.829V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2z\"/><path d=\"M9 7V4a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v3\"/>","wifi":"<path d=\"M12 20h.01\"/><path d=\"M2 8.82a15 15 0 0 1 20 0\"/><path d=\"M5 12.859a10 10 0 0 1 14 0\"/><path d=\"M8.5 16.429a5 5 0 0 1 7 0\"/>","signal":"<path d=\"M2 20h.01\"/><path d=\"M7 20v-4\"/><path d=\"M12 20v-8\"/><path d=\"M17 20V8\"/><path d=\"M22 4v16\"/>","router":"<rect width=\"20\" height=\"8\" x=\"2\" y=\"14\" rx=\"2\"/><path d=\"M6.01 18H6\"/><path d=\"M10.01 18H10\"/><path d=\"M15 10v4\"/><path d=\"M17.84 7.17a4 4 0 0 0-5.66 0\"/><path d=\"M20.66 4.34a8 8 0 0 0-11.31 0\"/>","cable":"<path d=\"M17 21v-2a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1\"/><path d=\"M19 15V6.5a1 1 0 0 0-7 0v11a1 1 0 0 1-7 0V9\"/><path d=\"M21 21v-2h-4\"/><path d=\"M3 5h4V3\"/><path d=\"M7 5a1 1 0 0 1 1 1v1a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1V3\"/>","radio":"<path d=\"M4.9 19.1C1 15.2 1 8.8 4.9 4.9\"/><path d=\"M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5\"/><path d=\"M19.1 4.9C23 8.8 23 15.1 19.1 19\"/>","zap":"<path d=\"M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z\"/>","ethernet-port":"<path d=\"m15 20 3-3h2a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2l3 3z\"/><path d=\"M6 8v1\"/><path d=\"M10 8v1\"/><path d=\"M14 8v1\"/><path d=\"M18 8v1\"/>","chart-network":"<path d=\"m13.11 7.664 1.78 2.672\"/><path d=\"m14.162 12.788-3.324 1.424\"/><path d=\"m20 4-6.06 1.515\"/><path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><circle cx=\"12\" cy=\"6\" r=\"2\"/><circle cx=\"16\" cy=\"12\" r=\"2\"/><circle cx=\"9\" cy=\"15\" r=\"2\"/>","crosshair":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"22\" x2=\"18\" y1=\"12\" y2=\"12\"/><line x1=\"6\" x2=\"2\" y1=\"12\" y2=\"12\"/><line x1=\"12\" x2=\"12\" y1=\"6\" y2=\"2\"/><line x1=\"12\" x2=\"12\" y1=\"22\" y2=\"18\"/>","target":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/>","waypoints":"<circle cx=\"12\" cy=\"4.5\" r=\"2.5\"/><path d=\"m10.2 6.3-3.9 3.9\"/><circle cx=\"4.5\" cy=\"12\" r=\"2.5\"/><path d=\"M7 12h10\"/><circle cx=\"19.5\" cy=\"12\" r=\"2.5\"/><path d=\"m13.8 17.7 3.9-3.9\"/><circle cx=\"12\" cy=\"19.5\" r=\"2.5\"/>","route":"<circle cx=\"6\" cy=\"19\" r=\"3\"/><path d=\"M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15\"/><circle cx=\"18\" cy=\"5\" r=\"3\"/>","map":"<path d=\"M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z\"/><path d=\"M15 5.764v15\"/><path d=\"M9 3.236v15\"/>","compass":"<path d=\"m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z\"/><circle cx=\"12\" cy=\"12\" r=\"10\"/>","layers":"<path d=\"m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z\"/><path d=\"m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65\"/><path d=\"m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65\"/>","network":"<rect x=\"16\" y=\"16\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"2\" y=\"16\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"9\" y=\"2\" width=\"6\" height=\"6\" rx=\"1\"/><path d=\"M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3\"/><path d=\"M12 12V8\"/>","plane":"<path d=\"M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z\"/>","ship":"<path d=\"M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1\"/><path d=\"M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76\"/><path d=\"M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6\"/><path d=\"M12 10v4\"/><path d=\"M12 2v3\"/>","rocket":"<path d=\"M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z\"/><path d=\"m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z\"/><path d=\"M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0\"/><path d=\"M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5\"/>","truck":"<path d=\"M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2\"/><path d=\"M15 18H9\"/><path d=\"M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14\"/><circle cx=\"17\" cy=\"18\" r=\"2\"/><circle cx=\"7\" cy=\"18\" r=\"2\"/>","mountain":"<path d=\"m8 3 4 8 5-5 5 15H2L8 3z\"/>","globe":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/>","package":"<path d=\"M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z\"/><path d=\"M12 22V12\"/><path d=\"m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7\"/><path d=\"m7.5 4.27 9 5.15\"/>","warehouse":"<path d=\"M22 8.35V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8.35A2 2 0 0 1 3.26 6.5l8-3.2a2 2 0 0 1 1.48 0l8 3.2A2 2 0 0 1 22 8.35Z\"/><path d=\"M6 18h12\"/><path d=\"M6 14h12\"/><rect width=\"12\" height=\"12\" x=\"6\" y=\"10\"/>","shield-check":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12 2 2 4-4\"/>","shield-alert":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"M12 8v4\"/><path d=\"M12 16h.01\"/>","lock":"<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/>","key-round":"<path d=\"M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z\"/><circle cx=\"16.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"/>","fingerprint":"<path d=\"M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4\"/><path d=\"M14 13.12c0 2.38 0 6.38-1 8.88\"/><path d=\"M17.29 21.02c.12-.6.43-2.3.5-3.02\"/><path d=\"M2 12a10 10 0 0 1 18-6\"/><path d=\"M2 16h.01\"/><path d=\"M21.8 16c.2-2 .131-5.354 0-6\"/><path d=\"M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2\"/><path d=\"M8.65 22c.21-.66.45-1.32.57-2\"/><path d=\"M9 6.8a6 6 0 0 1 9 5.2v2\"/>","bug":"<path d=\"m8 2 1.88 1.88\"/><path d=\"M14.12 3.88 16 2\"/><path d=\"M9 7.13v-1a3.003 3.003 0 1 1 6 0v1\"/><path d=\"M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6\"/><path d=\"M12 20v-9\"/><path d=\"M6.53 9C4.6 8.8 3 7.1 3 5\"/><path d=\"M6 13H2\"/><path d=\"M3 21c0-2.1 1.7-3.9 3.8-4\"/><path d=\"M20.97 5c0 2.1-1.6 3.8-3.5 4\"/><path d=\"M22 13h-4\"/><path d=\"M17.2 17c2.1.1 3.8 1.9 3.8 4\"/>","server-cog":"<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5\"/><path d=\"M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5\"/><path d=\"M6 6h.01\"/><path d=\"M6 18h.01\"/><path d=\"m15.7 13.4-.9-.3\"/><path d=\"m9.2 10.9-.9-.3\"/><path d=\"m10.6 15.7.3-.9\"/><path d=\"m13.6 15.7-.4-1\"/><path d=\"m10.8 9.3-.4-1\"/><path d=\"m8.3 13.6 1-.4\"/><path d=\"m14.7 10.8 1-.4\"/><path d=\"m13.4 8.3-.3.9\"/>","user-check":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><polyline points=\"16 11 18 13 22 9\"/>","flask-conical":"<path d=\"M10 2v7.527a2 2 0 0 1-.211.896L4.72 20.55a1 1 0 0 0 .9 1.45h12.76a1 1 0 0 0 .9-1.45l-5.069-10.127A2 2 0 0 1 14 9.527V2\"/><path d=\"M8.5 2h7\"/><path d=\"M7 16h10\"/>","clipboard-check":"<rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/><path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/><path d=\"m9 14 2 2 4-4\"/>","gauge":"<path d=\"m12 14 4-4\"/><path d=\"M3.34 19a10 10 0 1 1 17.32 0\"/>","activity":"<path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\"/>","ruler":"<path d=\"M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z\"/><path d=\"m14.5 12.5 2-2\"/><path d=\"m11.5 9.5 2-2\"/><path d=\"m8.5 6.5 2-2\"/><path d=\"m17.5 15.5 2-2\"/>","wrench":"<path d=\"M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z\"/>","microscope":"<path d=\"M6 18h8\"/><path d=\"M3 22h18\"/><path d=\"M14 22a7 7 0 1 0 0-14h-1\"/><path d=\"M9 14h2\"/><path d=\"M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z\"/><path d=\"M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3\"/>","timer":"<line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\"/><line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\"/><circle cx=\"12\" cy=\"14\" r=\"8\"/>","file-text":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>","signature":"<path d=\"m21 17-2.156-1.868A.5.5 0 0 0 18 15.5v.5a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1c0-2.545-3.991-3.97-8.5-4a1 1 0 0 0 0 5c4.153 0 4.745-11.295 5.708-13.5a2.5 2.5 0 1 1 3.31 3.284\"/><path d=\"M3 21h18\"/>","briefcase":"<path d=\"M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"/><rect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\"/>","scale":"<path d=\"m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z\"/><path d=\"m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z\"/><path d=\"M7 21h10\"/><path d=\"M12 3v18\"/><path d=\"M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2\"/>","handshake":"<path d=\"m11 17 2 2a1 1 0 1 0 3-3\"/><path d=\"m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4\"/><path d=\"m21 3 1 11h-2\"/><path d=\"M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3\"/><path d=\"M3 4h8\"/>","award":"<path d=\"m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526\"/><circle cx=\"12\" cy=\"8\" r=\"6\"/>","trophy":"<path d=\"M6 9H4.5a2.5 2.5 0 0 1 0-5H6\"/><path d=\"M18 9h1.5a2.5 2.5 0 0 0 0-5H18\"/><path d=\"M4 22h16\"/><path d=\"M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22\"/><path d=\"M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22\"/><path d=\"M18 2H6v7a6 6 0 0 0 12 0V2Z\"/>","badge-check":"<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"/><path d=\"m9 12 2 2 4-4\"/>","landmark":"<line x1=\"3\" x2=\"21\" y1=\"22\" y2=\"22\"/><line x1=\"6\" x2=\"6\" y1=\"18\" y2=\"11\"/><line x1=\"10\" x2=\"10\" y1=\"18\" y2=\"11\"/><line x1=\"14\" x2=\"14\" y1=\"18\" y2=\"11\"/><line x1=\"18\" x2=\"18\" y1=\"18\" y2=\"11\"/><polygon points=\"12 2 20 7 4 7\"/>","building-2":"<path d=\"M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z\"/><path d=\"M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2\"/><path d=\"M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2\"/><path d=\"M10 6h4\"/><path d=\"M10 10h4\"/><path d=\"M10 14h4\"/><path d=\"M10 18h4\"/>","stamp":"<path d=\"M5 22h14\"/><path d=\"M19.27 13.73A2.5 2.5 0 0 0 17.5 13h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-1.5c0-.66-.26-1.3-.73-1.77Z\"/><path d=\"M14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-3-3c-1.66 0-3 1-3 3s1 2 1 3.5V13\"/>","file-check":"<path d=\"M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z\"/><path d=\"M14 2v4a2 2 0 0 0 2 2h4\"/><path d=\"m9 15 2 2 4-4\"/>","gavel":"<path d=\"m14.5 12.5-8 8a2.119 2.119 0 1 1-3-3l8-8\"/><path d=\"m16 16 6-6\"/><path d=\"m8 8 6-6\"/><path d=\"m9 7 8 8\"/><path d=\"m21 11-8-8\"/>","circle-dollar-sign":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8\"/><path d=\"M12 18V6\"/>","receipt":"<path d=\"M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z\"/><path d=\"M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8\"/><path d=\"M12 17.5v-11\"/>","scroll-text":"<path d=\"M15 12h-5\"/><path d=\"M15 8h-5\"/><path d=\"M19 17V5a2 2 0 0 0-2-2H4\"/><path d=\"M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3\"/>","chart-line":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"m19 9-5 5-4-4-3 3\"/>","chart-column":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"M18 17V9\"/><path d=\"M13 17V5\"/><path d=\"M8 17v-3\"/>","chart-pie":"<path d=\"M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z\"/><path d=\"M21.21 15.89A10 10 0 1 1 8 2.83\"/>","trending-up":"<polyline points=\"22 7 13.5 15.5 8.5 10.5 2 17\"/><polyline points=\"16 7 22 7 22 13\"/>","chart-scatter":"<circle cx=\"7.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"18.5\" cy=\"5.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"11.5\" cy=\"11.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"7.5\" cy=\"16.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"17.5\" cy=\"14.5\" r=\".5\" fill=\"currentColor\"/><path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/>","table":"<path d=\"M12 3v18\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"/><path d=\"M3 9h18\"/><path d=\"M3 15h18\"/>","sigma":"<path d=\"M18 7V5a1 1 0 0 0-1-1H6.5a.5.5 0 0 0-.4.8l4.5 6a2 2 0 0 1 0 2.4l-4.5 6a.5.5 0 0 0 .4.8H17a1 1 0 0 0 1-1v-2\"/>","calculator":"<rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\"/><line x1=\"8\" x2=\"16\" y1=\"6\" y2=\"6\"/><line x1=\"16\" x2=\"16\" y1=\"14\" y2=\"18\"/><path d=\"M16 10h.01\"/><path d=\"M12 10h.01\"/><path d=\"M8 10h.01\"/><path d=\"M12 14h.01\"/><path d=\"M8 14h.01\"/><path d=\"M12 18h.01\"/><path d=\"M8 18h.01\"/>","circle-check":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/>","triangle-alert":"<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>","octagon-alert":"<path d=\"M12 16h.01\"/><path d=\"M12 8v4\"/><path d=\"M15.312 2a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586l-4.688-4.688A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2z\"/>","circle-x":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m15 9-6 6\"/><path d=\"m9 9 6 6\"/>","info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","circle-pause":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><line x1=\"10\" x2=\"10\" y1=\"15\" y2=\"9\"/><line x1=\"14\" x2=\"14\" y1=\"15\" y2=\"9\"/>","clock-alert":"<path d=\"M12 6v6l4 2\"/><path d=\"M16 21.16a10 10 0 1 1 5-13.516\"/><path d=\"M20 11.5v6\"/><path d=\"M20 21.5h.01\"/>","circle-dashed":"<path d=\"M10.1 2.182a10 10 0 0 1 3.8 0\"/><path d=\"M13.9 21.818a10 10 0 0 1-3.8 0\"/><path d=\"M17.609 3.721a10 10 0 0 1 2.69 2.7\"/><path d=\"M2.182 13.9a10 10 0 0 1 0-3.8\"/><path d=\"M20.279 17.609a10 10 0 0 1-2.7 2.69\"/><path d=\"M21.818 10.1a10 10 0 0 1 0 3.8\"/><path d=\"M3.721 6.391a10 10 0 0 1 2.7-2.69\"/><path d=\"M6.391 20.279a10 10 0 0 1-2.69-2.7\"/>","users":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><path d=\"M16 3.13a4 4 0 0 1 0 7.75\"/>","graduation-cap":"<path d=\"M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z\"/><path d=\"M22 10v6\"/><path d=\"M6 12.5V16a6 3 0 0 0 12 0v-3.5\"/>","presentation":"<path d=\"M2 3h20\"/><path d=\"M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3\"/><path d=\"m7 21 5-5 5 5\"/>","book-open":"<path d=\"M12 7v14\"/><path d=\"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z\"/>","mic":"<path d=\"M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z\"/><path d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/><line x1=\"12\" x2=\"12\" y1=\"19\" y2=\"22\"/>","video":"<path d=\"m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5\"/><rect x=\"2\" y=\"6\" width=\"14\" height=\"12\" rx=\"2\"/>","message-square":"<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/>","lightbulb":"<path d=\"M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5\"/><path d=\"M9 18h6\"/><path d=\"M10 22h4\"/>","library":"<path d=\"m16 6 4 14\"/><path d=\"M12 6v14\"/><path d=\"M8 8v12\"/><path d=\"M4 4v16\"/>","newspaper":"<path d=\"M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2\"/><path d=\"M18 14h-8\"/><path d=\"M15 18h-5\"/><path d=\"M10 6h8v4h-8V6Z\"/>","quote":"<path d=\"M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z\"/><path d=\"M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z\"/>","pen-line":"<path d=\"M12 20h9\"/><path d=\"M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z\"/>","notebook-pen":"<path d=\"M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4\"/><path d=\"M2 6h4\"/><path d=\"M2 10h4\"/><path d=\"M2 14h4\"/><path d=\"M2 18h4\"/><path d=\"M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z\"/>","play":"<polygon points=\"6 3 20 12 6 21 6 3\"/>","clapperboard":"<path d=\"M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z\"/><path d=\"m6.2 5.3 3.1 3.9\"/><path d=\"m12.4 3.4 3.1 4\"/><path d=\"M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z\"/>","podcast":"<path d=\"M16.85 18.58a9 9 0 1 0-9.7 0\"/><path d=\"M8 14a5 5 0 1 1 8 0\"/><circle cx=\"12\" cy=\"11\" r=\"1\"/><path d=\"M13 17a1 1 0 1 0-2 0l.5 4.5a.5.5 0 1 0 1 0Z\"/>","calendar-check":"<path d=\"M8 2v4\"/><path d=\"M16 2v4\"/><rect width=\"18\" height=\"18\" x=\"3\" y=\"4\" rx=\"2\"/><path d=\"M3 10h18\"/><path d=\"m9 16 2 2 4-4\"/>","clock":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><polyline points=\"12 6 12 12 16 14\"/>","hourglass":"<path d=\"M5 22h14\"/><path d=\"M5 2h14\"/><path d=\"M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22\"/><path d=\"M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2\"/>","milestone":"<path d=\"M12 13v8\"/><path d=\"M12 3v3\"/><path d=\"M4 6a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1h13a2 2 0 0 0 1.152-.365l3.424-2.317a1 1 0 0 0 0-1.635l-3.424-2.318A2 2 0 0 0 17 6z\"/>","flag":"<path d=\"M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z\"/><line x1=\"4\" x2=\"4\" y1=\"22\" y2=\"15\"/>","list-checks":"<path d=\"m3 17 2 2 4-4\"/><path d=\"m3 7 2 2 4-4\"/><path d=\"M13 6h8\"/><path d=\"M13 12h8\"/><path d=\"M13 18h8\"/>","kanban":"<path d=\"M6 5v11\"/><path d=\"M12 5v6\"/><path d=\"M18 5v14\"/>","repeat":"<path d=\"m17 2 4 4-4 4\"/><path d=\"M3 11v-1a4 4 0 0 1 4-4h14\"/><path d=\"m7 22-4-4 4-4\"/><path d=\"M21 13v1a4 4 0 0 1-4 4H3\"/>","arrow-right":"<path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/>","external-link":"<path d=\"M15 3h6v6\"/><path d=\"M10 14 21 3\"/><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"/>","download":"<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"7 10 12 15 17 10\"/><line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\"/>","link":"<path d=\"M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71\"/><path d=\"M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71\"/>","search":"<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/>","menu":"<line x1=\"4\" x2=\"20\" y1=\"12\" y2=\"12\"/><line x1=\"4\" x2=\"20\" y1=\"6\" y2=\"6\"/><line x1=\"4\" x2=\"20\" y1=\"18\" y2=\"18\"/>","mail":"<rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/>","share-2":"<circle cx=\"18\" cy=\"5\" r=\"3\"/><circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"18\" cy=\"19\" r=\"3\"/><line x1=\"8.59\" x2=\"15.42\" y1=\"13.51\" y2=\"17.49\"/><line x1=\"15.41\" x2=\"8.59\" y1=\"6.51\" y2=\"10.49\"/>"};
+const ICON_GROUPS = [["AI and data",[["brain-circuit","AI"],["cpu","Compute"],["bot","Autonomy"],["sparkles","Generative AI"],["database","Data"],["server","Servers"],["cloud","Cloud"],["binary","Code"]]],["Sensing and EW",[["radar","Sensing"],["radio-tower","EW and comms"],["antenna","Antennas"],["satellite-dish","Ground station"],["satellite","Space"],["audio-waveform","Signals"],["scan-eye","ISR"],["binoculars","Observation"]]],["Signals and networks",[["wifi","Wi-Fi"],["signal","Signal strength"],["router","Routers"],["cable","Cabling"],["radio","Radio"],["zap","Power"],["ethernet-port","Ports"],["chart-network","Network graph"]]],["Mission and command",[["crosshair","Targeting"],["target","Objectives"],["waypoints","Mission plan"],["route","Routes"],["map","Maps"],["compass","Navigation"],["layers","Layers"],["network","Networks"]]],["Domains and logistics",[["plane","Air"],["ship","Maritime"],["rocket","Launch"],["truck","Ground"],["mountain","Terrain"],["globe","Global"],["package","Supply"],["warehouse","Depot"]]],["Security and cyber",[["shield-check","Assurance"],["shield-alert","Threats"],["lock","Security"],["key-round","Access"],["fingerprint","Identity"],["bug","Exploits"],["server-cog","Systems"],["user-check","Clearances"]]],["Test and engineering",[["flask-conical","Test"],["clipboard-check","Evaluation"],["gauge","Metrics"],["activity","Telemetry"],["ruler","Measurement"],["wrench","Maintenance"],["microscope","Research"],["timer","Timing"]]],["Capture and contracts",[["file-text","Proposals"],["signature","Contracts"],["briefcase","Business"],["scale","Compliance"],["handshake","Partners"],["award","Awards"],["trophy","Wins"],["badge-check","Certified"]]],["Government and acquisition",[["landmark","Government"],["building-2","Agency"],["stamp","Approval"],["file-check","Submitted"],["gavel","Protests"],["circle-dollar-sign","Funding"],["receipt","Pricing"],["scroll-text","Policy"]]],["Analytics",[["chart-line","Trends"],["chart-column","Comparison"],["chart-pie","Share"],["trending-up","Growth"],["chart-scatter","Correlation"],["table","Tables"],["sigma","Statistics"],["calculator","Cost"]]],["Status",[["circle-check","Complete"],["triangle-alert","Warning"],["octagon-alert","Critical"],["circle-x","Failed"],["info","Note"],["circle-pause","On hold"],["clock-alert","Late"],["circle-dashed","Not started"]]],["People and training",[["users","Teams"],["graduation-cap","Training"],["presentation","Briefings"],["book-open","Reading"],["mic","Speaking"],["video","Video"],["message-square","Discussion"],["lightbulb","Ideas"]]],["Research and media",[["library","Library"],["newspaper","Articles"],["quote","Quotes"],["pen-line","Writing"],["notebook-pen","Notes"],["play","Play"],["clapperboard","Production"],["podcast","Podcast"]]],["Planning and delivery",[["calendar-check","Schedule"],["clock","Deadlines"],["hourglass","Lead time"],["milestone","Milestones"],["flag","Goals"],["list-checks","Tasks"],["kanban","Workflow"],["repeat","Iteration"]]],["Web and navigation",[["arrow-right","Next"],["external-link","External link"],["download","Download"],["link","Link"],["search","Search"],["menu","Menu"],["mail","Email"],["share-2","Share"]]]];
+const ICON_LIST = [["brain-circuit","AI"],["cpu","Compute"],["bot","Autonomy"],["sparkles","Generative AI"],["database","Data"],["server","Servers"],["cloud","Cloud"],["binary","Code"],["radar","Sensing"],["radio-tower","EW and comms"],["antenna","Antennas"],["satellite-dish","Ground station"],["satellite","Space"],["audio-waveform","Signals"],["scan-eye","ISR"],["binoculars","Observation"],["wifi","Wi-Fi"],["signal","Signal strength"],["router","Routers"],["cable","Cabling"],["radio","Radio"],["zap","Power"],["ethernet-port","Ports"],["chart-network","Network graph"],["crosshair","Targeting"],["target","Objectives"],["waypoints","Mission plan"],["route","Routes"],["map","Maps"],["compass","Navigation"],["layers","Layers"],["network","Networks"],["plane","Air"],["ship","Maritime"],["rocket","Launch"],["truck","Ground"],["mountain","Terrain"],["globe","Global"],["package","Supply"],["warehouse","Depot"],["shield-check","Assurance"],["shield-alert","Threats"],["lock","Security"],["key-round","Access"],["fingerprint","Identity"],["bug","Exploits"],["server-cog","Systems"],["user-check","Clearances"],["flask-conical","Test"],["clipboard-check","Evaluation"],["gauge","Metrics"],["activity","Telemetry"],["ruler","Measurement"],["wrench","Maintenance"],["microscope","Research"],["timer","Timing"],["file-text","Proposals"],["signature","Contracts"],["briefcase","Business"],["scale","Compliance"],["handshake","Partners"],["award","Awards"],["trophy","Wins"],["badge-check","Certified"],["landmark","Government"],["building-2","Agency"],["stamp","Approval"],["file-check","Submitted"],["gavel","Protests"],["circle-dollar-sign","Funding"],["receipt","Pricing"],["scroll-text","Policy"],["chart-line","Trends"],["chart-column","Comparison"],["chart-pie","Share"],["trending-up","Growth"],["chart-scatter","Correlation"],["table","Tables"],["sigma","Statistics"],["calculator","Cost"],["circle-check","Complete"],["triangle-alert","Warning"],["octagon-alert","Critical"],["circle-x","Failed"],["info","Note"],["circle-pause","On hold"],["clock-alert","Late"],["circle-dashed","Not started"],["users","Teams"],["graduation-cap","Training"],["presentation","Briefings"],["book-open","Reading"],["mic","Speaking"],["video","Video"],["message-square","Discussion"],["lightbulb","Ideas"],["library","Library"],["newspaper","Articles"],["quote","Quotes"],["pen-line","Writing"],["notebook-pen","Notes"],["play","Play"],["clapperboard","Production"],["podcast","Podcast"],["calendar-check","Schedule"],["clock","Deadlines"],["hourglass","Lead time"],["milestone","Milestones"],["flag","Goals"],["list-checks","Tasks"],["kanban","Workflow"],["repeat","Iteration"],["arrow-right","Next"],["external-link","External link"],["download","Download"],["link","Link"],["search","Search"],["menu","Menu"],["mail","Email"],["share-2","Share"]];
+
+/* The ST badge, exact artwork, scaled for preview only. */
+const BADGE = {"white": "data:image/png;base64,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", "black": "data:image/png;base64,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"};
+
+/* Color math */
+const rgbOf = h => { h = h.replace('#', ''); return [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)); };
+const cmykOf = h => {
+  const [r, g, b] = rgbOf(h).map(v => v / 255); const k = 1 - Math.max(r, g, b);
+  if (k >= 1) return [0, 0, 0, 100];
+  return [(1 - r - k) / (1 - k), (1 - g - k) / (1 - k), (1 - b - k) / (1 - k), k].map(v => Math.round(v * 100));
+};
+const lum = h => rgbOf(h).map(v => { v /= 255; return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); })
+  .reduce((a, v, i) => a + v * [0.2126, 0.7152, 0.0722][i], 0);
+const ratio = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+const fmtRatio = r => (Math.round(r * 10) / 10).toFixed(1) + ':1';
+const grade = r => r >= 7 ? ['AAA', 'g-aaa'] : r >= 4.5 ? ['AA', 'g-aa'] : r >= 3 ? ['Large + UI only', 'g-lg'] : ['Fail', 'g-fail'];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const col = (o, k) => !k ? null : (k[0] === '#' ? k : o.m[k]);
+const cname = (o, hex) => { const c = o.colors.find(x => x.hex.toUpperCase() === hex.toUpperCase()); return c ? c.name : (hex.toUpperCase() === '#FFFFFF' ? 'White' : hex); };
+const fam = s => s.split(',')[0].replace(/'/g, '');
+const markDot = (o, c) => o.mark ? `<span style="color:${c}">.</span>` : '';
+const badgeFor = bg => (Math.max(...rgbOf(bg)) > 200 && ratio('#000000', bg) > 7) ? 'black' : 'white';
+const badgeImg = (bg, cls) => `<img class="${cls}" src="${BADGE[badgeFor(bg)]}" alt="">`;
+const headCss = (o, w) => `font-family:${o.fonts.head};font-weight:${w || o.fonts.headW};${o.fonts.track ? 'letter-spacing:' + o.fonts.track + ';' : ''}`;
+
+const COPY = {
+  coverTitle: 'Operational Test for AI-Enabled Systems',
+  coverSub: "A practitioner's guide for program offices and test teams",
+  author: 'Shane Turner, DBA | S&amp;L Milestone Solutions',
+  slideTitle: 'Fielding AI at Mission Speed',
+  slideSub: 'What test and evaluation teaches defense AI programs',
+  slideMeta: 'Shane Turner, DBA · S&amp;L Milestone Solutions · October 2026',
+  csTitle: 'Where AI programs stall',
+  bullets: ['Test data arrives after the design is frozen', 'Evaluation criteria change between milestones', 'No baseline for human and machine performance'],
+  h1: 'Defense AI that holds up on the range',
+  lede: 'Research, training and advisory work from 20 years in defense test and evaluation, electronic warfare and capture.',
+  stats: [['$1B+', 'in winning proposals authored'], ['20+ yrs', 'in defense test, EW and capture'], ['DBA', 'research on defense engineering teams']]
+};
+
+function mkCover(o) {
+  const m = o.m, c = o.mock.cover, f = o.fonts;
+  const T = col(o, c.title), R = col(o, c.rule);
+  const ui = `font-family:${f.ui}`;
+  const titleSize = c.big || c.style === 'rules' ? 'font-size:6.54cqw;' : '';
+  const foot = `<div class="cv-foot" style="${ui};color:${m.mid}"><span>st-dba.com</span><span>October 2026</span></div>`;
+  const kicker = color => `<div class="cv-kicker" style="${ui};color:${color}">White paper</div>`;
+  let inner = '';
+  if (c.style === 'band') {
+    inner = `<div class="cv-band" style="background:${col(o, c.band)}"></div>
+      ${badgeImg(col(o, c.band), 'cv-badge')}
+      <div class="cv-block">${kicker(m.accentText)}
+        <div class="cv-title" style="${headCss(o)}color:${T}">${COPY.coverTitle}</div>
+        <div class="cv-sub" style="font-family:${f.body};color:${m.mid}">${COPY.coverSub}</div>
+        <div class="cv-rule" style="background:${R}"></div>
+        <div class="cv-author" style="${ui};color:${m.text}">${COPY.author}</div></div>${foot}`;
+  } else if (c.style === 'half') {
+    inner = `<div class="cv-half" style="background:${col(o, c.band)}"></div>
+      ${badgeImg(col(o, c.band), 'cv-badge')}
+      <div class="cv-block" style="top:27cqw">${kicker(m.darkAccent)}
+        <div class="cv-title" style="${headCss(o)}color:${T}">${COPY.coverTitle}</div>
+        <div class="cv-sub" style="font-family:${f.body};color:${m.darkAccent}">${COPY.coverSub}</div></div>
+      <div class="cv-block" style="top:78cqw"><div class="cv-rule" style="background:${m.primary};margin-top:0"></div>
+        <div class="cv-author" style="${ui};color:${m.text}">${COPY.author}</div></div>${foot}`;
+  } else if (c.style === 'rules') {
+    inner = `${badgeImg(m.bg, 'cv-badge')}
+      <div class="cv-block" style="top:34cqw"><div class="cv-hr" style="background:${m.text}"></div>
+        <div class="cv-kicker" style="${ui};color:${m.accent};margin:2.6cqw 0 2.2cqw">White paper</div>
+        <div class="cv-title" style="${headCss(o)}${titleSize}color:${T}">${COPY.coverTitle}</div>
+        <div class="cv-sub" style="font-family:${f.body};color:${m.mid};font-style:italic">${COPY.coverSub}</div>
+        <div class="cv-hr" style="background:${m.text};margin-top:3.4cqw"></div>
+        <div class="cv-author" style="${ui};color:${m.text};font-variant:small-caps;letter-spacing:.06em;margin-top:2.6cqw">${COPY.author}</div></div>${foot}`;
+  } else {
+    inner = `${badgeImg(m.bg, 'cv-badge')}
+      <div class="cv-block">${kicker(m.accentText)}
+        <div class="cv-title" style="${headCss(o)}${titleSize}color:${T}">${COPY.coverTitle}${markDot(o, m.accent)}</div>
+        <div class="cv-sub" style="font-family:${f.body};color:${m.mid}">${COPY.coverSub}</div>
+        ${o.mark ? '<div style="height:6cqw"></div>' : `<div class="cv-rule" style="background:${R}"></div>`}
+        <div class="cv-author" style="${ui};color:${m.text}">${COPY.author}</div></div>${foot}`;
+  }
+  return `<div class="proof"><span class="crop c1"></span><span class="crop c2"></span><span class="crop c3"></span><span class="crop c4"></span>
+    <div class="mk cv" style="background:${m.bg};color:${m.text}" role="img" aria-label="${o.name} document cover">${inner}</div></div>`;
+}
+
+function mkTitle(o) {
+  const m = o.m, s = o.mock.slide, f = o.fonts;
+  const bg = col(o, s.bg), T = col(o, s.title), S = col(o, s.sub), B = col(o, s.bar);
+  return `<div class="mk ts" style="background:${bg}" role="img" aria-label="${o.name} title slide">
+    ${badgeImg(bg, 'ts-badge')}
+    <div class="ts-block"><div class="ts-title" style="${headCss(o, f.slideW)}color:${T}">${COPY.slideTitle}${markDot(o, m.darkAccent)}</div>
+      <div class="ts-sub" style="font-family:${f.ui};color:${S}">${COPY.slideSub}</div></div>
+    <div class="ts-meta" style="font-family:${f.ui};color:${S}">${COPY.slideMeta}</div></div>`;
+}
+
+function barPath(x, y, w, h, r) {
+  r = Math.min(r, h / 2, w);
+  return `M${x} ${y}h${w - r}a${r} ${r} 0 0 1 ${r} ${r}v${h - 2 * r}a${r} ${r} 0 0 1 -${r} ${r}h-${w - r}z`;
+}
+
+function mkContent(o) {
+  const m = o.m, c = o.mock.content, f = o.fonts;
+  const T = col(o, c.title), H = col(o, c.hi);
+  const ctx = `color-mix(in srgb, ${m.mid} 34%, ${m.bg})`;
+  const data = [['Requirements', 4], ['Data collection', 11], ['Model training', 6], ['Integration', 9], ['Operational test', 14]];
+  const x0 = 128, scale = 13.5;
+  let rows = '';
+  data.forEach(([name, v], i) => {
+    const y = 62 + i * 46, hi = i === data.length - 1, w = v * scale;
+    rows += `<text x="${x0 - 10}" y="${y + 17}" text-anchor="end" font-size="14" fill="${m.text}">${name}</text>
+      <path d="${barPath(x0, y, w, 24, 4)}" fill="${hi ? H : ctx}"/>
+      <text x="${x0 + w + 7}" y="${y + 17}" font-size="14" font-weight="${hi ? 700 : 400}" fill="${hi ? m.text : m.mid}">${v}</text>`;
+  });
+  const svg = `<svg viewBox="0 0 360 300" style="font-family:${f.ui}" aria-hidden="true">
+    <text x="0" y="18" font-size="16" font-weight="700" fill="${m.text}">Test events slipped, by phase</text>
+    <text x="0" y="38" font-size="12.5" fill="${m.mid}">Sample data</text>
+    <line x1="${x0}" y1="54" x2="${x0}" y2="${62 + 5 * 46 - 14}" stroke="${m.line}" stroke-width="1.5"/>${rows}</svg>`;
+  const lis = COPY.bullets.map(b => `<li>${b}</li>`).join('');
+  return `<div class="mk cs" style="background:${m.bg};--dot:${H}" role="img" aria-label="${o.name} content slide">
+    <div class="cs-title" style="${headCss(o, f.slideW)}color:${T}">${COPY.csTitle}</div>
+    <div class="cs-rule" style="background:${m.mid}"></div>
+    <ul class="cs-bul" style="font-family:${f.ui};color:${m.text}">${lis}</ul>
+    <div class="cs-chart">${svg}</div>
+    <div class="cs-src" style="font-family:${f.ui};color:${m.mid}">Source: sample data for layout review</div>
+    <div class="cs-num" style="font-family:${f.ui};color:${m.mid}">4</div></div>`;
+}
+
+function mkWeb(o) {
+  const m = o.m, w = o.mock.web, f = o.fonts;
+  const wordmark = o.mark ? `Shane Turner${markDot(o, m.accent)}` : 'Shane Turner, DBA';
+  let h1 = COPY.h1 + (o.mark ? markDot(o, m.accent) : '.');
+  if (w.h1em) h1 = `Defense AI that <span style="color:${col(o, w.h1em)}">holds up on the range.</span>`;
+  const dark = w.card === 'dark';
+  const stats = COPY.stats.map(([n, l]) => `<div class="web-stat"><b style="${dark ? `font-family:${f.mono};font-weight:500;` : headCss(o)}color:${col(o, w.num)}">${n}</b>
+    <span style="font-family:${f.ui};color:${dark ? m.line : m.mid}">${l}</span></div>`).join('');
+  const card = `<div class="web-card" style="background:${dark ? m.dark : m.bg};border-color:${dark ? m.dark : m.mid}">${stats}</div>`;
+  return `<div class="mk web" role="img" aria-label="${o.name} website hero">
+    <div class="web-bar"><i></i><i></i><i></i><div class="web-url">st-dba.com</div></div>
+    <div class="web-body" style="background:${m.bg}">
+      <div class="web-nav"><div class="web-mark" style="${headCss(o)}color:${m.text}">${wordmark}</div>
+        <div class="web-links" style="font-family:${f.ui};color:${m.text}"><span>Research</span><span>Training</span><span>Advisory</span><span>Video</span></div></div>
+      <div class="web-hero"><div>
+        <div class="web-eyebrow" style="font-family:${w.eyebrowMono ? f.mono : f.ui};font-weight:600;color:${col(o, w.eyebrow)}">Defense AI · Test · Capture</div>
+        <div class="web-h1" style="${headCss(o)}color:${col(o, w.h1)}">${h1}</div>
+        <div class="web-lede" style="font-family:${f.body};color:${m.mid}">${COPY.lede}</div>
+        <div class="web-act" style="font-family:${f.ui}"><span class="web-btn" style="background:${col(o, w.btnBg)};color:${col(o, w.btnFg)};font-weight:600">Read the research</span>
+          <span class="web-link" style="color:${col(o, w.link)}">Watch on YouTube</span></div></div>${card}</div></div></div>`;
+}
+
+function mkThumb(o) {
+  const t = o.mock.thumb, f = o.fonts;
+  const bg = col(o, t.bg), H = col(o, t.head), E = col(o, t.em);
+  const wt = t.weight || f.thumbW || f.slideW || f.headW;
+  const em = t.emStyle === 'underline' ? `<span class="u" style="text-decoration-color:${E}">AI</span>`
+    : t.emStyle === 'box' ? `<span class="bx" style="background:${col(o, t.box)};color:${E}">AI</span>` : `<span style="color:${E}">AI</span>`;
+  const font = t.font ? `font-family:${t.font};font-weight:${wt};` : headCss(o, wt);
+  return `<div class="mk th" style="background:${bg}" role="img" aria-label="${o.name} YouTube thumbnail">
+    <div class="th-head" style="${font}color:${H}">Red-Team<br>Your ${em}</div>
+    <svg class="th-face" viewBox="0 0 360 500" aria-hidden="true"><g fill="${H}" fill-opacity=".16"><circle cx="180" cy="160" r="94"/>
+      <path d="M14 500C24 352 104 296 180 296S336 352 346 500Z"/></g></svg>
+    <div class="th-time">14:32</div></div>`;
+}
+
+function propBar(o, cls) {
+  return `<div class="prop ${cls || ''}" role="img" aria-label="Color proportions">${o.prop.map(([k, p, l]) =>
+    `<i style="flex:${p} 1 0;background:${o.m[k]}" title="${esc(l)} ${p}%"></i>`).join('')}</div>`;
+}
+
+const ICON_STYLE = {
+  A1: { sw: 1.75, cap: 'round', line: 'primary', tile: { shape: 'circle', bg: 'primary', fg: '#FFFFFF' },
+        note: '1.75 stroke on a 24 px grid with rounded ends, in Ink Navy. Tiles are navy circles.' },
+  A2: { sw: 2, cap: 'square', line: 'primary', tile: { shape: 'square', r: 0, bg: 'dark', fg: 'accent' },
+        note: '2 stroke on a 24 px grid with square-cut ends, in Graphite. Tiles are sharp Carbon Black squares with orange icons.' },
+  A3: { sw: 1.5, cap: 'square', line: 'primary', tile: { shape: 'square', r: 3, bg: 'dark', fg: 'accent' },
+        note: '1.5 stroke on a 24 px grid with square-cut ends, like instrument markings, in Gunmetal. Tiles are Night Range squares with amber icons.' },
+  A4: { sw: 1.25, cap: 'round', line: 'primary', tile: { shape: 'circle', bg: 'primary', fg: 'onDark' },
+        note: '1.25 stroke on a 24 px grid with rounded ends, in Forest. Tiles are forest circles.' },
+  B1: { sw: 2, cap: 'round', line: 'primary', tile: { shape: 'square', r: 12, bg: 'primary', fg: '#FFFFFF' },
+        note: '2 stroke on a 24 px grid with rounded ends, in Ultramarine. Tiles are full ultramarine squares.' },
+  B2: { sw: 1.25, cap: 'round', line: 'text', tile: { shape: 'circle', bg: 'bg', fg: 'text', ring: 'text' },
+        note: '1.25 stroke on a 24 px grid with rounded ends, in Ink. Tiles are hairline rings, like a printed index.' },
+  B3: { sw: 1.5, cap: 'round', line: 'text', tile: { shape: 'square', r: 10, bg: 'primary', fg: '#FFFFFF', dot: 'darkAccent' },
+        note: '1.5 stroke on a 24 px grid with rounded ends, in Ink. Tiles are ink squares that carry the violet dot.' },
+  B4: { sw: 1.25, cap: 'round', line: 'primary', tile: { shape: 'circle', bg: 'primary', fg: 'onDark' },
+        note: '1.25 stroke on a 24 px grid with rounded ends, in Espresso. Tiles are espresso circles.' }
+};
+ICON_STYLE.C1 = Object.assign({}, ICON_STYLE.A3, { tile: { shape: 'square', r: 3, bg: 'accent', fg: 'dark' },
+  note: '1.5 stroke on a 24 px grid with square-cut ends, in Gunmetal. Tiles are amber squares with Night Range icons, matching the video art.' });
+ICON_STYLE.C2 = Object.assign({}, ICON_STYLE.A3);
+ICON_STYLE.C3 = Object.assign({}, ICON_STYLE.A3, { tile: { shape: 'square', r: 3, bg: 'dark', fg: 'darkAccent' },
+  note: '1.5 stroke on a 24 px grid with square-cut ends, in Gunmetal. Tiles are Night Range squares with Ember icons.' });
+
+const FEATS = [
+  ['flask-conical', 'Test and evaluation', 'Plans and ranges that prove AI before it fields.'],
+  ['brain-circuit', 'AI integration', 'Models that hold up under real data and real threats.'],
+  ['file-text', 'Capture and proposals', 'Strategy and writing behind $1B+ in wins.']
+];
+
+function iconSvg(n, px, color, st) {
+  return `<svg viewBox="0 0 24 24" width="${px}" height="${px}" fill="none" stroke="${color}" stroke-width="${st.sw}" stroke-linecap="${st.cap}"
+    stroke-linejoin="${st.cap === 'square' ? 'miter' : 'round'}" stroke-miterlimit="4" aria-hidden="true">${ICONS[n]}</svg>`;
+}
+
+function iconTile(o, n, px) {
+  const st = ICON_STYLE[o.id], t = st.tile;
+  const rad = t.shape === 'circle' ? '50%' : Math.round((t.r || 0) * px / 56) + 'px';
+  const ring = t.ring ? `box-shadow:inset 0 0 0 1px ${col(o, t.ring)};` : '';
+  return `<span class="ic-tile" style="width:${px}px;height:${px}px;background:${col(o, t.bg)};border-radius:${rad};${ring}">${iconSvg(n, Math.round(px * 0.5), col(o, t.fg), st)}${t.dot ? `<i style="background:${col(o, t.dot)}"></i>` : ''}</span>`;
+}
+
+function markParts(o) {
+  const t = o.mock.thumb;
+  return {
+    bg: col(o, t.bg), fg: col(o, t.head), mark: t.emStyle === 'box' ? col(o, t.box) : col(o, t.em), dot: t.emStyle === 'underline',
+    font: t.font ? `font-family:${t.font};font-weight:${t.weight || 700};` : headCss(o, o.fonts.thumbW || o.fonts.slideW || o.fonts.headW)
+  };
+}
+
+function mkAvatar(o, px, label) {
+  const p = markParts(o);
+  return `<span class="av" style="width:${px}px;height:${px}px;background:${p.bg}" role="img" aria-label="${o.name} ${label || 'channel avatar'}">${badgeImg(p.bg, 'av-badge')}</span>`;
+}
+
+function mkFav(o, px) { return mkAvatar(o, px, 'favicon'); }
+
+function mkIconBoard(o) {
+  const st = ICON_STYLE[o.id], m = o.m, f = o.fonts, lab = `font-family:${f.mono};color:${m.mid}`;
+  const grid = ICON_GROUPS.map(([g, items]) => `<div class="ic-group"><div class="ic-gh" style="${headCss(o, Math.min(o.fonts.headW, 600))}color:${m.text}">${g}</div>
+    <div class="ic-grid">${items.map(([n, l]) => `<div class="ic-cell">${iconSvg(n, 28, col(o, st.line), st)}<span style="font-family:${f.ui};color:${m.mid}">${l}</span></div>`).join('')}</div></div>`).join('');
+  const tiles = ['brain-circuit', 'radar', 'radio-tower', 'shield-check', 'flask-conical', 'network', 'file-text', 'presentation'].map(n => iconTile(o, n, 56)).join('');
+  const feats = FEATS.map(([n, h, t]) => `<div>${iconTile(o, n, 44)}<div><b style="${headCss(o)}color:${m.text}">${h}</b>
+    <p style="font-family:${f.body};color:${m.mid}">${t}</p></div></div>`).join('');
+  return `<div class="ic-proof" style="background:${m.bg};color:${m.text};--ic-line:${m.line}"><div class="s-lab" style="${lab}">Line icons · ${ICON_LIST.length} in ${ICON_GROUPS.length} groups</div><div class="ic-groups">${grid}</div></div>
+    <div class="ic-proof" style="background:${m.bg};color:${m.text}"><div class="s-lab" style="${lab}">Tiles for slides and the website</div><div class="ic-tiles">${tiles}</div>
+      <div class="s-lab" style="${lab};margin-top:6px">In use</div><div class="ic-feat">${feats}</div></div>
+    <div class="marks"><div class="mark-card"><div class="label">YouTube channel avatar</div>
+        <div class="mark-row">${mkAvatar(o, 120)}<div class="chan">${mkAvatar(o, 48)}<div><b>Shane Turner, DBA</b><span>48 px, the smallest size that keeps the badge at its 32 px minimum</span></div></div></div></div>
+      <div class="mark-card"><div class="label">Website favicon</div>
+        <div class="mark-row">${mkFav(o, 64)}${mkFav(o, 48)}<span class="mark-note">Exported at 48, 180 and 512 px. Browsers scale the 48 px file for tabs.</span></div></div></div>`;
+}
+
+function mkIconCompare(o) {
+  const st = ICON_STYLE[o.id];
+  const names = ['brain-circuit', 'radar', 'radio-tower', 'crosshair', 'shield-check', 'network', 'flask-conical', 'file-text'];
+  return `<div class="ic-mini" style="background:${o.m.bg}"><div class="ic-mini-grid">${names.map(n => iconSvg(n, 22, col(o, st.line), st)).join('')}</div>
+    <div class="ic-mini-row">${iconTile(o, 'brain-circuit', 48)}${iconTile(o, 'radar', 48)}${mkAvatar(o, 48)}</div></div>`;
+}
+
+/* Color vision verdicts and the palettes outside the candidate set. Shared by the board and the plugin generator. */
+const CVD_VERDICT = {
+  A1: ['ok', 'Navy, Steel and Brick stay distinct for every type. In black-and-white print, Steel and Brick turn the same gray, so never let those two mark different things.'],
+  A2: ['watch', 'For red-blind viewers, orange on Carbon Black drops from 5.0:1 to 3.8:1. Keep orange text and button labels bold, at 14 pt or larger.'],
+  A3: ['ok', 'Gunmetal, Instrument Blue and Amber differ in lightness and sit on the blue-yellow axis that red-green colorblind people see well. Amber stays off light backgrounds, as the rules already say.'],
+  A4: ['ok', 'Ink Blue replaced Claret in November 2026. Claret looked identical to Forest for red-green colorblind viewers and in black-and-white print. Ink Blue stays distinct from Forest and Sage Gray for red-blind and green-blind viewers and passes AA on Ivory. In black-and-white print it matches Sage Gray, so pull quotes keep their size and italics.'],
+  B1: ['ok', 'One blue with black and white is about as colorblind-safe as a palette gets. Blue text drops from AAA to AA for red-blind viewers, still a pass.'],
+  B2: ['watch', 'Deep Teal reads as gray to red-green colorblind viewers, so teal links look like Warm Gray text. Underline every link and never let teal be the only signal.'],
+  B3: ['ok', 'Violet reads as blue to red-green colorblind viewers, but the mark still stands out against black and white.'],
+  B4: ['watch', 'Sienna text drops from 4.6:1 to 4.2:1 for green-blind viewers, under AA. Use Sienna for rules and large text only.'],
+  C1: ['ok', 'Same colors as A3. The reversed-out highlight block works for every type because it relies on shape as well as color.'],
+  C2: ['ok', 'Same colors as A3, so the same result.'],
+  C3: ['watch', 'Brick darkens for red-blind viewers and moves closer to Gunmetal. It stays distinguishable, but keep Brick on light backgrounds and never on Night Range.'],
+  'deep-harbor': ['ok', 'Teal darkened to #0C737C in November 2026, so teal text now passes AA for every type. Amber numbers go on the navy band, never on white (2.1:1).'],
+  'slate-copper': ['watch', 'Colors stay distinct for every type. Copper is too light for small text (4.1:1) and Sand fails on white (2.5:1), so keep Copper to large headings and Sand to fills and rules.'],
+  signal: ['watch', 'Sky and Teal merge for blue-blind viewers and in grayscale, and both are too light for text (about 3:1). Use them as fills with Ink text on top, never as text.'],
+  'forest-gold': ['watch', 'Forest and Gold stay distinct for every type. Sage is too light for small text (3.3:1) and Gold fails on white (2.4:1), so keep Sage to large headings and Gold to fills, rules and large numbers on Forest.'],
+  'oxblood-ink': ['watch', 'Oxblood and Slate Blue move close together for green-blind viewers and turn the same gray in print. Keep them out of the same chart or legend.'],
+  'violet-sharp': ['ok', 'Violet darkened to #6454D6 in November 2026, so violet text passes AA for every type. Violet reads as blue to red-green colorblind viewers but stays distinct. Cyan is for fills and large text only.'],
+  sl: ['ok', 'An all-blue palette separated by lightness, the safest structure there is. Light Marine is for borders and fills, never text. Table headers on Light Marine use Obsidian text (5.5:1), not white (3.1:1).']
+};
+const CVD_LABEL = { ok: 'Holds up', watch: 'Watch', fix: 'Fix' };
+
+const CVD_EXTRA = [
+  { id: 'deep-harbor', group: 'cur', name: 'Deep Harbor', tag: 'Current default', c: ['#14284B', '#0C737C', '#E0A83D'], em: ['#14284B', '#FFFFFF', '#E0A83D'] },
+  { id: 'slate-copper', group: 'cur', name: 'Slate & Copper', tag: 'Editorial, warm', c: ['#37414D', '#B5623A', '#C99B6E'], em: ['#37414D', '#FFFFFF', '#C99B6E'] },
+  { id: 'signal', group: 'cur', name: 'Signal', tag: 'Tech-forward', c: ['#1B39C4', '#5B8DEF', '#12B3A6'], em: ['#1B39C4', '#FFFFFF', '#12B3A6'] },
+  { id: 'forest-gold', group: 'cur', name: 'Forest & Gold', tag: 'Established, premium', c: ['#1C4A3A', '#6E8F7D', '#C9A227'], em: ['#1C4A3A', '#FFFFFF', '#C9A227'] },
+  { id: 'oxblood-ink', group: 'cur', name: 'Oxblood & Ink', tag: 'Academic', c: ['#6E1F2E', '#3A4A63', '#B08A46'], em: ['#6E1F2E', '#FFFFFF', '#B08A46'] },
+  { id: 'violet-sharp', group: 'cur', name: 'Violet Sharp', tag: 'Intellectual, modern', c: ['#3B2E8C', '#6454D6', '#16A5C0'], em: ['#3B2E8C', '#FFFFFF', '#16A5C0'] },
+  { id: 'sl', group: 'sl', name: 'Obsidian & Marine', tag: 'S&L Milestone Solutions', c: ['#1C1C1E', '#1E5470', '#5A9AB5'], em: ['#1C1C1E', '#FFFFFF', '#5A9AB5'] }
+];
+
+/* Color vision: Machado, Oliveira & Fernandes (2009) dichromacy at full strength (the worst case),
+   applied in linear RGB, plus monochromacy. The same matrices drive the View as filters. */
+const CVD_M = {
+  protan: [[0.152286, 1.052583, -0.204868], [0.114503, 0.786281, 0.099216], [-0.003882, -0.048116, 1.051998]],
+  deutan: [[0.367322, 0.860646, -0.227968], [0.280085, 0.672501, 0.047413], [-0.011820, 0.042940, 0.968881]],
+  tritan: [[1.255528, -0.076749, -0.178779], [-0.078411, 0.930809, 0.147602], [0.004733, 0.691367, 0.303900]]
+};
+const CVD_TYPES = [['normal', 'Normal'], ['protan', 'Red-blind'], ['deutan', 'Green-blind'], ['tritan', 'Blue-blind'], ['mono', 'No color']];
+const cvClamp = v => Math.min(1, Math.max(0, v));
+function cvdHex(h, t) {
+  if (t === 'normal') return h;
+  const c = rgbOf(h).map(v => { v /= 255; return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); });
+  let o;
+  if (t === 'mono') { const y = 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; o = [y, y, y]; }
+  else o = CVD_M[t].map(r => cvClamp(r[0] * c[0] + r[1] * c[1] + r[2] * c[2]));
+  return '#' + o.map(v => {
+    v = v <= 0.0031308 ? 12.92 * v : 1.055 * Math.pow(v, 1 / 2.4) - 0.055;
+    return Math.round(cvClamp(v) * 255).toString(16).padStart(2, '0').toUpperCase();
+  }).join('');
+}
+
+function cvdEntry(o) {
+  const m = o.m, t = o.mock.thumb;
+  const c = [...new Set([m.primary, m.secondary, m.accent, m.darkAccent].map(h => h.toUpperCase()))].slice(0, 4);
+  const style = t.emStyle || 'color';
+  const e = { id: o.id, group: o.set, name: `${o.id} ${o.name}`, tag: o.tag, c,
+    em: [col(o, t.bg), col(o, t.head), style === 'box' ? col(o, t.em) : col(o, t.em)], style, box: t.box ? col(o, t.box) : null };
+  return e;
+}
+
+function cvdRow(e, set, labels) {
+  return `<div class="cv-row">${CVD_TYPES.map(([t, l]) => {
+    const em = set.em.map(h => cvdHex(h, t)), box = e.box ? cvdHex(e.box, t) : null;
+    const word = e.style === 'box' ? `<b style="background:${box};color:${em[2]};padding:2px 4px">AI</b>`
+      : e.style === 'underline' ? `<b style="color:${em[1]};text-decoration:underline;text-decoration-color:${em[2]};text-decoration-thickness:2px;text-underline-offset:2px">AI</b>`
+      : `<b style="color:${em[2]}">AI</b>`;
+    return `<div class="cv-col">${labels ? `<small>${l}</small>` : ''}
+      <div class="cv-bar" role="img" aria-label="${l}">${set.c.map(h => `<i style="background:${cvdHex(h, t)}"></i>`).join('')}</div>
+      <div class="cv-chip" style="background:${em[0]};color:${em[1]}"><span>Your&nbsp;${word}</span></div></div>`;
+  }).join('')}</div>`;
+}
+
+function cvdCard(e) {
+  const [lvl, note] = CVD_VERDICT[e.id];
+  return `<article class="cv-card"><div class="cv-head"><div><b>${esc(e.name)}</b> <span>${esc(e.tag)}</span></div>
+    <span class="verdict v-${lvl}">${CVD_LABEL[lvl]}</span></div>
+    ${cvdRow(e, e, true)}
+    ${e.fix ? `<div class="cv-fixlab">${esc(e.fix.label)}</div>${cvdRow(e, e.fix, false)}` : ''}
+    <p class="cv-note">${esc(note)}</p></article>`;
+}
+
+function renderCvd() {
+  const all = OPTIONS.map(cvdEntry).concat(CVD_EXTRA);
+  const groups = [['A', 'Set A · Defense-informed'], ['B', 'Set B · Cross-industry'], ['C', 'Set C · Variations on A3'], ['cur', 'Palettes in use today'], ['sl', 'S&L Milestone Solutions']];
+  const tally = { ok: [], watch: [], fix: [] };
+  all.forEach(e => tally[CVD_VERDICT[e.id][0]].push(e.name));
+  document.getElementById('cv-sum').innerHTML = ['ok', 'watch', 'fix'].map(k => `<div class="cv-tally"><span class="verdict v-${k}">${CVD_LABEL[k]}</span>
+    <b>${tally[k].length}</b><p>${esc(tally[k].join(', ') || 'None')}</p></div>`).join('');
+  document.getElementById('cv-groups').innerHTML = groups.map(([g, title]) => `<div class="cv-group"><h3 class="cmp-h">${title}</h3>
+    <div class="cv-cards">${all.filter(e => e.group === g).map(cvdCard).join('')}</div></div>`).join('');
+}
+
+function setCvd(v) {
+  if (v === 'normal') delete document.body.dataset.cvd; else document.body.dataset.cvd = v;
+  document.querySelectorAll('select[data-cvd-pick]').forEach(s => { s.value = v; s.classList.toggle('on', v !== 'normal'); });
+}
+document.addEventListener('change', e => { if (e.target.matches && e.target.matches('select[data-cvd-pick]')) setCvd(e.target.value); });
+renderCvd();
+
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage unavailable */ } }
+};
+const byId = id => OPTIONS.find(o => o.id === id);
+const sigColor = o => lum(o.m.primary) < 0.015 ? o.m.accent : o.m.primary;
+let shortlist = new Set(store.get('bb-shortlist', []).filter(byId));
+let current = byId(store.get('bb-current', 'A3')) ? store.get('bb-current', 'A3') : 'A3';
+let cmpMode = store.get('bb-cmp', 'thumb');
+let cmpShort = false;
+const SETNAME = { A: 'Defense-informed', B: 'Cross-industry', C: 'Variations on A3' };
+const COLS = { 1: 3, 2: 3, 3: 3, 4: 4, 5: 5, 6: 3, 7: 4, 8: 4, 9: 3, 10: 5, 11: 4 };
+const STAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.6 5.5 6 .8-4.4 4.1 1.1 5.9L12 16.6l-5.3 2.9 1.1-5.9-4.4-4.1 6-.8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>';
+const ICON_YES = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const ICON_NO = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
+const DVNOTE = {
+  A1: 'Order changed from the report: Cyan and Gray no longer sit side by side. Next to each other they are hard to tell apart even with full color vision.',
+  B2: 'Order changed from the report to Paul Tol’s published order, so Cyan and Gray no longer sit side by side.',
+  B4: 'Order changed from the report to Paul Tol’s published order, so Cyan and Gray no longer sit side by side.',
+  A2: 'Order changed from the report: Bluish Green and Reddish Purple no longer sit side by side. They were too close for readers with red-green color blindness.',
+  B3: 'Order changed from the report: Bluish Green and Reddish Purple no longer sit side by side. They were too close for readers with red-green color blindness.'
+};
+
+let toastTimer;
+function toast(msg) {
+  const t = document.getElementById('toast'); t.textContent = msg; t.classList.add('on');
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('on'), 1600);
+}
+async function copyText(text, el) {
+  try { await navigator.clipboard.writeText(text); toast('Copied ' + text); }
+  catch (e) { try { window.getSelection().selectAllChildren(el); } catch (e2) { /* ignore */ } toast('Selected ' + text + '. Copy it from here.'); }
+}
+function toggleStar(id) {
+  shortlist.has(id) ? shortlist.delete(id) : shortlist.add(id);
+  store.set('bb-shortlist', [...shortlist]);
+  renderOverview(); renderDetail(false); renderCompare();
+}
+
+function renderOverview() {
+  ['A', 'B', 'C'].forEach(set => {
+    const list = OPTIONS.filter(o => o.set === set), el = document.getElementById('ov-' + set);
+    el.classList.toggle('n3', list.length === 3);
+    el.innerHTML = list.map(o => `
+      <article class="ov-card${o.id === current ? ' is-sel' : ''}">
+        <button class="ov-open" data-open="${o.id}" aria-label="Open ${o.id} ${esc(o.name)}">
+          <div class="ov-bar">${o.prop.map(([k, p]) => `<i style="flex:${p} 1 0;background:${o.m[k]}"></i>`).join('')}</div>
+          <div class="ov-body"><span class="label">${o.id}</span>
+            <div class="ov-name" style="${headCss(o)}">${esc(o.name)}</div>
+            <div class="ov-tag">${esc(o.tag)}</div>
+            <div class="ov-font">${fam(o.fonts.head)}${fam(o.fonts.body) !== fam(o.fonts.head) ? ' + ' + fam(o.fonts.body) : ''}</div>
+            ${o.badge ? `<span class="badge">${o.badge}</span>` : ''}</div></button>
+        <button class="star" data-star="${o.id}" aria-pressed="${shortlist.has(o.id)}" aria-label="Shortlist ${o.id}">${STAR}</button>
+      </article>`).join('');
+  });
+}
+
+function renderSwitch() {
+  const row = document.getElementById('switch');
+  row.innerHTML = OPTIONS.map(o =>
+    `<button class="chip" data-open="${o.id}" aria-pressed="${o.id === current}"><i style="background:${sigColor(o)}"></i>${o.id} ${esc(o.name)}</button>`).join('');
+  const on = row.querySelector('[aria-pressed="true"]');
+  if (on) row.scrollLeft = Math.max(0, on.offsetLeft - row.clientWidth / 2 + on.offsetWidth / 2);
+}
+
+function swatches(o) {
+  return o.colors.map(c => {
+    const [r, g, b] = rgbOf(c.hex), [cc, mm, yy, kk] = cmykOf(c.hex);
+    return `<div class="sw"><div class="sw-color" style="background:${c.hex}"></div><div class="sw-body">
+      <div class="sw-name">${esc(c.name)}</div><div class="sw-role">${esc(c.role)}</div>
+      <dl class="sw-vals"><dt>HEX</dt><dd><button class="copy" data-copy="${c.hex}">${c.hex}</button></dd>
+      <dt>RGB</dt><dd>${r} ${g} ${b}</dd><dt>CMYK</dt><dd>${cc} ${mm} ${yy} ${kk}</dd><dt>PMS</dt><dd>${esc(c.pms)}</dd></dl></div></div>`;
+  }).join('');
+}
+
+function specimen(o) {
+  const m = o.m, f = o.fonts, lab = `font-family:${f.mono};color:${m.mid}`;
+  const rows = [['EW-3 baseline', '312', '0.88'], ['AI cueing trial', '540', '0.92'], ['Regression run', '388', '0.91']];
+  return `<div class="spec" style="background:${m.bg};color:${m.text}">
+    <div class="s-lab" style="${lab}">Heading · ${fam(f.head)} ${f.headW}</div>
+    <div class="s-name" style="${headCss(o)}color:${m.primary}">Shane Turner, DBA${markDot(o, m.accent)}</div>
+    <div class="s-h1" style="${headCss(o)}">Fielding AI at mission speed</div>
+    <div class="s-h2" style="${headCss(o, Math.min(f.headW, 600))}">Three lessons from operational test</div>
+    <div class="s-lab" style="${lab};margin-top:8px">Body · ${fam(f.body)} 400</div>
+    <p class="s-body" style="font-family:${f.body}">Programs that treat AI like any other subsystem test it once and move on. Models drift, data ages and adversaries adapt, so the test plan has to run as long as the system does. That means instrumented ranges, labeled data that reflects the threat, and evaluation criteria fixed before the first sortie.</p>
+    <div class="s-lab" style="${lab};margin-top:8px">Data · ${fam(f.mono)}</div>
+    <div class="s-mono" style="font-family:${f.mono}">Pd = 0.92 | 1,240 sorties | FY27 Q2</div>
+    <div class="s-lab" style="${lab};margin-top:8px">Tables · ${fam(f.cond || f.ui)}</div>
+    <div class="t-scroll"><table style="font-family:${f.cond || f.ui}"><thead><tr>
+      <th style="color:${m.mid};border-color:${m.line}">Range event</th><th class="n" style="color:${m.mid};border-color:${m.line}">Sorties</th>
+      <th class="n" style="color:${m.mid};border-color:${m.line}">Pd</th></tr></thead><tbody>
+      ${rows.map(r => `<tr><td style="border-color:${m.line}">${r[0]}</td><td class="n" style="border-color:${m.line}">${r[1]}</td><td class="n" style="border-color:${m.line};font-family:${f.mono}">${r[2]}</td></tr>`).join('')}
+      </tbody></table></div></div>
+    <div class="t-scroll"><table class="ft"><thead><tr><th>Role</th><th>Font</th><th>Weights</th><th>Office fallback</th><th>License</th></tr></thead><tbody>
+      ${o.fontRows.map(r => `<tr><td data-l="Role">${r[0]}</td><td data-l="Font"><b>${r[1]}</b></td><td data-l="Weights">${r[2]}</td><td data-l="Office fallback">${r[3]}</td><td data-l="License">${r[1] === 'Roboto Mono' ? 'Apache 2.0, free' : 'SIL OFL, free'}</td></tr>`).join('')}
+    </tbody></table></div>`;
+}
+
+function contrast(o) {
+  return o.pairs.map(([fk, bk]) => {
+    const fg = col(o, fk), bg = col(o, bk), r = ratio(fg, bg), [g, cls] = grade(r);
+    const use = r < 3 ? 'Decoration only, never text' : r < 4.5 ? 'Large text and UI only' : 'Body text';
+    return `<div class="cx-row"><div class="cx-s" style="background:${bg};color:${fg}">Aa</div>
+      <div class="cx-l"><b>${esc(cname(o, fg))}</b> on ${esc(cname(o, bg))}<br><span style="color:var(--ink-3)">${use}</span></div>
+      <div class="cx-r"><span class="code">${fmtRatio(r)}</span><span class="grade ${cls}">${g}</span></div></div>`;
+  }).join('');
+}
+
+const DVDATA = { cats: ['FY24', 'FY25', 'FY26', 'FY27'], series: ['Air', 'Land', 'Sea', 'Space', 'Cyber'],
+  vals: [[120, 130, 125, 140], [90, 85, 95, 100], [60, 70, 75, 80], [30, 45, 55, 70], [25, 35, 50, 65]] };
+
+function dvChart(o, dark) {
+  const m = o.m, bg = dark ? m.dark : m.bg, ink = dark ? m.onDark : m.text;
+  const soft = dark ? `color-mix(in srgb, ${m.onDark} 72%, ${m.dark})` : m.mid;
+  const grid = dark ? `color-mix(in srgb, ${m.onDark} 16%, ${m.dark})` : m.line;
+  const colors = o.dv.slice(0, 5).map(k => DVC[k][1]);
+  const W = 520, top = 14, base = 240, max = 500, sy = (base - top) / max, slot = 92, bw = 54, left = 46;
+  let s = '';
+  for (let t = 0; t <= max; t += 100) {
+    const y = base - t * sy;
+    s += `<line x1="${left}" x2="${left + slot * 4}" y1="${y}" y2="${y}" stroke="${grid}" stroke-width="1"/>
+      <text x="${left - 8}" y="${y + 4}" text-anchor="end" font-size="12" fill="${soft}">${t}</text>`;
+  }
+  DVDATA.cats.forEach((c, ci) => {
+    const x = left + slot * ci + (slot - bw) / 2; let y = base;
+    DVDATA.vals.forEach((sv, si) => {
+      const h = sv[ci] * sy, last = si === DVDATA.vals.length - 1, segH = Math.max(1, h - (last ? 0 : 2));
+      const yTop = y - h + (last ? 0 : 0);
+      const d = last ? `M${x} ${y}V${yTop + 4}a4 4 0 0 1 4 -4h${bw - 8}a4 4 0 0 1 4 4V${y}z` : `M${x} ${y}V${y - segH}h${bw}V${y}z`;
+      s += `<path d="${d}" fill="${colors[si]}" data-tip="${c} · ${DVDATA.series[si]}: ${sv[ci]} hours"/>`;
+      if (ci === 3) s += `<text x="${x + bw + 8}" y="${y - h / 2 + 4}" font-size="12" fill="${ink}">${DVDATA.series[si]}</text>`;
+      y -= h;
+    });
+    s += `<text x="${x + bw / 2}" y="${base + 20}" text-anchor="middle" font-size="12" fill="${soft}">${c}</text>`;
+  });
+  const legend = colors.map((c, i) => `<span><i style="background:${c}"></i>${DVDATA.series[i]}</span>`).join('');
+  return `<div class="dv-card" style="background:${bg};color:${ink}"><h4>Test hours by domain</h4>
+    <p style="color:${soft}">Sample data · on ${dark ? 'the dark background' : 'the light background'}</p>
+    <div class="dv-legend">${legend}</div>
+    <svg viewBox="0 0 ${W} 266" style="font-family:${o.fonts.ui}" role="img" aria-label="Stacked column chart, sample data">${s}</svg></div>`;
+}
+
+function dvChips(o) {
+  return o.dv.map((k, i) => {
+    const [n, h] = DVC[k], r = ratio(h, o.m.bg);
+    const ink = lum(h) > 0.4 ? '#111111' : '#FFFFFF';
+    return `<div class="dv-chip"><i style="background:${h};color:${ink}">${i + 1}</i><div><b>${n}</b>
+      <span>${h}${r < 3 ? ` · ${fmtRatio(r)} on light` : ''}</span></div></div>`;
+  }).join('');
+}
+
+function rulesBlock(o) {
+  const li = (arr, yes) => arr.map(t => `<li><span class="${yes ? 'yes' : 'no'}">${yes ? ICON_YES : ICON_NO}</span><span>${esc(t)}</span></li>`).join('');
+  return `<div class="rules"><div><h4>Do</h4><ul>${li(o.rules.do, true)}</ul></div><div><h4>Don't</h4><ul>${li(o.rules.dont, false)}</ul></div></div>
+    <div class="watch"><b>Color vision: ${CVD_LABEL[CVD_VERDICT[o.id][0]]}.</b> ${esc(CVD_VERDICT[o.id][1])}</div>
+    <div class="watch"><b>Distinct from Astrion: ${esc(o.risk.level)}.</b> ${esc(o.risk.note)}</div>
+    ${o.watch ? `<div class="watch"><b>Watch out.</b> ${esc(o.watch)}</div>` : ''}`;
+}
+
+function renderDetail(scroll) {
+  const o = byId(current), m = o.m, f = o.fonts, i = OPTIONS.indexOf(o);
+  const prev = OPTIONS[(i + OPTIONS.length - 1) % OPTIONS.length], next = OPTIONS[(i + 1) % OPTIONS.length];
+  renderSwitch();
+  document.getElementById('detail').innerHTML = `
+    <div class="band" style="background:${m.dark};color:${m.onDark}"><div class="band-in"><div>
+      <div class="band-code" style="color:${m.darkAccent}">${o.id} · Set ${o.set}, ${SETNAME[o.set]}${o.badge ? ' · ' + o.badge : ''}</div>
+      <h2 class="band-name" style="${headCss(o)}">${esc(o.name)}${markDot(o, m.darkAccent)}</h2>
+      <div class="band-bar" style="background:${m.darkAccent}"></div>
+      <div style="margin-top:12px;font-size:1.05rem;color:${m.darkAccent}">${esc(o.tag)}</div></div>
+      <div class="band-txt"><p>${esc(o.concept)}</p><p><b>Informed by:</b> ${esc(o.informed)}</p><p><b>How it differs:</b> ${esc(o.differs)}</p>
+        <div class="band-tools"><button data-star="${o.id}" aria-pressed="${shortlist.has(o.id)}">${STAR}${shortlist.has(o.id) ? 'On your shortlist' : 'Add to shortlist'}</button></div></div></div></div>
+
+    <div class="sub"><h3>Palette</h3><p class="hint">Tap a HEX value to copy it. CMYK is a straight conversion; ask your printer to convert from HEX with their profile. Pantone values are nearest matches to confirm against a physical guide.</p>
+      <div class="sw-grid${o.colors.length % 2 ? ' odd' : ''}" style="--swc:${{ 9: 5, 8: 4, 7: 4, 6: 6 }[o.colors.length] || 4}">${swatches(o)}</div>
+      <div style="margin-top:18px"><div class="label" style="margin-bottom:8px">Proportions in use</div>${propBar(o)}
+        <div class="prop-key">${o.prop.map(([k, p, l]) => `<span><i style="background:${m[k]}"></i><b>${p}</b> ${esc(l)}</span>`).join('')}</div></div></div>
+
+    <div class="sub"><h3>Type</h3><p class="hint">Live fonts from Google Fonts, set the way they would appear in a document.</p>
+      <div class="spec-grid">${specimen(o)}</div></div>
+
+    <div class="sub"><h3>Icons and marks</h3><p class="hint">${esc(ICON_STYLE[o.id].note)} The icons come from Lucide, an open set that is free for commercial use.</p>
+      <div class="ic-wrap">${mkIconBoard(o)}</div></div>
+
+    <div class="sub"><h3>Sample pages</h3><p class="hint">Each mockup is drawn to the real proportions of the page, so text is as small here as it would be on the finished piece.</p>
+      <div class="apps">
+        <figure class="fig a-ts">${mkTitle(o)}<figcaption><span>PowerPoint title slide</span><span class="code">16:9</span></figcaption></figure>
+        <figure class="fig a-cs">${mkContent(o)}<figcaption><span>PowerPoint content slide</span><span class="code">16:9</span></figcaption></figure>
+        <figure class="fig a-cv">${mkCover(o)}<figcaption><span>Word cover</span><span class="code">US Letter</span></figcaption></figure>
+        <figure class="fig a-web">${mkWeb(o)}<figcaption><span>Website hero</span><span class="code">1440 × 720</span></figcaption></figure>
+        <figure class="fig a-th">${mkThumb(o)}<figcaption><span>YouTube thumbnail</span><span class="code">1280 × 720</span></figcaption></figure>
+        <div class="fig a-feed feed"><div class="label">In the feed, actual size</div>
+          <div class="feed-row">${mkThumb(o)}<div><div class="feed-t">Red-team your AI before an adversary does</div>
+            <div class="feed-m">Shane Turner, DBA</div><div class="feed-m">Sample · 12K views · 3 days ago</div></div></div>
+          <p class="feed-note">This is the size most people first see a video. The headline should still read here.</p></div>
+      </div></div>
+
+    <div class="sub"><h3>Contrast</h3><p class="hint">Ratios are calculated from the HEX values (WCAG 2.x). Section 508 requires AA: 4.5:1 for body text, 3:1 for large text and interface elements.</p>
+      <div class="cx">${contrast(o)}</div></div>
+
+    <div class="sub"><h3>Chart colors</h3><p class="hint">Assign series in this order, every time. Keep brand colors out of multi-series charts; use the primary only to highlight one series against gray.</p>
+      <div class="dv-chips">${dvChips(o)}</div>
+      <div class="dv-charts">${dvChart(o, false)}${dvChart(o, true)}</div>
+      <p class="dv-note">Colors below 3:1 on the light background need direct labels or a thin outline, as on these charts.${DVNOTE[o.id] ? ' ' + DVNOTE[o.id] : ''}</p></div>
+
+    <div class="sub"><h3>Rules</h3>${rulesBlock(o)}</div>
+    <div class="nav-opt"><button data-open="${prev.id}" data-scroll="1">← ${prev.id} ${esc(prev.name)}</button><button data-open="${next.id}" data-scroll="1">${next.id} ${esc(next.name)} →</button></div>`;
+  if (scroll) document.getElementById('detail-sec').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+}
+
+const CMP = [['thumb', 'Thumbnail'], ['title', 'Title slide'], ['cover', 'Cover'], ['web', 'Website'], ['icons', 'Icons'], ['palette', 'Palette']];
+function renderCompare() {
+  const seg = document.getElementById('cmp-seg');
+  seg.innerHTML = CMP.map(([k, l]) => `<button data-cmp="${k}" aria-pressed="${k === cmpMode}">${l}</button>`).join('') +
+    `<label for="cmp-short"><input type="checkbox" id="cmp-short"${cmpShort ? ' checked' : ''}${shortlist.size ? '' : ' disabled'}> Shortlist only (${shortlist.size})</label>`;
+  const fn = { thumb: mkThumb, title: mkTitle, cover: mkCover, web: mkWeb, icons: mkIconCompare,
+    palette: o => `<div class="cmp-pal">${propBar(o)}<div class="prop" style="height:22px">${o.colors.map(c => `<i style="flex:1 1 0;background:${c.hex}"></i>`).join('')}</div></div>` }[cmpMode];
+  const cell = o => `<button class="cmp-cell" data-open="${o.id}" data-scroll="1">${fn(o)}
+    <span class="lab"><span class="nm">${o.id} ${esc(o.name)}${shortlist.has(o.id) ? ' ★' : ''}</span>${o.badge ? `<span>${o.badge}</span>` : ''}</span></button>`;
+  const groups = cmpShort ? [['Your shortlist', OPTIONS.filter(o => shortlist.has(o.id))]]
+    : ['A', 'B', 'C'].map(s => [`Set ${s} · ${SETNAME[s]}`, OPTIONS.filter(o => o.set === s)]);
+  const wide = cmpMode === 'web';
+  document.getElementById('cmp-groups').innerHTML = groups.map(([title, list]) => {
+    if (!list.length) return '<p class="cmp-empty">Star options to build a shortlist.</p>';
+    const n = wide ? (list.length === 4 ? 2 : Math.min(list.length, 3)) : (COLS[list.length] || 4);
+    return `<div class="cmp-group"><h3 class="cmp-h">${esc(title)}</h3>
+      <div class="cmp-grid${wide ? ' wide' : ''}" style="--n:${n}">${list.map(cell).join('')}</div></div>`;
+  }).join('');
+}
+
+function renderScores() {
+  const head = `<tr><th>Option</th>${CRITERIA.map(c => `<th title="${c[1]}"><span>${c[2]}</span></th>`).join('')}<th><span>Total</span></th></tr>`;
+  const body = OPTIONS.map(o => {
+    const s = SCORES[o.id], tot = s.reduce((a, b) => a + b, 0);
+    return `<tr class="${o.badge ? 'lead' : ''}"><th${o.est ? ' title="Estimated score"' : ''}>${o.id}${o.est ? '*' : ''}<span class="nm"> ${esc(o.name)}</span>${o.badge ? ` <span class="badge">${o.badge}</span>` : ''}</th>
+      ${s.map((v, i) => `<td aria-label="${CRITERIA[i][1]}: ${v} of 5"><span class="meter" aria-hidden="true">${[1, 2, 3, 4, 5].map(n => `<i class="${n <= v ? 'on' : ''}"></i>`).join('')}</span><span class="n">${v}</span></td>`).join('')}
+      <td class="tot">${tot}</td></tr>`;
+  }).join('');
+  document.getElementById('scores').innerHTML = `<thead>${head}</thead><tbody>${body}</tbody>`;
+}
+
+function renderField() {
+  const fieldStrip = [['#003478', 'LMT'], ['#F0000A', 'LHX'], ['#172430', 'LHX'], ['#89188B', 'LDOS'], ['#23D2D7', 'BAH'], ['#1E2124', 'PLTR'], ['#505544', 'Anduril'], ['#1F2537', 'Astrion']];
+  document.getElementById('vs').innerHTML = `
+    <div class="vs-row"><span class="label">The field</span><div class="vs-strip" style="--c:${fieldStrip.length}">${fieldStrip.map(([c, l]) => `<i style="background:${c}"><b>${l}</b></i>`).join('')}</div></div>
+    <div class="vs-row"><span class="label">Your options</span><div class="vs-strip" style="--c:${OPTIONS.length}">${OPTIONS.map(o => {
+      const [t, b] = o.strip || [o.m.primary, o.m.accent];
+      return `<i style="background:linear-gradient(${t} 68%, ${b} 68%)"><b>${o.id}</b></i>`; }).join('')}</div></div>`;
+  document.getElementById('field').innerHTML = FIELD.map(g => `<div class="fg"><h3>${esc(g.group)}</h3><div class="fg-items">${g.items.map(it => `
+    <div class="fi"><b>${esc(it.name)}</b><div class="fi-chips">${it.chips.map(([c, l]) => `<div class="fc">${c ? `<i style="background:${c}"></i>` : '<i class="unk"></i>'}
+      <span>${esc(l)}</span><span class="code">${c || 'not published'}</span></div>`).join('')}</div>${it.note ? `<small>${esc(it.note)}</small>` : ''}</div>`).join('')}</div></div>`).join('');
+  document.getElementById('open').innerHTML = OPEN_GROUND.map(([a, b]) => `<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('');
+}
+
+function openOption(id, scroll) {
+  if (!byId(id)) return;
+  current = id; store.set('bb-current', id);
+  renderOverview(); renderDetail(scroll);
+}
+
+document.addEventListener('click', e => {
+  const star = e.target.closest('[data-star]');
+  if (star) { toggleStar(star.dataset.star); return; }
+  const cp = e.target.closest('[data-copy]');
+  if (cp) { copyText(cp.dataset.copy, cp); return; }
+  const cm = e.target.closest('[data-cmp]');
+  if (cm) { cmpMode = cm.dataset.cmp; store.set('bb-cmp', cmpMode); renderCompare(); return; }
+  const op = e.target.closest('[data-open]');
+  if (op) { openOption(op.dataset.open, op.dataset.scroll === '1' || !!op.closest('.ov-grid, .pick')); return; }
+  const j = e.target.closest('[data-jump]');
+  if (j) { e.preventDefault(); document.getElementById(j.dataset.jump).scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+});
+document.addEventListener('change', e => { if (e.target.id === 'cmp-short') { cmpShort = e.target.checked; renderCompare(); } });
+
+const tip = document.getElementById('tip');
+document.addEventListener('pointermove', e => {
+  const t = e.target.closest && e.target.closest('[data-tip]');
+  if (!t) { tip.hidden = true; return; }
+  tip.textContent = t.dataset.tip; tip.hidden = false;
+  const x = Math.min(e.clientX + 14, window.innerWidth - tip.offsetWidth - 8);
+  tip.style.left = x + 'px'; tip.style.top = (e.clientY - tip.offsetHeight - 12) + 'px';
+});
+
+renderOverview(); renderDetail(false); renderCompare(); renderScores(); renderField();
+
+</script>

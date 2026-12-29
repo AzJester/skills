@@ -1,0 +1,10 @@
+{
+  "name": "brand-kit",
+  "version": "0.2.0",
+  "description": "Shane Turner's brand systems in one place: the personal brand with six approved palettes and eleven candidate systems, plus S&L Milestone. Pick a brand by name for documents, decks, web pages, thumbnails, charts and icons.",
+  "author": {
+    "name": "Shane Turner, DBA"
+  },
+  "homepage": "https://st-dba.com",
+  "keywords": ["branding", "palettes", "typography", "icons", "documents", "presentations"]
+}

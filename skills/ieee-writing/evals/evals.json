@@ -1,0 +1,36 @@
+{
+  "skill_name": "ieee-writing",
+  "notes": "Cases 1-3 are Format mode, 4 is Author mode, 5 is Audit mode. The validator gives you scriptable assertions for most of these: run check_ieee.py on the output and require exit 0.",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here are my sources for a conference paper. Put them in IEEE format.\n\nSmith, J. & Doe, A. (2019). Bounded envelope assumptions in autonomy test. Proceedings of ICRA, Yokohama, pp. 331-338.\nZiemer, R. E., & Tranter, W. H. (2015). Principles of Communications (7th ed.). Wiley.\nhttps://attack.mitre.org/matrices/enterprise\narXiv:2402.09183 - Chen, Y. and Roy, D., Scaling laws for retrieval-augmented inference\nIEEE Std 754-2019, Floating-Point Arithmetic",
+      "expected_output": "Five entries, correctly typed (conference, book, website, preprint, standard), initials-first authors, quoted paper titles, italic venue titles, abbreviated journal names, access date on the website entry, no invented page numbers or DOIs.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "My professor says my citations are wrong. Can you fix this draft?",
+      "expected_output": "Reference list renumbered in order of first appearance, author-date citations converted to brackets, [3, 1] split into separate brackets, 'reference [3]' phrasing fixed, ACKNOWLEDGEMENTS corrected to ACKNOWLEDGMENT, month abbreviations and DOI casing fixed, gap at [4] closed. Validator exits 0 on the corrected output.",
+      "files": ["evals/fixtures/broken-draft.md"]
+    },
+    {
+      "id": 3,
+      "prompt": "I cite the same paper three times and the second time I need to point at a specific figure and page range. How do I write that in IEEE, and can you fix my bibliography while you're at it? Sources: one Ph.D. thesis from Univ of Arizona 2019, one private communication from a colleague last March, one GitHub repo I used at version 5.3.4.",
+      "expected_output": "Explains that the number is reused, shows [3, Fig. 2] and [3, pp. 45-47] forms, formats thesis with 'Ph.D. dissertation' plus department, private communication in the short form with a note that many venues want it in a footnote instead, software entry with version.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Draft an IEEE conference paper skeleton in LaTeX on model-based test coverage for autonomous ground vehicles. I need it two-column, ICRA style, with a real abstract and placeholder sections.",
+      "expected_output": "IEEEtran conference class, correct section order with Roman numerals, abstract 150-250 words with no citations or equations, Index Terms alphabetized, figure caption below and table caption above, equation referenced as (1), no biographies, no geometry or setspace packages loaded.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Audit this paper against IEEE requirements before I submit it. Don't change anything, just tell me what's wrong.",
+      "expected_output": "A findings table grouped by severity, no edits applied to the document, covers both the mechanical errors the validator finds and the judgment items it cannot see (abstract content, contribution statement, acronym expansion).",
+      "files": ["evals/fixtures/clean-paper.md"]
+    }
+  ]
+}

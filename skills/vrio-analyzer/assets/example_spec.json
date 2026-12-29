@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "company": "Alta Vista Coffee Roasters",
+    "title": "Alta Vista Coffee Roasters VRIO Analysis",
+    "author": "Strategy Team",
+    "date": "2026-07-07"
+  },
+  "resources": [
+    {
+      "name": "Patented low-oxidation roasting process",
+      "valuable": true,
+      "rare": true,
+      "inimitable": true,
+      "organized": true,
+      "notes": "Utility patent filed 2021, extends shelf life and preserves flavor notes competitors cannot replicate. Process is fully integrated into production planning, QA, and marketing claims. All four gates clear, this is a genuine moat."
+    },
+    {
+      "name": "Regional brand recognition and loyalty",
+      "valuable": true,
+      "rare": true,
+      "inimitable": true,
+      "organized": false,
+      "notes": "Strong 30-year local reputation and social complexity make it hard to copy quickly, but the firm has no formal loyalty program, no CRM data capture, and no cross-sell process. The brand equity is not being converted into repeat-purchase revenue or premium pricing systematically. Fix, organize a loyalty and data program to capture the value already present."
+    },
+    {
+      "name": "Point-of-sale and inventory software",
+      "valuable": true,
+      "rare": false,
+      "inimitable": false,
+      "organized": true,
+      "notes": "Off-the-shelf SaaS platform used by most competitors of similar size. Necessary for operations, well implemented internally, but it is table stakes and confers no edge."
+    },
+    {
+      "name": "Direct-trade relationships with three origin farms",
+      "valuable": true,
+      "rare": true,
+      "inimitable": false,
+      "organized": true,
+      "notes": "Differentiated sourcing story and consistent quality, but competitors are actively signing similar direct-trade contracts with other farms this year. Advantage is real today but imitable within 12 to 18 months."
+    },
+    {
+      "name": "Legacy retail lease portfolio (above-market rent)",
+      "valuable": false,
+      "rare": true,
+      "inimitable": true,
+      "organized": true,
+      "notes": "Rare (few competitors have these old lease terms) and hard to renegotiate out of, but the locations underperform and the above-market rent actively erodes margin. Not valuable, a drag on returns regardless of the other three attributes."
+    }
+  ]
+}

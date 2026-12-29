@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "company": "Atlas Component Manufacturing, Inc.",
+    "title": "Atlas Component Manufacturing Value Chain Analysis",
+    "author": "Operations Strategy Team",
+    "date": "2026-07-07"
+  },
+  "value_total": 185000000,
+  "primary": [
+    {
+      "name": "Inbound Logistics",
+      "description": "Receiving, warehousing, and internal transfer of steel coil, fasteners, and purchased components from roughly 40 suppliers into the Ohio and Texas plants.",
+      "cost_pct": 9,
+      "strength": 3,
+      "differentiation": 2,
+      "opportunities": [
+        "Consolidate raw material suppliers to cut freight cost",
+        "Add vendor managed inventory for the top three steel suppliers"
+      ]
+    },
+    {
+      "name": "Operations",
+      "description": "CNC machining, stamping, welding, and assembly across both plants. The largest cost center and the core of the physical product.",
+      "cost_pct": 32,
+      "strength": 4,
+      "differentiation": 3,
+      "opportunities": [
+        "Add a second CNC line to cut changeover time",
+        "Pilot predictive maintenance on the stamping press"
+      ]
+    },
+    {
+      "name": "Outbound Logistics",
+      "description": "Order consolidation, packaging, and LTL and FTL shipment of finished brackets and assemblies to distributors and OEM customers.",
+      "cost_pct": 14,
+      "strength": 2,
+      "differentiation": 2,
+      "opportunities": [
+        "Renegotiate LTL carrier contracts",
+        "Regionalize the finished goods warehouse network to cut last mile cost"
+      ]
+    },
+    {
+      "name": "Marketing & Sales",
+      "description": "Direct sales team, distributor management, trade shows, and a technical spec sheet library. Limited digital presence today.",
+      "cost_pct": 10,
+      "strength": 2,
+      "differentiation": 4,
+      "opportunities": [
+        "Build a technical specification content hub for engineers",
+        "Add a product configurator to the website"
+      ]
+    },
+    {
+      "name": "Service",
+      "description": "Warranty handling, field technical support, and spare parts fulfillment for OEM accounts.",
+      "cost_pct": 6,
+      "strength": 3,
+      "differentiation": 4,
+      "opportunities": [
+        "Launch a proactive maintenance reminder program",
+        "Publish real time spare parts availability for top accounts"
+      ]
+    }
+  ],
+  "support": [
+    {
+      "name": "Firm Infrastructure",
+      "description": "Finance, legal, and the two instance ERP environment that supports planning, quoting, and the monthly close.",
+      "cost_pct": 8,
+      "strength": 3,
+      "differentiation": 2,
+      "opportunities": [
+        "Consolidate the two ERP instances onto one",
+        "Automate the monthly close checklist"
+      ]
+    },
+    {
+      "name": "Human Resource Management",
+      "description": "Recruiting, training, and safety programs for a workforce of roughly 650 machinists, welders, and assemblers.",
+      "cost_pct": 5,
+      "strength": 3,
+      "differentiation": 2,
+      "opportunities": [
+        "Build a machinist apprenticeship pipeline",
+        "Introduce a skills based pay ladder"
+      ]
+    },
+    {
+      "name": "Technology Development",
+      "description": "Product engineering, the materials lab, and a small R&D group working on alloy and forming process improvements.",
+      "cost_pct": 10,
+      "strength": 2,
+      "differentiation": 5,
+      "opportunities": [
+        "Fund an R&D program for a lighter weight alloy bracket",
+        "File a patent on the new forming process"
+      ]
+    },
+    {
+      "name": "Procurement",
+      "description": "Sourcing and contracting for steel, fasteners, coatings, and outside services across both plants.",
+      "cost_pct": 6,
+      "strength": 4,
+      "differentiation": 2,
+      "opportunities": [
+        "Extend the supplier scorecard to include sustainability metrics",
+        "Move remaining spot buys to indexed contracts"
+      ]
+    }
+  ]
+}

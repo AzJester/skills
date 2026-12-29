@@ -1,0 +1,41 @@
+{
+  "brand": "S&L Advanced Systems",
+  "mantra": "CURIOSITY DISCIPLINE IMPACT",
+  "promise": "Turn complexity into clarity. Turn innovation into capability.",
+  "mission": "We apply artificial intelligence, systems engineering and disciplined testing to solve complex problems, improve decision-making and deliver capabilities that perform in real-world environments.",
+  "vision": "To advance the way people and intelligent systems work together to solve the world's most demanding challenges.",
+  "principles": {
+    "Curiosity": "Challenge assumptions, explore possibilities and pursue innovation.",
+    "Discipline": "Apply engineering rigor, accountability and consistent execution.",
+    "Impact": "Deliver measurable results and leave people and organizations better than you found them."
+  },
+  "positioning": "S&L Advanced Systems helps defense program leaders decide whether to fund an AI pilot, retest it or stop.",
+  "contact": {
+    "name": "Shane Turner, D.B.A.",
+    "url": "https://www.linkedin.com/in/drshaneturner/"
+  },
+  "services": [
+    {
+      "name": "AI use-case assessment",
+      "inputs": "Bring a workflow, its current performance and the cost of an error.",
+      "workProduct": "Compare a manual process, a rules-based approach and a model in a short options memo.",
+      "decision": "Choose whether to fund a pilot."
+    },
+    {
+      "name": "Systems test plan",
+      "inputs": "Bring operating conditions, likely failures and the crew’s response steps.",
+      "workProduct": "Define test cases, measurements, acceptance criteria and who records each observation.",
+      "decision": "Decide what counts as a pass."
+    },
+    {
+      "name": "Technical decision brief",
+      "inputs": "Bring results, costs, unresolved risks and the decision date.",
+      "workProduct": "Put the recommendation, alternatives, evidence gaps and next owner on one page.",
+      "decision": "Proceed, revise or stop."
+    }
+  ],
+  "tagline": "Engineering What Comes Next",
+  "leadershipPhilosophy": "Solve complex problems. Drive meaningful results. Help people grow.",
+  "flagship": "S&L Intelligence Brief",
+  "toolSeries": "S&L Interactive Lab"
+}

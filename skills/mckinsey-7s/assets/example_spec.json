@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "company": "Alderbrook Bank",
+    "title": "Digital transformation alignment assessment",
+    "author": "Strategy and Transformation Office",
+    "date": "2026-07-07"
+  },
+  "elements": {
+    "Strategy": {
+      "current": "Board approved a three-year digital-first strategy in Q1: shift the majority of retail transactions to digital channels and launch an embedded-finance partnership line.",
+      "desired": "Same strategic direction, sharpened with a published 18-month sequencing plan and a named owner for each strategic bet.",
+      "alignment": 5,
+      "gaps": ["Sequencing across the three-year horizon has not been published to the organization."]
+    },
+    "Structure": {
+      "current": "Retail, digital, and partnerships sit in three separate divisions reporting to three different EVPs.",
+      "desired": "A single digital retail division that owns the end-to-end customer journey across channels.",
+      "alignment": 3,
+      "gaps": ["Digital sits under IT rather than under a business owner accountable for adoption.", "Partnerships has no formal handoff to retail operations."]
+    },
+    "Systems": {
+      "current": "Core banking platform is twenty years old; loan origination and account opening are still largely manual and paper-based.",
+      "desired": "API-enabled core banking with straight-through processing for account opening and loan origination.",
+      "alignment": 2,
+      "gaps": ["No API layer between core banking and the new digital front end.", "Compliance sign-off still requires a physical document flow.", "No shared customer data platform across channels."]
+    },
+    "Shared Values": {
+      "current": "Employees describe the culture as customer-first and risk-disciplined; leadership messaging and an internal survey both reinforce it.",
+      "desired": "Same values, extended explicitly to name a digital-first mindset alongside customer-first and risk discipline.",
+      "alignment": 4,
+      "gaps": ["Digital-first is not yet named as a core value alongside the existing two."]
+    },
+    "Skills": {
+      "current": "Deep skills in credit risk and branch service; limited in-house skills in data engineering, API design, and digital product management.",
+      "desired": "A digital product and data engineering bench sufficient to build and run the new platform without full reliance on contractors.",
+      "alignment": 2,
+      "gaps": ["No formal reskilling program for branch staff moving into digital roles.", "Data engineering roles are roughly 80 percent contracted."]
+    },
+    "Style": {
+      "current": "Leadership style is consensus-driven and risk-averse, with decisions routed through multiple committees.",
+      "desired": "Faster, test-and-learn decision-making for digital initiatives while keeping the same rigor for credit and compliance decisions.",
+      "alignment": 3,
+      "gaps": ["Digital initiatives still go through the same multi-committee approval as core banking changes."]
+    },
+    "Staff": {
+      "current": "Headcount is concentrated in branch operations; digital roles are new and thinly staffed.",
+      "desired": "Headcount mix rebalanced toward digital product, data, and engineering roles over the next 18 months.",
+      "alignment": 3,
+      "gaps": ["No workforce plan shows the target headcount mix by year.", "Attrition risk in the small existing digital team."]
+    }
+  },
+  "alignment_pairs": [
+    {"a": "Strategy", "b": "Systems", "score": 2},
+    {"a": "Strategy", "b": "Skills", "score": 2},
+    {"a": "Structure", "b": "Systems", "score": 2},
+    {"a": "Shared Values", "b": "Style", "score": 3}
+  ]
+}

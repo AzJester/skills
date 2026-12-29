@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "company": "Meridian Outdoor Gear",
+    "title": "Three Horizons Growth Plan",
+    "author": "Strategy Team",
+    "date": "2026-07-07"
+  },
+  "benchmark": {
+    "h1": 0.7,
+    "h2": 0.2,
+    "h3": 0.1
+  },
+  "initiatives": [
+    {
+      "name": "Core Apparel Line Refresh",
+      "horizon": 1,
+      "description": "Refresh best-selling jackets and base layers with updated fabrics and colorways to defend share against fast-follow competitors.",
+      "investment": 2400000,
+      "expected_value": 5200000,
+      "time_to_impact_months": 6,
+      "risk": 1
+    },
+    {
+      "name": "Retail Operations Efficiency",
+      "horizon": 1,
+      "description": "Consolidate distribution centers and renegotiate freight contracts to protect margin on the existing footwear and apparel business.",
+      "investment": 1800000,
+      "expected_value": 3600000,
+      "time_to_impact_months": 9,
+      "risk": 1
+    },
+    {
+      "name": "Wholesale Key Account Defense",
+      "horizon": 1,
+      "description": "Dedicated account teams and co-marketing funds to retain shelf space at the top five wholesale partners.",
+      "investment": 1500000,
+      "expected_value": 3100000,
+      "time_to_impact_months": 4,
+      "risk": 1
+    },
+    {
+      "name": "Loyalty Program Extension",
+      "horizon": 1,
+      "description": "Extend the existing loyalty program with tiered rewards to lift repeat purchase rate on the current customer base.",
+      "investment": 900000,
+      "expected_value": 1700000,
+      "time_to_impact_months": 8,
+      "risk": 2
+    },
+    {
+      "name": "Direct-to-Consumer Subscription Line",
+      "horizon": 2,
+      "description": "Launch a seasonal gear subscription and resale marketplace to build a recurring revenue adjacency to the wholesale core.",
+      "investment": 2200000,
+      "expected_value": 6500000,
+      "time_to_impact_months": 18,
+      "risk": 3
+    },
+    {
+      "name": "International Expansion, EU Market",
+      "horizon": 2,
+      "description": "Enter three EU markets through a regional distributor partnership, building a new geographic growth engine.",
+      "investment": 1600000,
+      "expected_value": 4800000,
+      "time_to_impact_months": 24,
+      "risk": 3
+    },
+    {
+      "name": "Regenerative Materials Venture",
+      "horizon": 3,
+      "description": "Seed fund an internal venture exploring regenerative and bio-based textile materials as a future platform for the entire product line.",
+      "investment": 350000,
+      "expected_value": 9000000,
+      "time_to_impact_months": 42,
+      "risk": 5
+    }
+  ]
+}

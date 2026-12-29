@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "title": "New Product Line Launch Decision",
+    "author": "Shane",
+    "date": "2026-07-07",
+    "currency": "USD"
+  },
+  "root": {
+    "type": "decision",
+    "label": "Should we launch the new product line?",
+    "options": [
+      {
+        "label": "Launch now",
+        "cost": 0,
+        "node": {
+          "type": "chance",
+          "label": "Market response",
+          "outcomes": [
+            {
+              "label": "Strong adoption",
+              "prob": 0.6,
+              "cost": 0,
+              "node": {
+                "type": "terminal",
+                "label": "Strong adoption payoff",
+                "value": 5000000
+              }
+            },
+            {
+              "label": "Weak adoption",
+              "prob": 0.4,
+              "cost": 0,
+              "node": {
+                "type": "terminal",
+                "label": "Weak adoption loss (inventory write off and marketing spend)",
+                "value": -1200000
+              }
+            }
+          ]
+        }
+      },
+      {
+        "label": "Run a pilot first",
+        "cost": 300000,
+        "node": {
+          "type": "chance",
+          "label": "Pilot result",
+          "outcomes": [
+            {
+              "label": "Pilot succeeds",
+              "prob": 0.7,
+              "cost": 0,
+              "node": {
+                "type": "decision",
+                "label": "Full launch decision after a successful pilot",
+                "options": [
+                  {
+                    "label": "Launch broadly",
+                    "cost": 0,
+                    "node": {
+                      "type": "chance",
+                      "label": "Market response after pilot",
+                      "outcomes": [
+                        {
+                          "label": "Strong adoption",
+                          "prob": 0.85,
+                          "cost": 0,
+                          "node": {
+                            "type": "terminal",
+                            "label": "Strong adoption payoff, informed launch",
+                            "value": 5000000
+                          }
+                        },
+                        {
+                          "label": "Weak adoption",
+                          "prob": 0.15,
+                          "cost": 0,
+                          "node": {
+                            "type": "terminal",
+                            "label": "Weak adoption loss, informed launch (lower inventory risk)",
+                            "value": -800000
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "label": "Do not launch after pilot",
+                    "cost": 0,
+                    "node": {
+                      "type": "terminal",
+                      "label": "Walk away after a successful pilot",
+                      "value": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "label": "Pilot fails",
+              "prob": 0.3,
+              "cost": 0,
+              "node": {
+                "type": "terminal",
+                "label": "Pilot fails, no further launch",
+                "value": 0
+              }
+            }
+          ]
+        }
+      },
+      {
+        "label": "Do not launch",
+        "cost": 0,
+        "node": {
+          "type": "terminal",
+          "label": "Status quo, no launch",
+          "value": 0
+        }
+      }
+    ]
+  }
+}

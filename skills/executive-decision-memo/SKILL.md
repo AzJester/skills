@@ -46,7 +46,7 @@ Having read the ask and the recommendation, they look for:
 
 ## Writing it
 
-**Lead with the answer.** The Pyramid Principle applies — your account's `mck-pyramid-checker` covers this. Conclusion first, support after. A memo that builds to its point in the last paragraph will be read in the wrong order or not at all.
+**Lead with the answer.** The Pyramid Principle applies — `mck-pyramid-checker` covers this. Conclusion first, support after. A memo that builds to its point in the last paragraph will be read in the wrong order or not at all.
 
 **Numbers with sources.** Every figure that matters carries where it came from — an estimate, a quote, an actual. An unattributed number is challenged first and undermines the rest.
 
