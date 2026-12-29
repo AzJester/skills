@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "SaaS operating profit decline",
+    "problem": "Why has operating profit fallen 12% since FY24?",
+    "tree_type": "why",
+    "author": "Strategy team",
+    "date": "2026-07-07"
+  },
+  "root": {
+    "label": "Operating profit down 12% since FY24",
+    "mece_basis": "P&L: profit = revenue - cost",
+    "children": [
+      {
+        "label": "Revenue down",
+        "mece_basis": "Revenue = volume x price",
+        "children": [
+          {
+            "label": "Volume down",
+            "mece_basis": "customers x usage",
+            "children": [
+              {"label": "Fewer new customers", "hypothesis": "Top-of-funnel leads fell after paid-search budget cuts", "impact": 4, "confidence": 4, "ease": 5, "data_needed": "CRM lead volume and conversion by channel", "owner": "Growth"},
+              {"label": "Higher churn", "hypothesis": "Enterprise churn rose after the Q2 price change", "impact": 5, "confidence": 4, "ease": 4, "data_needed": "Cohort retention by segment and plan", "owner": "Customer Success"},
+              {"label": "Lower usage per account", "hypothesis": "Seat utilization dropped as customers rationalized licenses", "impact": 3, "confidence": 2, "ease": 4, "data_needed": "Active-seat telemetry vs contracted seats", "owner": "Product"}
+            ]
+          },
+          {
+            "label": "Price / mix down",
+            "mece_basis": "list price vs realized discounting vs mix",
+            "children": [
+              {"label": "Deeper discounting", "hypothesis": "Sales widened discounts to hit quota", "impact": 3, "confidence": 3, "ease": 4, "data_needed": "Realized ASP vs list price trend", "owner": "RevOps"},
+              {"label": "Mix shift to cheaper plans", "hypothesis": "Downgrades to lower tiers accelerated", "impact": 3, "confidence": 3, "ease": 4, "data_needed": "Plan-tier migration report", "owner": "RevOps"}
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Cost up",
+        "mece_basis": "cost type: COGS vs operating expense",
+        "children": [
+          {"label": "Cloud / COGS up", "hypothesis": "Hosting cost per customer rose faster than usage", "impact": 4, "confidence": 3, "ease": 4, "data_needed": "Unit hosting cost per active account", "owner": "Infrastructure"},
+          {"label": "Operating expense up", "hypothesis": "Headcount grew ahead of revenue", "impact": 3, "confidence": 4, "ease": 5, "data_needed": "Opex vs revenue growth by function", "owner": "Finance"}
+        ]
+      }
+    ]
+  }
+}

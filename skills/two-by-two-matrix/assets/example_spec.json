@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "title": "Q3 Product Initiative Prioritization",
+    "author": "Product Strategy Team",
+    "date": "2026-07-07"
+  },
+  "x_axis": {
+    "label": "Effort",
+    "low_label": "Low Effort",
+    "high_label": "High Effort",
+    "min": 0,
+    "max": 10,
+    "mid": 5
+  },
+  "y_axis": {
+    "label": "Impact",
+    "low_label": "Low Impact",
+    "high_label": "High Impact",
+    "min": 0,
+    "max": 10,
+    "mid": 5
+  },
+  "quadrants": {
+    "tl": {"label": "Quick Wins", "action": "Do these first. High impact for low effort."},
+    "tr": {"label": "Major Projects", "action": "Plan and resource carefully. High impact, but high effort."},
+    "bl": {"label": "Fill-ins", "action": "Pick these up when there is spare capacity."},
+    "br": {"label": "Thankless Tasks", "action": "Avoid or deprioritize. Low impact for the effort required."}
+  },
+  "items": [
+    {"name": "Fix critical checkout bug", "x": 2, "y": 9, "size": 8},
+    {"name": "Add live chat support", "x": 3, "y": 8, "size": 6},
+    {"name": "Personalized product recommendations", "x": 8, "y": 8, "size": 9},
+    {"name": "Migrate to microservices architecture", "x": 9, "y": 7, "size": 7},
+    {"name": "Update footer legal links", "x": 1, "y": 2, "size": 2},
+    {"name": "Refresh brand color palette", "x": 3, "y": 3, "size": 3},
+    {"name": "Rebuild legacy reporting engine", "x": 9, "y": 3, "size": 4},
+    {"name": "Build custom internal admin theme", "x": 7, "y": 2, "size": 3}
+  ]
+}

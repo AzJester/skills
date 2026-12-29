@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "company": "Helios Manufacturing",
+    "title": "FY26 Performance Dashboard",
+    "period": "Q2 FY26",
+    "author": "Strategy & Performance",
+    "date": "2026-07-07"
+  },
+  "settings": {"rag_green": 0.95, "rag_amber": 0.80},
+  "kpi_tree": {
+    "root": {
+      "name": "EBITDA", "unit": "USD M", "format": "number", "target": 120, "rollup": "diff",
+      "children": [
+        {
+          "name": "Revenue", "format": "number", "target": 500, "rollup": "sum",
+          "children": [
+            {"name": "New business", "actual": 118, "target": 130, "format": "number"},
+            {"name": "Recurring", "actual": 372, "target": 370, "format": "number"}
+          ]
+        },
+        {
+          "name": "Total cost", "format": "number", "target": 380, "rollup": "sum",
+          "direction": "lower_better",
+          "children": [
+            {"name": "COGS", "actual": 262, "target": 240, "format": "number", "direction": "lower_better"},
+            {"name": "Operating expense", "actual": 140, "target": 140, "format": "number", "direction": "lower_better"}
+          ]
+        }
+      ]
+    }
+  },
+  "balanced_scorecard": {
+    "perspectives": [
+      {
+        "name": "Financial",
+        "objectives": [
+          {"objective": "Grow profitable revenue", "kpis": [
+            {"metric": "Revenue growth %", "actual": 8, "target": 12, "unit": "%", "direction": "higher_better", "type": "lag", "owner": "CFO", "initiative": "Expand enterprise segment"},
+            {"metric": "Operating margin %", "actual": 17, "target": 18, "unit": "%", "direction": "higher_better", "type": "lag", "owner": "CFO", "initiative": "Procurement savings program"}
+          ]}
+        ]
+      },
+      {
+        "name": "Customer",
+        "objectives": [
+          {"objective": "Deepen customer loyalty", "kpis": [
+            {"metric": "Net Promoter Score", "actual": 42, "target": 50, "unit": "pts", "direction": "higher_better", "type": "lead", "owner": "CCO", "initiative": "Onboarding redesign"},
+            {"metric": "Logo churn %", "actual": 9, "target": 7, "unit": "%", "direction": "lower_better", "type": "lead", "owner": "Head of CS", "initiative": "Health-score early warning"}
+          ]}
+        ]
+      },
+      {
+        "name": "Internal Process",
+        "objectives": [
+          {"objective": "Improve delivery reliability", "kpis": [
+            {"metric": "On-time delivery %", "actual": 91, "target": 95, "unit": "%", "direction": "higher_better", "type": "lead", "owner": "COO", "initiative": "Scheduling automation"},
+            {"metric": "Defect rate %", "actual": 2.1, "target": 1.5, "unit": "%", "direction": "lower_better", "type": "lead", "owner": "Head of Quality", "initiative": "Six Sigma line audit"}
+          ]}
+        ]
+      },
+      {
+        "name": "Learning & Growth",
+        "objectives": [
+          {"objective": "Build critical capabilities", "kpis": [
+            {"metric": "Employee engagement", "actual": 74, "target": 80, "unit": "%", "direction": "higher_better", "type": "lead", "owner": "CHRO", "initiative": "Manager coaching"},
+            {"metric": "Key-role retention %", "actual": 88, "target": 90, "unit": "%", "direction": "higher_better", "type": "lead", "owner": "CHRO", "initiative": "Succession planning"}
+          ]}
+        ]
+      }
+    ]
+  }
+}

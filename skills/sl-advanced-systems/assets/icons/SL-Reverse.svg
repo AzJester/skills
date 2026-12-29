@@ -1,0 +1,866 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0">
+<symbol id="sl-governance" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 20 21 5 31 15 16 30ZM5 19 17 31M20 4 32 16M26 20 43 37 38 42 21 25Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M5 43H25M8 37H22" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-board-vote" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M14 35 6 23Q5 19 9 19L14 23V9Q14 3 20 7V20M20 7Q20 1 26 5V20M26 7Q32 3 32 9V21M32 12Q38 8 38 14V24Q38 31 33 35H14" stroke-width="2.9"/></g>
+  <g stroke="#5C9DFF"><path d="M15 36V43H33V36" stroke-width="3.3"/></g></symbol>
+<symbol id="sl-executive-approval" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M18 22V19C18 16 15 14 15 11C15 1 33 1 33 11C33 14 30 16 30 19V22M10 22H38L42 28V35H6V28Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M10 42H38" stroke-width="4"/></g></symbol>
+<symbol id="sl-operating-model" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 20V14L24 4 43 14V20M5 28V34L20 42M43 28V34L28 42M24 4V14M5 34 15 29M43 34 33 29" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 14 33 19V29L24 34 15 29V19Z" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-head-office" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 43H44M8 43V5H28V43M28 16H40V43M15 43V34H21V43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M15 12V13M21 12V13M15 20V21M21 20V21M15 27V28M21 27V28M34 23V25M34 32V34" stroke-width="3.3"/></g></symbol>
+<symbol id="sl-facilities" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 21 24 5 33 12V7H39V17L44 21M9 21V42H12M39 21V42H28" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M17 42V34Q12 29 17 23L20 20V28H27V20L30 23Q35 29 30 34L23 42" stroke-width="3"/></g></symbol>
+<symbol id="sl-workstation" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 27H44M7 27V43M41 27V43M26 27V43M26 37H41M9 27 5 14 15 7 19 10" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M17 14 23 8 33 14 24 22Z" stroke-width="3.2"/><circle cx="33.5" cy="32" r="1.8" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-branch-office" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 22V42H41V22M14 42V28H24V42M31 28H35V34H31Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M9 6H39L44 16C44 23 34 23 34 16C34 23 24 23 24 16C24 23 14 23 14 16C14 23 4 23 4 16ZM14 16 16 6M24 16V6M34 16 32 6" stroke-width="3"/></g></symbol>
+<symbol id="sl-boardroom" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 23H39L44 33H4ZM8 33V42M40 33V42M4 17V11Q4 8 7 8H11Q14 8 14 11V17M34 17V11Q34 8 37 8H41Q44 8 44 11V17" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M19 17V8Q19 5 22 5H26Q29 5 29 8V17M18 28H30" stroke-width="3"/></g></symbol>
+<symbol id="sl-operations-report" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="6" y="8" width="36" height="35" rx="2" stroke-width="3.2"/><path d="M14 4V12M24 4V12M34 4V12M13 35H29" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M13 27 20 20 26 25 35 17" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-kpi-dashboard" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="7" width="40" height="34" rx="3" stroke-width="3.2"/><path d="M4 15H44M24 15V41M8 30A6 6 0 0 1 20 30" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M14 32 17 27M30 34V27M37 34V22" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-compliance" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 4 30 8 38 10 40 18 44 24 40 30 38 38 30 40 24 44 18 40 10 38 8 30 4 24 8 18 10 10 18 8Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M15 24 21 30 33 17" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-process-map" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="15" y="4" width="18" height="9" rx="4.5" stroke-width="3.2"/><rect x="4" y="34" width="14" height="9" rx="1" stroke-width="3.2"/><rect x="30" y="34" width="14" height="9" rx="1" stroke-width="3.2"/><path d="M24 13V17M15 24H11V34M33 24H37V34" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M24 17 33 24 24 31 15 24Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-efficiency" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 12H20M10 23H15M4 34H17" stroke-width="3.7"/></g>
+  <g stroke="#5C9DFF"><path d="M35 4 19 26H29L25 44 44 19H32Z" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-business-continuity" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 16A20 20 0 0 1 42 15L43 8M42 15 35 14M42 32A20 20 0 0 1 6 33L5 40M6 33 13 34" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M5 24H16L21 14 27 34 32 24H43" stroke-width="3.3"/></g></symbol>
+<symbol id="sl-process-improvement" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M32 8A19 19 0 1 1 16 8M16 8 14 16M16 8 8 7" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M17 26 24 18 31 26M24 18V35" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-business-travel" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="10" y="13" width="28" height="27" rx="4" stroke-width="3.2"/><path d="M18 13V5H30V13M16 40V44M32 40V44M17 21V33" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M29 13V19M24 22 29 19 34 22V30H24Z" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-reservations" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 9H43V18A6 6 0 0 0 43 30V39H5V30A6 6 0 0 0 5 18ZM32 9V14M32 21V27M32 34V39" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M21 15 23.3 21.5 30 22 24.8 26 26 32 21 29 16 32 17 26 12 22 18.5 21.5Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-reception" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 33A18 18 0 0 1 42 33ZM24 15V10M20 10H28M4 40H44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M10 8 14 13M38 8 34 13M15 26Q17 22 22 22" stroke-width="3.3"/></g></symbol>
+<symbol id="sl-meeting-agenda" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 6H39Q44 6 44 11V30Q44 35 39 35H24L12 43V35H9Q4 35 4 30V11Q4 6 9 6Z" stroke-width="3.2"/><path d="M21 16H36M21 25H30" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="13" cy="16" r="2.4" fill="#5C9DFF" stroke="none"/><circle cx="13" cy="25" r="2.4" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-office-mail" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 33V17A8 8 0 0 1 20 17V33ZM12 9H25M39 14Q44 16 44 21V33H20M21 33V43H28V33M10 19H14" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M31 24V5H41V12H31" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-office-phone" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 20V13Q5 7 24 7T43 13V20H33V16H15V20ZM13 23 6 34V41H42V34L35 23" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="18" cy="27" r="1.8" fill="#5C9DFF" stroke="none"/><circle cx="18" cy="34" r="1.8" fill="#5C9DFF" stroke="none"/><circle cx="24" cy="27" r="1.8" fill="#5C9DFF" stroke="none"/><circle cx="24" cy="34" r="1.8" fill="#5C9DFF" stroke="none"/><circle cx="30" cy="27" r="1.8" fill="#5C9DFF" stroke="none"/><circle cx="30" cy="34" r="1.8" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-policy-manual" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M37 43H14A5 5 0 0 1 14 33H39V5H14Q9 5 9 10V38M34 33V43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M31 12H22A5 5 0 0 0 22 22H23M23 12V27M29 12V27" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-records" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="8" y="5" width="32" height="38" rx="2" stroke-width="3.2"/><path d="M8 24H40M13 43V44M35 43V44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M18 11V16H30V11ZM18 30V35H30V30Z" stroke-width="2.8"/></g></symbol>
+<symbol id="sl-general-ledger" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="7" y="5" width="34" height="38" rx="2" stroke-width="3.2"/><path d="M7 15H41M24 15V43M4 11H10M4 24H10M4 37H10" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M16 23H19M30 23H35M15 33H19M30 33H35" stroke-width="3"/></g></symbol>
+<symbol id="sl-accounts-payable" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M41 25V41H9Q5 41 5 37V13Q5 9 10 9H23M5 13Q5 17 10 17H19M41 25H28Q21 25 21 30Q21 35 28 35H41" stroke-width="3.2"/><circle cx="29" cy="30" r="1.7" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><path d="M27 19 41 5M31 5H41V15" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-accounts-receivable" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M10 24 4 33V42H44V33L38 24M4 33H15L19 37H29L33 33H44" stroke-width="3.2"/><circle cx="24" cy="12" r="8" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 20V31M18 25 24 31 30 25" stroke-width="3.3"/></g></symbol>
+<symbol id="sl-billing" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 5H39V43L33 38 27 43 21 38 15 43 9 38ZM16 13H24M16 21H21M31 13H32M31 21H32" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M16 30H32" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-cash-flow" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 25A19 19 0 0 1 39 13H30M39 13V4M43 23A19 19 0 0 1 9 35H18M9 35V44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><g transform="translate(24 24)"><path d="M5 -7H-1.5C-8 -7 -8 0 -1.5 0H1.5C8 0 8 7 1.5 7H-5M0 -10V-7M0 7V10" stroke-width="2.9"/></g></g></symbol>
+<symbol id="sl-financial-audit" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="20" cy="20" r="16" stroke-width="3.2"/><path d="M32 32 43 43" stroke-width="4.5"/></g>
+  <g stroke="#5C9DFF"><g transform="translate(20 20)"><path d="M5 -7H-1.5C-8 -7 -8 0 -1.5 0H1.5C8 0 8 7 1.5 7H-5M0 -10V-7M0 7V10" stroke-width="2.9"/></g></g></symbol>
+<symbol id="sl-banking" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 20H4V6H44V20H40M10 13H38M14 13V42H34V13M21 36H27" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="25" r="4.8" stroke-width="3"/></g></symbol>
+<symbol id="sl-capital" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 26H18L21 39H4ZM30 26H41L44 39H27Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M18 8H30L33 20H15Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-profit-and-loss" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 24H44M9 24V7H19V24M29 24V41H39V24" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M29 13H39M34 8V18M9 35H19" stroke-width="3.3"/></g></symbol>
+<symbol id="sl-profit-margin" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 5A19 19 0 1 0 43 24H36M24 5V12" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><g transform="translate(23 25)"><path d="M-7 8 7 -8" stroke-width="3"/><circle cx="-6" cy="-6" r="2.8" fill="#5C9DFF" stroke="none"/><circle cx="6" cy="6" r="2.8" fill="#5C9DFF" stroke="none"/></g><path d="M30 5Q40 8 43 18" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-return-on-investment" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 28C6 21 32 21 32 28S6 35 6 28ZM6 28V37C6 44 32 44 32 37V28" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M6 16 16 8 25 15 42 4M31 4H42V15" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-taxes" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 5H28L39 16V43H9ZM28 5V16H39M15 12H20" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><g transform="translate(24 29)"><path d="M-7 8 7 -8" stroke-width="3"/><circle cx="-6" cy="-6" r="2.8" fill="#5C9DFF" stroke="none"/><circle cx="6" cy="6" r="2.8" fill="#5C9DFF" stroke="none"/></g></g></symbol>
+<symbol id="sl-reconciliation" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M18 9H42L37 4M42 9 37 14M30 39H6L11 34M6 39 11 44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M5 22 10 28 18 19M30 22 35 28 43 19" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-revenue" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M18 14 13 5H35L30 14C35 18 42 26 42 34Q42 43 33 43H15Q6 43 6 34C6 26 13 18 18 14ZM16 14H32" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><g transform="translate(24 29)"><path d="M5 -7H-1.5C-8 -7 -8 0 -1.5 0H1.5C8 0 8 7 1.5 7H-5M0 -10V-7M0 7V10" stroke-width="2.9"/></g></g></symbol>
+<symbol id="sl-expenses" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="9" width="40" height="30" rx="4" stroke-width="3.2"/><path d="M4 17H44M4 23H44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M11 31H17M23 31H26" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-reserves" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="5" y="26" width="38" height="16" rx="2" stroke-width="3.2"/><path d="M5 28 11 21H15M43 28 37 21H33M17 34H31" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="12" r="8" stroke-width="3.2"/><path d="M24 10V14" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-investment" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="33" r="10" stroke-width="3.2"/><path d="M24 30V36M24 23V18" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 20Q24 6 41 6Q41 20 24 20ZM23 20Q7 20 7 8Q20 8 23 20Z" stroke-width="3"/></g></symbol>
+<symbol id="sl-currency-exchange" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 9H38L33 4M39 39H10L15 44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><g transform="translate(13 24)"><path d="M5 -7H-1.5C-8 -7 -8 0 -1.5 0H1.5C8 0 8 7 1.5 7H-5M0 -10V-7M0 7V10" stroke-width="2.9"/></g><path d="M42 16C29 12 29 36 42 32M29 21H39M29 27H38" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-mobile-payment" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="5" y="5" width="21" height="38" rx="4" stroke-width="3.2"/><path d="M12 11H19" stroke-width="3.2"/><circle cx="15.5" cy="36" r="2.1" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><path d="M32 19Q36 24 32 29M38 13Q48 24 38 35" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-lending" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 26H11V40H4ZM11 28 18 25H26Q32 25 30 31M21 32H31L40 27Q46 28 42 33L30 41H20L11 38" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="12" r="8" stroke-width="3.2"/><path d="M24 10V14" stroke-width="2.8"/></g></symbol>
+<symbol id="sl-equity" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 26H22V43H5ZM28 26H43V43H28ZM5 5H22V20H5Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M29 19 42 6M32 6H42V16" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-financial-plan" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="5" y="8" width="38" height="35" rx="3" stroke-width="3.2"/><path d="M5 16H43M15 4V11M33 4V11" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><g transform="translate(24 29.5)"><path d="M5 -7H-1.5C-8 -7 -8 0 -1.5 0H1.5C8 0 8 7 1.5 7H-5M0 -10V-7M0 7V10" stroke-width="2.9"/></g></g></symbol>
+<symbol id="sl-depreciation" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 42H44M9 42V18H16V42M22 42V26H29V42M35 42V33H42V42" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M10 5 42 24M31 24H42V13" stroke-width="3.3"/></g></symbol>
+<symbol id="sl-wire-transfer" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M16 21H5V5H27V13M34 28H43V43H21V36M10 11H17M31 37H38" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M6 30H16L28 18H42M36 12 42 18 36 24" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-market-research" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="20" cy="20" r="16" stroke-width="3.2"/><path d="M32 32L44 44" stroke-width="4"/></g>
+  <g stroke="#5C9DFF"><path d="M12 25V22M20 25V16M28 25V11" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-market-segments" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M20 8A18 18 0 1 0 40 28H20ZM20 28 10 40" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M27 4A18 18 0 0 1 44 21H27Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-new-opportunity" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 43H44M8 43V5H32V12M25 43V13L8 5" stroke-width="3.2"/><circle cx="19" cy="28" r="1.95" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><path d="M36 16l2.5 5.3 5.9 .9 -4.3 4.1 1 5.9 -5.1 -2.8 -5.1 2.8 1 -5.9 -4.3 -4.1 5.9 -.9Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-lead-generation" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 15V29A13 13 0 0 0 31 29V15H22V29A4 4 0 0 1 14 29V15ZM5 22H14M22 22H31" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="10" cy="6" r="2.45" fill="#5C9DFF" stroke="none"/><circle cx="28" cy="6" r="2.45" fill="#5C9DFF" stroke="none"/><circle cx="41" cy="12" r="2.45" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-sales-pipeline" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 5H44L37 15H11ZM13 22H35L29 30H19Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="40" r="4" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-lead-scoring" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="8" width="40" height="32" rx="4" stroke-width="3.2"/><circle cx="16" cy="20" r="4.6" stroke-width="3.2"/><path d="M9 33Q16 22 23 33" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M30 17H38M30 24H35M30 31H32" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-account-plan" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M23 29V5H40V29M19 29H44M30 13H33M30 20H33" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M4 42H36Q42 42 42 36M12 33Q-1 15 12 15Q25 15 12 33Z" stroke-width="3.2"/><circle cx="12" cy="22" r="1.8" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-client-meeting" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="9" cy="11" r="4.8" stroke-width="3.2"/><circle cx="39" cy="11" r="4.8" stroke-width="3.2"/><path d="M4 21V33H14V42M44 21V33H34V42M10 21L14 25H18M38 21L34 25H30" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M18 32H30M24 32V43" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-competitive-intel" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 24Q24 -2 44 24Q24 50 4 24Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M17 28V24M24 28V18M31 28V21" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-win-strategy" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M11 37Q13 30 21 24L10 27 5 21 18 10V4L27 9Q42 12 38 37ZM7 44H42" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="20" cy="16" r="2" fill="#5C9DFF" stroke="none"/><path d="M27 16Q35 20 32 30" stroke-width="3"/></g></symbol>
+<symbol id="sl-capture-plan" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M13 8H7V43H40V8H34" stroke-width="3.2"/><rect x="14" y="4" width="19" height="8" rx="2" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="22" cy="29" r="8.5" stroke-width="3.2"/><path d="M22 29 33 18" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-bid-decision" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 43V29M11 22V29H37V22" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M4 11 10 17 20 5M31 6 43 17M43 6 31 17" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-teaming" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M16 15 9 27M32 15 39 27M17 37H31" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="10" r="6" stroke-width="3.2"/><circle cx="9" cy="37" r="6" stroke-width="3.2"/><circle cx="39" cy="37" r="6" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-client-needs" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M14 6H5V42H14M34 6H43V42H34" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M17 18C17 8 31 8 31 17C31 23 24 22 24 28" stroke-width="3.2"/><circle cx="24" cy="36" r="2.45" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-value-proposition" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 32H12L19 26H27Q32 26 30 31L25 34H18M30 32L40 28Q46 27 43 33L30 42H17L11 39H4" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M12 11 18 4H30L36 11 24 21ZM12 11H36" stroke-width="3"/></g></symbol>
+<symbol id="sl-product-demo" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="6" width="40" height="29" rx="3" stroke-width="3.2"/><path d="M24 35V42M15 42H33" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M20 13 32 20 20 28Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-trade-show" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 16 9 5H39L44 16ZM9 16V28M39 16V28M6 43H42V29H6Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M18 5 16 16M30 5 32 16M18 36H30" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-marketing" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 18H15L32 8V35L15 27H5ZM15 18V27M10 28 13 41H20L17 29" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M39 13 43 9M40 22H45M39 30 43 34" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-deal-velocity" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M12 11A19 19 0 1 1 11 36M24 10V14M37 24H39M24 34V38" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M4 24H28M20 16 28 24 20 32" stroke-width="3.7"/></g></symbol>
+<symbol id="sl-account-growth" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="13" cy="26" r="5" stroke-width="3.2"/><circle cx="30" cy="26" r="5" stroke-width="3.2"/><path d="M4 43Q4 35 13 35T22 43Q22 35 31 35T40 43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M6 16 16 8 25 14 39 4M30 4H39V13" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-sales-target" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 43H44M8 42V33H15V42M21 42V24H28V42M34 42V5" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M34 5H45L41 10 45 15H34M5 15H9M16 15H20M27 15H29" stroke-width="3"/></g></symbol>
+<symbol id="sl-client-feedback" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 6H39Q44 6 44 11V29Q44 34 39 34H21L10 43V34H9Q4 34 4 29V11Q4 6 9 6Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 12l2.5 5.3 5.9 .9 -4.3 4.1 1 5.9 -5.1 -2.8 -5.1 2.8 1 -5.9 -4.3 -4.1 5.9 -.9Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-win-probability" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 32A19 19 0 1 1 43 32M24 6V11M10 13 14 17M38 13 35 16M7 39H41" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 28 32 20" stroke-width="3.7"/><circle cx="24" cy="28" r="4" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-renewal" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 23A19 19 0 0 1 39 12M39 4V13H30M43 25A19 19 0 0 1 9 36M9 44V35H18" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="17" y="15" width="14" height="18" rx="2" stroke-width="3"/><path d="M21 24L24 27 28 21" stroke-width="2.5"/></g></symbol>
+<symbol id="sl-solicitation" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 4H30L39 13V44H9ZM30 4V13H39" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 17V28" stroke-width="3.8"/><circle cx="24" cy="36" r="2.5" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-compliance-matrix" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="5" width="40" height="38" rx="2" stroke-width="3.2"/><path d="M4 16H44M17 16V43M4 30H17" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M23 23 26 26 32 20M30 36 33 39 39 33" stroke-width="2.8"/></g></symbol>
+<symbol id="sl-past-performance" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 18A19 19 0 1 1 6 32M4 7V19H16" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M25 16l2.5 5.3 5.9 .9 -4.3 4.1 1 5.9 -5.1 -2.8 -5.1 2.8 1 -5.9 -4.3 -4.1 5.9 -.9Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-proposal-team" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 21Q14 18 24 24Q34 18 44 21V41Q34 38 24 44Q14 38 4 41ZM24 24V44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="14" cy="10" r="5" stroke-width="3.2"/><circle cx="34" cy="10" r="5" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-review-team" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M40 19V5H7V43H20M14 13H31M14 21H22" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="31" cy="31" r="8.5" stroke-width="3.2"/><path d="M37 37 44 44M28 31 30 33 34 29" stroke-width="2.7"/></g></symbol>
+<symbol id="sl-price-to-win" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 5H24L44 25 26 43 5 22Z" stroke-width="3.2"/><circle cx="13" cy="13" r="2.45" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><circle cx="26" cy="25" r="7.5" stroke-width="3.2"/><circle cx="26" cy="25" r="2" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-proposal-delivery" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 20V43H43V20L24 34ZM5 20 11 15M43 20 37 15" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M11 24V5H37V24M18 12H30M18 19H27" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-debrief" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 6H43V35H33V44L20 35H5Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M22 13 15 20 22 27M15 20H27Q33 20 33 26" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-non-disclosure" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M21 43H7V4H31L39 12V18M14 13H25M14 21H21" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="25" y="30" width="19" height="13" rx="2" stroke-width="3.2"/><path d="M29 30V26A5.5 5.5 0 0 1 40 26V30" stroke-width="3.2"/><circle cx="34.5" cy="36.5" r="1.6" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-negotiation" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 15H31M24 8 31 15 24 22M44 33H17M24 26 17 33 24 40" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="38" cy="8" r="2.45" fill="#5C9DFF" stroke="none"/><circle cx="38" cy="15" r="2.45" fill="#5C9DFF" stroke="none"/><circle cx="38" cy="22" r="2.45" fill="#5C9DFF" stroke="none"/><circle cx="10" cy="26" r="2.45" fill="#5C9DFF" stroke="none"/><circle cx="10" cy="33" r="2.45" fill="#5C9DFF" stroke="none"/><circle cx="10" cy="40" r="2.45" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-signature" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M10 32 15 14 31 9 38 16 33 32 16 38ZM15 14 24 23M31 9 36 4 44 12 38 16" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="26" cy="25" r="3.4" stroke-width="3.2"/><path d="M5 44H43" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-contract-change" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M12 11V4H42V36H36M6 11H35V43H6Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M13 27H28M20.5 19V35" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-task-order" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 43V6H20L26 12H43V43Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M19 21H35M19 29H35M19 37H35" stroke-width="2.9"/><circle cx="12" cy="21" r="1.9" fill="#5C9DFF" stroke="none"/><circle cx="12" cy="29" r="1.9" fill="#5C9DFF" stroke="none"/><circle cx="12" cy="37" r="1.9" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-contract-term" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M20 43H6V5H34V14M13 13H25M13 21H18M13 29H18" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 20H44M24 43H44M27 20V25L41 38V43M41 20V25L27 38V43" stroke-width="3"/></g></symbol>
+<symbol id="sl-dispute" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 5H31V21H16L8 28V21H4ZM12 13H23" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M38 19H44V36H40V43L31 36H17V29M25 28H36" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-closeout" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="6" width="40" height="10" rx="2" stroke-width="3.2"/><path d="M8 16V42H40V16" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M16 28 22 34 33 22" stroke-width="3.7"/></g></symbol>
+<symbol id="sl-vendors" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M12 13 16 4H32L36 13ZM15 13V24H33V13M24 24V32M9 36V32H39V36" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="4" y="36" width="10" height="8" rx="1" stroke-width="3.2"/><rect x="34" y="36" width="10" height="8" rx="1" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-purchase-order" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 9H9L16 33H37L43 18H39" stroke-width="3.2"/><circle cx="19" cy="41" r="3" fill="#FFFFFF" stroke="none"/><circle cx="34" cy="41" r="3" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><path d="M17 25V5H34V25ZM22 12H29M22 18H26" stroke-width="2.8"/></g></symbol>
+<symbol id="sl-warehouse" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 42V15L24 4 44 15V42M19 14H29" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="11" y="33" width="10" height="9" rx="0" stroke-width="3.2"/><rect x="27" y="33" width="10" height="9" rx="0" stroke-width="3.2"/><rect x="19" y="21" width="10" height="9" rx="0" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-freight" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 35V11H28V35H17M28 18H37L44 27V35H40M29 27H43M27 35H30" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="12" cy="36" r="5" stroke-width="3.2"/><circle cx="35" cy="36" r="5" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-receiving" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 23 24 31 43 23V36L24 44 5 36ZM24 31V44M5 23 14 18M43 23 34 18" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 4V22M17 15 24 22 31 15" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-order-tracking" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 44Q6 28 7 19A17 16 0 0 1 41 19Q42 28 24 44Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M16 15 24 11 32 15V24L24 28 16 24ZM16 15 24 19 32 15M24 19V28" stroke-width="2.6"/></g></symbol>
+<symbol id="sl-barcode" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 14V6H12M36 6H44V14M44 34V42H36M12 42H4V34" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M9 16V32M15 16V32M23 16V32M35 16V32M41 16V32" stroke-width="2.6"/><path d="M29 17V31" stroke-width="4.2"/></g></symbol>
+<symbol id="sl-lead-time" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M12 17A17 17 0 1 1 12 36M27 9V4M21 4H33M39 14 43 10M27 17V27L34 31" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M4 23H16M7 30H14" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-employee-file" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 39V9Q4 7 6 7H18L23 13H42Q44 13 44 15V39Q44 41 42 41H6Q4 41 4 39Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="23" r="4.7" stroke-width="3"/><path d="M15 35Q16 30 24 30T33 35" stroke-width="3"/></g></symbol>
+<symbol id="sl-payroll" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="9" width="40" height="30" rx="3" stroke-width="3.2"/><path d="M28 20H37M28 28H34" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M21 17H15C9 17 9 24 15 24H18C24 24 24 31 18 31H11M16.5 14V17M16.5 31V34" stroke-width="3"/></g></symbol>
+<symbol id="sl-benefits" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 22C5 12 13 7 24 7S43 12 44 22Q37 17 31 22Q24 17 17 22Q11 17 4 22ZM24 7V4" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><g transform="translate(24 35) scale(0.92)"><path d="M0 8 -8 0C-14 -7 -5 -13 0 -7C5 -13 14 -7 8 0Z" stroke-width="3.369565217391304"/></g></g></symbol>
+<symbol id="sl-paid-time-off" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 24C9 11 20 8 31 12S46 27 42 38ZM23 31 18 42M5 43Q16 40 30 43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M16 28Q21 14 31 12Q36 20 30 33M31 12 33 7" stroke-width="3"/><circle cx="7" cy="7" r="3.4" stroke-width="3"/></g></symbol>
+<symbol id="sl-sick-leave" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="13" width="40" height="28" rx="4" stroke-width="3.2"/><path d="M16 13V9Q16 6 19 6H29Q32 6 32 9V13" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 20V34M17 27H31" stroke-width="4.3"/></g></symbol>
+<symbol id="sl-family-leave" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 22H39Q38 33 27 33H17Q7 33 5 22ZM39 22 42 13H45" stroke-width="3.1"/><circle cx="14" cy="39.5" r="3.5" stroke-width="3"/><circle cx="32" cy="39.5" r="3.5" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M5 22Q5 6 22 5V22M10 11 22 22" stroke-width="3"/></g></symbol>
+<symbol id="sl-timekeeping" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M19 42H7V6H34V14M16 12H25M13 20H20M13 27H16" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="32" cy="31" r="11.5" stroke-width="3.2"/><path d="M32 24V31L37 34" stroke-width="3"/></g></symbol>
+<symbol id="sl-shift-work" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M32 5 5 36M43 31A13 13 0 1 1 28 16Q24 35 43 31Z" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><circle cx="12.5" cy="12.5" r="5.3" stroke-width="3"/><path d="M12.5 3V4M3 12.5H4M5.5 5.5 6.5 6.5M19 6 20 5M5 20 6 19" stroke-width="3"/></g></symbol>
+<symbol id="sl-onboarding" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M15 15V9H22M32 9H40V42H15V35" stroke-width="3.2"/><rect x="22" y="5" width="10" height="8" rx="1.5" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M4 25H19M12 18 19 25 12 32" stroke-width="3.2"/><circle cx="29" cy="23" r="4.1" stroke-width="3"/><path d="M22 35Q22 31 29 31T36 35" stroke-width="3"/></g></symbol>
+<symbol id="sl-offboarding" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 39V7H32V15M32 33V39H19M6 7 19 12V43L6 39" stroke-width="3.2"/><circle cx="13.2" cy="26" r="1.8" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><path d="M25 24H44M37 17 44 24 37 31" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-employee-relations" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 6H28Q32 6 32 10V21Q32 25 28 25H17L9 32V25Q4 25 4 20V11Q4 6 9 6Z" stroke-width="3.2"/><circle cx="12" cy="15.5" r="1.8" fill="#FFFFFF" stroke="none"/><circle cx="18" cy="15.5" r="1.8" fill="#FFFFFF" stroke="none"/><circle cx="24" cy="15.5" r="1.8" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><path d="M38 15Q44 15 44 21V31Q44 35 39 35V42L30 35H22Q18 35 18 31" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-accommodations" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M13 21A12 12 0 1 0 29 33M28 28H35L40 39 44 37" stroke-width="3.3"/></g>
+  <g stroke="#5C9DFF"><circle cx="17" cy="9" r="4.7" stroke-width="3.1"/><path d="M18 14 20 28H29M19 20H30" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-hr-policy" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M11 42H34Q39 42 39 37V11Q39 6 34 6H11Q5 6 5 12V15H15M34 6Q29 6 29 11V15H39M15 34V11Q15 6 11 6M34 42Q29 42 29 34H5Q5 42 11 42" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M21 21H33M21 27H29" stroke-width="3"/></g></symbol>
+<symbol id="sl-workforce-plan" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 5A19 19 0 1 1 7.55 33.5M4.9 27A19 19 0 0 1 11 10M16 7 18 6" stroke-width="3.5"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="19.5" r="5.1" stroke-width="3"/><path d="M14 34Q14 28 24 28T34 34" stroke-width="3"/></g></symbol>
+<symbol id="sl-retention" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 21V43M14 25H34M5 29Q8 41 24 43Q40 41 43 29M5 37V29L12 32M43 37V29L36 32" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><g transform="translate(24 13) scale(0.94)"><path d="M0 8 -8 0C-14 -7 -5 -13 0 -7C5 -13 14 -7 8 0Z" stroke-width="3.297872340425532"/></g></g></symbol>
+<symbol id="sl-engagement" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="18" r="6" stroke-width="3.2"/><path d="M4 19 16 31V43M44 19 32 31V43M16 31Q24 28 32 31" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 4V6M11 7 14 10M37 7 34 10" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-performance-review" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M17 9H9V43H39V9H31" stroke-width="3.2"/><rect x="17" y="5" width="14" height="8" rx="2" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><g transform="translate(24 28) scale(0.96)"><path d="M0 -10 3.2 -3.6 10 -2.5 5 2.4 6.2 9 0 5.9 -6.2 9 -5 2.4 -10 -2.5 -3.2 -3.6Z" stroke-width="3.125"/></g></g></symbol>
+<symbol id="sl-employee-recognition" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 17Q5 37 29 43M42 17Q43 37 19 43M6 24 4 21M9 30 11 24M14 36 6 34M39 30 37 24M34 36 42 34M42 24 44 21" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><g transform="translate(24 16) scale(1.06)"><path d="M0 -10 3.2 -3.6 10 -2.5 5 2.4 6.2 9 0 5.9 -6.2 9 -5 2.4 -10 -2.5 -3.2 -3.6Z" stroke-width="2.830188679245283"/></g></g></symbol>
+<symbol id="sl-pay-equity" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="13.5" cy="14" r="9.5" stroke-width="3"/><circle cx="34.5" cy="34" r="9.5" stroke-width="3"/><path d="M29 8H40V18M19 40H8V30" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M10 11.5H17M10 16.5H17M31 31.5H38M31 36.5H38" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-inclusion" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="15" cy="30" r="10.5" stroke-width="3.2"/><circle cx="33" cy="30" r="10.5" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="16" r="10.5" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-hr-help" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 23V21A18 16 0 0 1 42 21V31Q42 41 31 41H25" stroke-width="3.2"/><rect x="4" y="21" width="6" height="11" rx="2" stroke-width="3"/><rect x="38" y="21" width="6" height="11" rx="2" stroke-width="3"/><circle cx="25" cy="41" r="2.8" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="20.5" r="5.4" stroke-width="3"/><path d="M16 33Q16 29 24 29T32 33" stroke-width="3"/></g></symbol>
+<symbol id="sl-retirement" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 23Q5 19 15 19T25 23V38Q25 42 15 42T5 38ZM5 23Q5 27 15 27T25 23M5 31Q5 35 15 35T25 31M31 30Q37 27 43 30V40Q37 43 31 40ZM31 34Q37 37 43 34" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M21 13A10 10 0 0 1 40 18H30M30 4V5M41 7 39 9M19 7 21 9" stroke-width="3"/></g></symbol>
+<symbol id="sl-staff-survey" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="18" r="13.5" stroke-width="3.2"/><circle cx="19.5" cy="15" r="1.8" fill="#FFFFFF" stroke="none"/><circle cx="28.5" cy="15" r="1.8" fill="#FFFFFF" stroke="none"/><path d="M18 21Q24 28 30 21" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M5 39H26M36 39H43" stroke-width="3.4"/><circle cx="31" cy="39" r="4.5" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-hybrid-work" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 25V5H29V17M14 12H16M21 12H23M14 19H16M21 19H23M7 25V42H17M14 26H16" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M19 30 31.5 20 44 30M22 28V42H41V28M31.5 42V35" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-talent-sourcing" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="19" r="6.2" stroke-width="3.2"/><path d="M11 41V38Q11 30 24 30T37 38V41Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M14 10Q7 19 14 27M9 5Q-1 19 9 32M34 10Q41 19 34 27M39 5Q49 19 39 32" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-open-role" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 7H12Q8 7 9 12L12 27H29L30 20M9 27H32Q37 27 37 33H5Q5 27 9 27ZM21 33V39M10 43 21 39 32 43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M37 5V19M30 12H44" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-job-posting" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="17" width="40" height="25" rx="2.6" stroke-width="3.2"/><path d="M10 17 24 5 38 17" stroke-width="3.2"/><circle cx="24" cy="5" r="2.4" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><rect x="15" y="27" width="18" height="10" rx="1.8" stroke-width="3"/><path d="M20 27V22H28V27M24 30V31" stroke-width="3"/></g></symbol>
+<symbol id="sl-resume" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="8" y="5" width="32" height="38" rx="2.5" stroke-width="3.2"/><path d="M29 14H34M29 21H34M14 30H34M14 36H27" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><circle cx="18.5" cy="14.5" r="3.7" stroke-width="3"/><path d="M13 24Q13 21 18.5 21T24 24" stroke-width="3"/></g></symbol>
+<symbol id="sl-applicant-tracking" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="11" r="6" stroke-width="3.2"/><path d="M12 26Q12 21 24 21T36 26" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="9" cy="37" r="4.7" stroke-width="3"/><circle cx="24" cy="37" r="5.2" fill="#5C9DFF" stroke="none"/><circle cx="39" cy="37" r="4.7" stroke-width="3"/><path d="M14 37H34" stroke-width="3"/></g></symbol>
+<symbol id="sl-technical-interview" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 6H40Q44 6 44 10V29Q44 33 40 33H23L12 42V33H8Q4 33 4 29V10Q4 6 8 6Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M16 14 11 19.5 16 25M26 12 22 27M32 14 37 19.5 32 25" stroke-width="3"/></g></symbol>
+<symbol id="sl-employee-referral" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="12.5" cy="10" r="5.5" stroke-width="3"/><path d="M4 25Q4 19 12.5 19T21 25" stroke-width="3"/><circle cx="35.5" cy="28" r="5.5" stroke-width="3"/><path d="M27 43Q27 37 35.5 37T44 43" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M10 31V39H19M25 6H36V16M30 11 36 17 42 11" stroke-width="3"/></g></symbol>
+<symbol id="sl-interview-panel" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="10" cy="16" r="4.5" stroke-width="3"/><circle cx="38" cy="16" r="4.5" stroke-width="3"/><path d="M4 29Q4 24 10 24H13M44 29Q44 24 38 24H35M4 31H44V41H4Z" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="11" r="5.4" stroke-width="3.2"/><path d="M17 30V25Q17 20 24 20T31 25V30" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-background-check" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 4Q33 9 42 10V21Q42 36 24 44Q6 36 6 21V10Q15 9 24 4Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="18" r="5.1" stroke-width="3"/><path d="M15 32Q15 27 24 27T33 32" stroke-width="3"/></g></symbol>
+<symbol id="sl-candidate-selection" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="19" cy="14" r="8" stroke-width="3.2"/><path d="M5 40V35Q5 28 19 28Q24 28 27 30M5 40H24" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M29 36 34 41 44 29" stroke-width="3.8"/></g></symbol>
+<symbol id="sl-job-offer" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M12 14 4 21V41H44V21L36 14M4 21 24 34 44 21" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M12 25V5H36V25M18 16 22 20 30 12" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-succession" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 42H44V24H24V34H4Z" stroke-width="3.2"/><circle cx="13" cy="16" r="4.7" stroke-width="3"/><path d="M5 29Q5 24 13 24T21 29" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><circle cx="35" cy="8.8" r="4.7" stroke-width="3"/><path d="M27 22Q27 17 35 17T43 22" stroke-width="3"/></g></symbol>
+<symbol id="sl-career-paths" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 4V9M24 19V25M24 35V43M16 43H32M10 9H37L43 14 37 19H10Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M38 25H11L5 30 11 35H38Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-skills-matrix" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 5V43H43" stroke-width="3.2"/><path d="M12 11H16M12 23H16M12 35H16" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="11" r="3" fill="#5C9DFF" stroke="none"/><circle cx="32" cy="11" r="3" fill="#5C9DFF" stroke="none"/><circle cx="40" cy="11" r="3" fill="#5C9DFF" stroke="none"/><circle cx="24" cy="23" r="3" fill="#5C9DFF" stroke="none"/><circle cx="24" cy="35" r="3" fill="#5C9DFF" stroke="none"/><circle cx="32" cy="35" r="3" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-talent-development" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 29Q13 24 5 26V41Q16 39 24 43Q32 39 43 41V26Q35 24 24 29V43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 29V19Q24 7 39 7Q39 19 24 19ZM24 23Q10 23 10 11Q24 11 24 23Z" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-candidate-screening" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 17H44L29 32V39L19 44V32Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="10" cy="8" r="3.8" stroke-width="3"/><circle cx="24" cy="8" r="3.8" stroke-width="3"/><circle cx="38" cy="8" r="3.8" stroke-width="3"/></g></symbol>
+<symbol id="sl-talent-network" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="21" r="5.4" stroke-width="3"/><path d="M15 35Q15 30 24 30T33 35" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="7" r="3.5" stroke-width="3"/><circle cx="8" cy="38" r="3.5" stroke-width="3"/><circle cx="40" cy="38" r="3.5" stroke-width="3"/><path d="M18 10 5 29M30 10 43 29M17 41H31" stroke-width="3"/></g></symbol>
+<symbol id="sl-career-fair" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 15 10 6H38L44 15H4ZM8 15V32M40 15V32M5 32H43V42H5ZM18 6 16 15M30 6 32 15" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="23" r="3.8" stroke-width="3"/><path d="M17 32Q17 29 24 29T31 32" stroke-width="3"/></g></symbol>
+<symbol id="sl-interview-date" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M17 39H5V9H39V18M5 17H39M13 5V12M31 5V12M12 24H15M12 31H15" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 23H41Q44 23 44 26V35Q44 38 41 38H35L28 44V38H24Q21 38 21 35V26Q21 23 24 23Z" stroke-width="3.1"/><path d="M27 30H38" stroke-width="3"/></g></symbol>
+<symbol id="sl-video-interview" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="10" width="29" height="28" rx="3" stroke-width="3.2"/><path d="M33 20 44 14V34L33 28" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="18.5" cy="20" r="4.7" stroke-width="3"/><path d="M10 32Q10 28 18.5 28T27 32" stroke-width="3"/></g></symbol>
+<symbol id="sl-candidate-shortlist" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="10" cy="10" r="4" stroke-width="3"/><circle cx="10" cy="38" r="4" stroke-width="3"/><path d="M19 10H41M19 38H35" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M5 23 9 27 16 19M21 24H42" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-aptitude-test" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M34 10V5H6V43H34V35M13 13H25M13 20H20M13 27H15" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M19 36 21 28 37 12 44 19 28 35ZM33 16 40 23" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-talent-pool" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 28H15L18 33H30L33 28H43V42H5ZM5 28 9 23M43 28 39 23M13 6H35" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M10 28V11H38V28M18 27Q18 24 24 24T30 27" stroke-width="3"/><circle cx="24" cy="18" r="3.3" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-relocation" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 44C20 40 7 29 7 21A17 17 0 1 1 41 21C41 29 28 40 24 44Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M14 21 24 13 34 21M17 19V28H31V19M24 28V24" stroke-width="3"/></g></symbol>
+<symbol id="sl-requirements" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 43H7V5H37V18M14 14H30M14 22H23M14 30H19" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M34 24V42M26 28.5L42 37.5M26 37.5L42 28.5" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-user-needs" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M11 6H37Q43 6 43 12V29Q43 35 37 35H22L11 43V35Q5 35 5 29V12Q5 6 11 6Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="16.5" r="4.6" stroke-width="3.2"/><path d="M15.5 28C17 21 31 21 32.5 28" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-traceability" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 5H17V16H6ZM17 10.5H36V18M30 24H12V30M5 37L12 30 19 37 12 44Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="36" cy="24" r="6" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-interface" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 12V36M43 12V36M5 24H12M29.5 24H43M35 12Q22 24 35 36" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="18.5" cy="24" r="6.5" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-system-model" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 6H44V42H4ZM4 15H18L23 10V6M18 25H24V30H30" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><rect x="9" y="20" width="9" height="10" rx="1" stroke-width="3"/><rect x="30" y="25" width="9" height="10" rx="1" stroke-width="3"/></g></symbol>
+<symbol id="sl-state-machine" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="18" width="15" height="12" rx="4" stroke-width="3"/><rect x="29" y="18" width="15" height="12" rx="4" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M12 12Q22 -1 35 11M28 12L36 12 36 4M36 36Q26 49 13 37M20 36H12V44" stroke-width="3"/></g></symbol>
+<symbol id="sl-sequence" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="5" y="5" width="12" height="8" rx="1" stroke-width="3"/><rect x="31" y="5" width="12" height="8" rx="1" stroke-width="3"/><path d="M11 13V18M11 23V28M11 33V36M11 41V43M37 13V18M37 23V28M37 33V36M37 41V43" stroke-width="2.9"/></g>
+  <g stroke="#5C9DFF"><path d="M17 22H31L27 18M31 22L27 26M31 34H17L21 30M17 34L21 38" stroke-width="3"/></g></symbol>
+<symbol id="sl-use-case" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="12" cy="10" r="5" stroke-width="3.2"/><path d="M12 15V30M4 22H20M12 30L5 43M12 30L19 43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M20 22H24M24 22A10 8 0 1 1 44 22A10 8 0 1 1 24 22Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-function-flow" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="14" y="12" width="20" height="24" rx="2" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M4 24H14M34 24H44L40 20M44 24L40 28M24 4V12M24 44V36M9 19L14 24 9 29" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-v-model" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 15L22 38M39 15L26 38" stroke-width="3.2"/><circle cx="7.5" cy="10.5" r="4.5" stroke-width="3.2"/><circle cx="40.5" cy="10.5" r="4.5" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M16 21H32M28 17L32 21 28 25" stroke-width="3"/><circle cx="24" cy="39" r="4.8" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-baseline" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 33H44M6 41L14 33M18 41L26 33M30 41L38 33" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 5V18M15 18H33L24 32Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-change-control" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 18V14Q5 9 10 9H36M31 4L36 9 31 14M43 30V34Q43 39 38 39H12M17 34L12 39 17 44" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><rect x="16" y="22" width="16" height="11" rx="2" stroke-width="3.1"/><path d="M19 22V19A5 5 0 0 1 29 19V22" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-trade-study" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 5V42H44M11 10Q14 17 21 22M30 27Q35 30 43 32" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M11 35Q18 33 23 28M30 21Q36 15 39 6" stroke-width="3.2"/><circle cx="25.7" cy="24.7" r="5.1" stroke-width="3"/></g></symbol>
+<symbol id="sl-tolerance" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 9H43M5 39H43M5 5V13M43 5V13M5 35V43M43 35V43" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M5 24H11L16 16 24 32 31 19 35 24H43" stroke-width="3.3"/></g></symbol>
+<symbol id="sl-test-case" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M15 9H8V43H40V9H33M15 5H33V13H15Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M19 20L32 28 19 36Z" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-test-bench" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="5" y="6" width="38" height="18" rx="2" stroke-width="3.1"/><path d="M11 12H23V18H11ZM5 42H43M19 42V34H29V42" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M12 24V33Q12 38 17 38H19M36 24V33Q36 38 31 38H29" stroke-width="3"/><circle cx="30" cy="15" r="2.2" fill="#5C9DFF" stroke="none"/><circle cx="37" cy="15" r="2.2" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-test-coverage" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M43 24A19 19 0 1 1 24 5" stroke-width="3.8"/></g>
+  <g stroke="#5C9DFF"><path d="M32 7L34 8M40 14L41 16M15 24L22 31 34 18" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-validation" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M42 19V14L24 4 6 14V34L24 44 29 41M6 14L24 24 42 14M24 24V44" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M30 30L35 35 44 24" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-defect" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 4L42 14V34L24 44 6 34V14ZM6 14L24 24 42 14M24 36V44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M30 8L23 13 28 17 24 24 20 29 25 32 21 37" stroke-width="3.3"/></g></symbol>
+<symbol id="sl-root-cause" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 24H43M24 24V32L18 38M24 32L31 39M17 24L13 31 6 34M13 31L12 40M31 24L35 31 42 34M35 31L36 40" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M24 5V12" stroke-width="3.9"/><circle cx="24" cy="18.2" r="2.3" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-fault-tree" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M17 4H31V11H17ZM24 11V16M12 35V31L19 27M36 35V31L29 27" stroke-width="3"/><circle cx="12" cy="39" r="4.4" stroke-width="3"/><circle cx="36" cy="39" r="4.4" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M11 29Q13 20 24 16Q35 20 37 29Q24 25 11 29Z" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-redundancy" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 24H11V12H18M11 24V36H18M43 24H37V12H30M37 24V36H30" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="18" y="6" width="12" height="12" rx="1.5" stroke-width="3.2"/><rect x="18" y="30" width="12" height="12" rx="1.5" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-quality-assurance" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 15V6H14M34 6H43V15M5 33V42H14M34 42H43V33" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M5 24L13 32 27 16M21 29L24 32 39 16" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-acceptance" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 43V5M7 7H40V29H7" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M8 8H18V18H8ZM18 18H29V28H18ZM29 8H39V18H29Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-ball-bearing" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="24" r="19.7" stroke-width="3.2"/><circle cx="24" cy="24" r="8.1" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><circle cx="37.9" cy="24" r="2.9" fill="#5C9DFF" stroke="none"/><circle cx="33.83" cy="33.83" r="2.9" fill="#5C9DFF" stroke="none"/><circle cx="24" cy="37.9" r="2.9" fill="#5C9DFF" stroke="none"/><circle cx="14.17" cy="33.83" r="2.9" fill="#5C9DFF" stroke="none"/><circle cx="10.1" cy="24" r="2.9" fill="#5C9DFF" stroke="none"/><circle cx="14.17" cy="14.17" r="2.9" fill="#5C9DFF" stroke="none"/><circle cx="24" cy="10.1" r="2.9" fill="#5C9DFF" stroke="none"/><circle cx="33.83" cy="14.17" r="2.9" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-coil-spring" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 5H40M8 43H40" stroke-width="3.5"/></g>
+  <g stroke="#5C9DFF"><path d="M13 5V12L35 9V16L13 20V28L35 24V32L13 36V43" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-belt-drive" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 21L28 7A9 9 0 0 1 41 20L27 39A13 13 0 0 1 7 21Z" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><circle cx="17.2" cy="30.4" r="6.5" stroke-width="3.2"/><circle cx="33.8" cy="14.1" r="3.5" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-shaft-coupling" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 19H15V29H4M44 19H33V29H44M15 6H33V42H15ZM24 6V42" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M10 12H38M10 36H38M10 10V14M38 34V38" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-i-beam" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M20 13H7V5H41V13H28M20 35H7V43H41V35H28" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M20 13V35M28 13V35" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-roof-truss" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 32L24 9 44 32ZM8 33V39M40 33V39" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 10V32M14 21L24 32 34 21" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-point-load" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 27H44M11 28L4 40H18ZM37 28L30 40H44Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 5V20M16 13L24 21 32 13" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-rebar" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="6" y="4" width="36" height="40" rx="2" stroke-width="3"/><rect x="14" y="12" width="20" height="24" rx="2" stroke-width="2.5"/></g>
+  <g stroke="#5C9DFF"><circle cx="14" cy="12" r="3.2" fill="#5C9DFF" stroke="none"/><circle cx="34" cy="12" r="3.2" fill="#5C9DFF" stroke="none"/><circle cx="14" cy="24" r="3.2" fill="#5C9DFF" stroke="none"/><circle cx="34" cy="24" r="3.2" fill="#5C9DFF" stroke="none"/><circle cx="14" cy="36" r="3.2" fill="#5C9DFF" stroke="none"/><circle cx="34" cy="36" r="3.2" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-roadway" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 42L17 6M44 42L31 6" stroke-width="3.7"/></g>
+  <g stroke="#5C9DFF"><path d="M24 7V10M24 17V22M24 31V41" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-survey-level" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M13 22H35M18 22L7 43M24 22V43M30 22L41 43M20 16V22M28 16V22" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M10 7H36V16H10ZM5 9H10M5 14H10M36 4H41V19H36Z" stroke-width="3"/></g></symbol>
+<symbol id="sl-storm-drain" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 9H43V18H5ZM13 9V18M20 9V18M27 9V18M34 9V18M10 18V27Q10 40 25 40H34M25 18V23Q25 28 30 28H34" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M23 34H43M39 30L43 34 39 38" stroke-width="3"/></g></symbol>
+<symbol id="sl-retaining-wall" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M10 5H18V34H41V42H5V34H10ZM18 11H43M5 27H10" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M19 21L29 11M20 32L41 11M32 32L43 21" stroke-width="3"/></g></symbol>
+<symbol id="sl-electric-motor" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 13H36V36H5ZM12 13V6H25V13M36 21H43V28H36M11 36V41M30 36V41M7 41H34" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M13 20V29M20.5 20V29M28 20V29" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-circuit-breaker" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 33H9M39 33H44M21 5V12M15 8L21 13 27 8" stroke-width="3.1"/><circle cx="13" cy="33" r="4" stroke-width="3.2"/><circle cx="35" cy="33" r="4" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M15 29L34 15" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-earth-ground" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 5V23M6 23H42" stroke-width="3.5"/></g>
+  <g stroke="#5C9DFF"><path d="M12 32H36M19 41H29" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-power-grid" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M11 43L24 4 37 43M17 25L34 36M31 25L14 36M8 43H16M32 43H40" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M9 14H39M9 14V19M39 14V19M4 24H44M4 24V29M44 24V29" stroke-width="3"/></g></symbol>
+<symbol id="sl-capacitor" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 27H19M29 27H44M19 14V40M33 14Q25 27 33 40" stroke-width="3.3"/></g>
+  <g stroke="#5C9DFF"><path d="M5 11H13M9 7V15" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-resistor" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 24H12M36 24H39" stroke-width="3"/><circle cx="6.5" cy="24" r="2.7" stroke-width="2.9"/><circle cx="41.5" cy="24" r="2.7" stroke-width="2.9"/></g>
+  <g stroke="#5C9DFF"><path d="M12 24L16 13 21 35 27 13 32 35 36 24" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-diode" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 24H13M32 24H44M32 11V37" stroke-width="3.4"/></g>
+  <g stroke="#5C9DFF"><path d="M13 11L32 24 13 37Z" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-transistor" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 24H17M17 11V37M17 19L35 10V4M17 29L35 38V44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M35 38L21 37 27 26Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-heat-sink" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 34H43V42H5ZM8 34V24M16 34V24M24 34V24M32 34V24M40 34V24" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M12 17C6 12 18 10 12 5M24 17C18 12 30 10 24 5M36 17C30 12 42 10 36 5" stroke-width="3"/></g></symbol>
+<symbol id="sl-heat-exchange" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 24H43M6 36H40M12 30L6 36 12 42" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M8 12H42L36 6M42 12L36 18" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-temperature" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M12 27V11A6 6 0 0 1 24 11V27A9 9 0 1 1 12 27ZM31 10H40M31 18H37M31 26H40" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M18 16V34" stroke-width="3.5"/><circle cx="18" cy="34" r="4" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-control-valve" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 30H10M38 30H44M10 20L38 40V20L10 40Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 14V29M13 7H35V14H13Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-neural-processor" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M23 10C23 2 12 3 12 10Q4 12 8 21Q1 27 9 33Q7 40 14 40C16 46 23 43 23 37ZM8 21Q14 21 14 16M23 32Q15 32 16 26" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M23 15H31L36 10M23 24H40M23 33H31L36 38" stroke-width="3"/><circle cx="37" cy="9" r="3.4" fill="#5C9DFF" stroke="none"/><circle cx="41" cy="24" r="3.4" fill="#5C9DFF" stroke="none"/><circle cx="37" cy="39" r="3.4" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-language-model" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 7H33V28H18L9 35V28H4ZM39 17H44V37H39V44L30 37H21V34" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M11 14H26M11 21H21" stroke-width="3"/></g></symbol>
+<symbol id="sl-prompt" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 6H38L43 11V30L38 35H22L11 43V35H5Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M13 14 20 20.5 13 27M25 27H34" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-tokenization" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="7" width="40" height="9" rx="2" stroke-width="3.2"/><path d="M24 16V23M9 26V23H39V26" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="4" y="31" width="10" height="10" rx="2" stroke-width="3"/><rect x="19" y="31" width="10" height="10" rx="2" stroke-width="3"/><rect x="34" y="31" width="10" height="10" rx="2" stroke-width="3"/></g></symbol>
+<symbol id="sl-context-window" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 15V8L8 4H15M33 4H40L44 8V15M4 33V40L8 44H15M33 44H40L44 40V33" stroke-width="3.2"/><path d="M13 15H35M13 33H27" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M10 21H38V27H10Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-embeddings" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 5V29L6 39M24 29 42 39" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 29 42 11M31 11H42V22" stroke-width="3.5"/><circle cx="24" cy="29" r="3.6" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-source-attribution" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 4H41V37L34 44H7ZM15 31H33M15 37H26" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M13 12H22V18Q22 24 14 25V21Q18 20 18 18H13ZM26 12H35V18Q35 24 27 25V21Q31 20 31 18H26Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-reasoning" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M17 33C17 27 9 26 9 18A15 14 0 1 1 39 18C39 26 31 27 31 33ZM18 39H30M21 44H27" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M18 16 24 23 30 16" stroke-width="2.8"/><circle cx="18" cy="16" r="2.7" fill="#5C9DFF" stroke="none"/><circle cx="24" cy="23" r="2.7" fill="#5C9DFF" stroke="none"/><circle cx="30" cy="16" r="2.7" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-agent-orchestration" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="9" r="5" stroke-width="3.2"/><circle cx="9" cy="36" r="5" stroke-width="3.2"/><circle cx="39" cy="36" r="5" stroke-width="3.2"/><path d="M24 14V20M13 33 19 29M35 33 29 29M11 16Q7 21 8 26M37 16Q41 21 40 26M20 41Q24 42 28 41" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M24 17 32 22V30L24 34 16 30V22Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-learning-loop" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 21A19 19 0 0 1 39 12L42 17M42 7V17H32M43 27A19 19 0 0 1 9 36L6 31M6 41V31H16" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 14q1.7000000000000002 8.299999999999999 10 10q-8.299999999999999 1.7000000000000002 -10 10q-1.7000000000000002 -8.299999999999999 -10 -10q8.299999999999999 -1.7000000000000002 10 -10Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-multimodal" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 25V5H43V25ZM8 25 19 13 29 25M26 22 32 16 41 25" stroke-width="3.2"/><circle cx="34" cy="11" r="2.2" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><path d="M8 36H13M18 33V39M24 30V43M30 32V41M35 36H40" stroke-width="3"/></g></symbol>
+<symbol id="sl-model-compression" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="18" y="6" width="12" height="36" rx="2" stroke-width="3.2"/><path d="M18 15H30M18 33H30" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M4 24H13M7 18 13 24 7 30M44 24H35M41 18 35 24 41 30" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-inference" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M10 10H32L38 16V38H10ZM18 4V10M28 4V10M18 38V44M28 38V44M4 18H10M4 28H10M38 20H44M38 29H44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M19 16 32 24 19 32Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-human-feedback" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M14 20Q21 14 23 5C29 3 32 8 29 17H39Q45 17 43 24L39 37Q38 41 33 41H21L14 38Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="5" y="19" width="9" height="23" rx="1.8" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-model-comparison" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 5V42M14 42H34M9 11H39M11 11 4 27M11 11 18 27M37 11 30 27M37 11 44 27" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M4 27H18A7 7 0 0 1 4 27ZM30 27H44A7 7 0 0 1 30 27Z" stroke-width="3"/><circle cx="24" cy="11" r="3.5" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-guardrails" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 12H43V30H5ZM11 30V41M37 30V41M7 41H15M33 41H41" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M11 23 16 18M21 23 26 18M31 23 36 18" stroke-width="3.9"/></g></symbol>
+<symbol id="sl-dataset" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 7H43V41H5ZM17 18V41M30 18V41M5 29H43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M5 18H43" stroke-width="3.2"/><path d="M11 12.5H20" stroke-width="2.8"/></g></symbol>
+<symbol id="sl-data-pipeline" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="5" width="13" height="11" rx="2" stroke-width="3.2"/><rect x="31" y="32" width="13" height="11" rx="2" stroke-width="3.2"/><path d="M17 10H24V18M24 30V37H31" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 17 31 24 24 31 17 24Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-data-cleansing" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 7H44L28 25V39L20 43V25Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M38 22q1.36 6.64 8 8q-6.64 1.36 -8 8q-1.36 -6.64 -8 -8q6.64 -1.36 8 -8Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-data-extraction" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M35 13V5H7V43H35V35M14 14H27M14 24H18M14 33H24" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M25 24H44M37 17 44 24 37 31" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-data-lineage" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="9" cy="10" r="5" stroke-width="3.2"/><circle cx="9" cy="38" r="5" stroke-width="3.2"/><path d="M14 10H23V38H14M23 24H32" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="32" y="18" width="12" height="12" rx="2" stroke-width="3.2"/><circle cx="23" cy="24" r="3.6" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-data-warehouse" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 17 24 5 44 17M7 15V40H10M41 15V40H38" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M14 22A10 4 0 1 0 34 22A10 4 0 1 0 14 22ZM14 22V38C14 44 34 44 34 38V22M14 30C14 36 34 36 34 30" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-data-stream" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 11H12M20 11H30M14 24H42M5 37H10M17 37H28" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="6.3" cy="24" r="3.4" fill="#5C9DFF" stroke="none"/><circle cx="41" cy="11" r="2.4" fill="#5C9DFF" stroke="none"/><circle cx="39" cy="37" r="2.7" fill="#5C9DFF" stroke="none"/><path d="M37 18 44 24 37 30" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-data-quality" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 12A17 6.5 0 1 0 41 12A17 6.5 0 1 0 7 12ZM7 12V34Q7 41 21 41M41 12V22M7 23Q7 29 21 29" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M25 35 31 41 44 27" stroke-width="3.7"/></g></symbol>
+<symbol id="sl-pie-chart" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M20 9V28H39A17.7 17.7 0 1 1 20 9Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M27 4A17 17 0 0 1 44 21H27Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-time-series" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 6V42H44" stroke-width="3.2"/><path d="M11 33 20 23 28 30 42 15" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="16.5" cy="12.5" r="7.8" stroke-width="3"/><path d="M16.5 8.8V12.5L20 14.5" stroke-width="2.6"/></g></symbol>
+<symbol id="sl-scatterplot" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 6V42H44" stroke-width="3.2"/><circle cx="13" cy="32" r="2.8" fill="#FFFFFF" stroke="none"/><circle cx="19" cy="20" r="2.8" fill="#FFFFFF" stroke="none"/><circle cx="28" cy="31" r="2.8" fill="#FFFFFF" stroke="none"/><circle cx="37" cy="17" r="2.8" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><circle cx="22" cy="28" r="2.8" fill="#5C9DFF" stroke="none"/><circle cx="14" cy="24" r="2.8" fill="#5C9DFF" stroke="none"/><circle cx="28" cy="14" r="2.8" fill="#5C9DFF" stroke="none"/><circle cx="40" cy="7" r="2.8" fill="#5C9DFF" stroke="none"/><circle cx="34" cy="24" r="2.8" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-distribution" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 37H44M4 32C17 32 15 8 24 8S31 32 44 32" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 17V37M17 28V37M31 28V37" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-heatmap" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="5" y="5" width="38" height="38" rx="3" stroke-width="3.2"/><path d="M17.7 5V43M30.3 5V43M5 17.7H43M5 30.3H43" stroke-width="2.8"/></g>
+  <g stroke="#5C9DFF"><path d="M19 6.5H29V16.5H19ZM19 19H29V29H19ZM31.5 19H41.5V29H31.5Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-area-chart" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 6V42H44" stroke-width="3.2"/><path d="M11 20 21 10 31 18 43 8" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M11 28 21 19 31 27 43 16V36H11Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-forecast" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 6V42H44" stroke-width="3.2"/><path d="M11 31 18 24 26 29" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="26" cy="29" r="3.3" fill="#5C9DFF" stroke="none"/><circle cx="31" cy="23" r="2.1" fill="#5C9DFF" stroke="none"/><circle cx="36" cy="17" r="2.1" fill="#5C9DFF" stroke="none"/><path d="M41 11 43 8M36 8H43V15" stroke-width="2.8"/></g></symbol>
+<symbol id="sl-anomaly-detection" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 29H12L17 20 22 36 31 15 37 29H44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="31.5" cy="10" r="5.5" stroke-width="3.3"/></g></symbol>
+<symbol id="sl-zero-trust" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 4 41 11V20Q41 35 24 44Q7 35 7 20V11Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="22" r="8.3" stroke-width="3.1"/><path d="M18 16 30 28" stroke-width="3"/></g></symbol>
+<symbol id="sl-multi-factor-authentication" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="10" y="4" width="28" height="40" rx="5" stroke-width="3.2"/><path d="M20 37H28" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M17 17 22 22 31 12" stroke-width="3.5"/><circle cx="17" cy="29" r="2.05" fill="#5C9DFF" stroke="none"/><circle cx="24" cy="29" r="2.05" fill="#5C9DFF" stroke="none"/><circle cx="31" cy="29" r="2.05" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-malware" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M14 17H34V31A10 10 0 0 1 14 31ZM18 17V13A6 6 0 0 1 30 13V17M20 8 16 4M28 8 32 4M14 22 6 16M14 28H5M15 34 6 41M34 22 42 16M34 28H43M33 34 42 41" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M24 23V34" stroke-width="3.7"/></g></symbol>
+<symbol id="sl-incident-alert" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 36Q10 31 10 23V20A14 14 0 0 1 38 20V23Q38 31 43 36ZM24 4V6M19 41Q24 46 29 41" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 14V22" stroke-width="3.7"/><circle cx="24" cy="28.5" r="2.15" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-vpn" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M19 41A18.5 18.5 0 1 1 41 17M23 5Q10 18 19 35M23 5Q29 10 30 17M5 23H22" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><rect x="24" y="30" width="19" height="13" rx="2" stroke-width="3"/><path d="M28.5 30V26A5 5 0 0 1 38.5 26V30" stroke-width="3"/><circle cx="33.5" cy="36.5" r="1.8" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-phishing" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 5H42V26H6ZM6 6 24 18 42 6" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M26 26V36A7 7 0 0 1 12 36V32L17 35" stroke-width="3.3"/></g></symbol>
+<symbol id="sl-file-warning" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 4H29L40 15V44H8ZM29 4V15H40" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M22 16V27" stroke-width="3.9"/><circle cx="22" cy="35" r="2.65" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-vulnerability" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 4 41 11V20Q41 35 24 44Q7 35 7 20V11Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M27 6 19 20H28L21 34" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-secure-mail" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M19 38H4V8H44V19M5 9 23 21 43 9" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="24" y="29" width="19" height="13" rx="2" stroke-width="3"/><path d="M28.5 29V25A5 5 0 0 1 38.5 25V29" stroke-width="3"/><circle cx="33.5" cy="35.5" r="1.9" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-passphrase" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="12" width="40" height="24" rx="4" stroke-width="3.2"/><path d="M36 18V30" stroke-width="2.9"/></g>
+  <g stroke="#5C9DFF"><circle cx="11" cy="24" r="2.8" fill="#5C9DFF" stroke="none"/><circle cx="19.5" cy="24" r="2.8" fill="#5C9DFF" stroke="none"/><circle cx="28" cy="24" r="2.8" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-encryption" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M11 6H5V42H11M37 6H43V42H37M18 21V15A6 6 0 1 1 30 15V21" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="13" y="21" width="22" height="16" rx="3" stroke-width="3"/><circle cx="24" cy="29" r="2.6" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-certificate" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M20 40H6V5H39V16M13 13H30M13 21H21M13 29H18" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="32" cy="27" r="8" stroke-width="3"/><path d="M27 33 26 44 32 40 38 44 37 33" stroke-width="3"/></g></symbol>
+<symbol id="sl-credential-vault" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="5" y="5" width="38" height="36" rx="4" stroke-width="3.2"/><path d="M5 15H10M5 31H10M12 41V44M36 41V44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="25" cy="23" r="9" stroke-width="3.2"/><circle cx="25" cy="23" r="2.8" fill="#5C9DFF" stroke="none"/><path d="M25 14V16M17 27 18.5 26M33 27 31.5 26" stroke-width="2.8"/></g></symbol>
+<symbol id="sl-endpoint-security" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 33V10L11 7H37L40 10V33M4 33H44L41 40H7Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 13 32 16Q32 24 24 28Q16 24 16 16Z" stroke-width="3"/></g></symbol>
+<symbol id="sl-threat-hunting" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 13V5H12M36 5H44V13M44 35V43H36M12 43H4V35" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="21" cy="21" r="9.5" stroke-width="3.2"/><path d="M28 28 36 36" stroke-width="4.3"/></g></symbol>
+<symbol id="sl-privacy" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M36 16Q40 19 44 24Q35 37 21 36M12 32Q8 29 4 24Q13 11 27 12M29 19A7 7 0 1 1 19 29M19 29A7 7 0 1 1 29 19" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M7 41 41 7" stroke-width="3.9"/></g></symbol>
+<symbol id="sl-fixed-wing-uas" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 29 24 8 44 29V35L30 30 24 37 18 30 4 35Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 19V26" stroke-width="4.3"/></g></symbol>
+<symbol id="sl-runway" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 42 15 7H33L44 42ZM10 26H14M38 26H34M13 18H16M35 18H32" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M24 13V15M24 22V25M24 32V36" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-hangar" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 40V25A20 18 0 0 1 44 25V40ZM11 40V23H37V40" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 23V40M20 15H28" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-turbofan" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="24" r="20" stroke-width="3.2"/><g transform="rotate(0 24 24)"><path d="M24 15Q24 10.5 29 5" stroke-width="2.85"/></g><g transform="rotate(45 24 24)"><path d="M24 15Q24 10.5 29 5" stroke-width="2.85"/></g><g transform="rotate(90 24 24)"><path d="M24 15Q24 10.5 29 5" stroke-width="2.85"/></g><g transform="rotate(135 24 24)"><path d="M24 15Q24 10.5 29 5" stroke-width="2.85"/></g><g transform="rotate(180 24 24)"><path d="M24 15Q24 10.5 29 5" stroke-width="2.85"/></g><g transform="rotate(225 24 24)"><path d="M24 15Q24 10.5 29 5" stroke-width="2.85"/></g><g transform="rotate(270 24 24)"><path d="M24 15Q24 10.5 29 5" stroke-width="2.85"/></g><g transform="rotate(315 24 24)"><path d="M24 15Q24 10.5 29 5" stroke-width="2.85"/></g></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="24" r="5.9" stroke-width="3.8"/></g></symbol>
+<symbol id="sl-control-tower" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 4V10M11 10H37L42 16 36 28H12L6 16ZM6 16H42M18 28 16 43H32L30 28M12 43H36" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M17 16 19 28M31 16 29 28" stroke-width="3"/></g></symbol>
+<symbol id="sl-windsock" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 5V43M4 43H16M8 14 16 6V23L8 14M16 6 43 14V23H16" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 8.5V23M34 11.5V23" stroke-width="3.7"/></g></symbol>
+<symbol id="sl-wind-tunnel" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 5V43M43 5V43M5 8C16 8 16 14 24 14S32 8 43 8M5 40C16 40 16 34 24 34S32 40 43 40" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M11 24H36M30 19 36 24 30 29" stroke-width="3"/></g></symbol>
+<symbol id="sl-parachute" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 21A20 17 0 0 1 44 21Q39 17 34 21Q29 17 24 21Q19 17 14 21Q9 17 4 21ZM4 21 19 36M24 21V36M44 21 29 36" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><rect x="18" y="35" width="12" height="9" rx="1" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-launch-pad" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 43H44M8 43V10H16V43M16 16H24M16 27H24M24 32V15Q24 9 30 4Q36 9 36 15V32L39 36H21Z" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M24 19H36M30 37V42" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-space-capsule" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M18 6H30L40 29V35Q24 45 8 35V29ZM8 30H40M21 6V4H27V6" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="19" r="5.3" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-lunar-rover" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 19H35L41 25V29H9ZM13 19V10L7 6M31 19V12M10 29 8.5 33M24 29V33M36 29 39 33" stroke-width="3"/><circle cx="8.5" cy="37.5" r="4.5" stroke-width="3"/><circle cx="24" cy="37.5" r="4.5" stroke-width="3"/><circle cx="39.5" cy="37.5" r="4.5" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><rect x="24" y="4" width="16" height="8" rx="1.5" stroke-width="3"/></g></symbol>
+<symbol id="sl-space-station" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 10H13V21H4ZM4 27H13V38H4ZM35 10H44V21H35ZM35 27H44V38H35ZM9 21V27M39 21V27M9 24H19M29 24H39M24 5V12M24 36V43" stroke-width="2.85"/></g>
+  <g stroke="#5C9DFF"><rect x="19" y="12" width="10" height="24" rx="4" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-orbit" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9.5 29A15.4 15.4 0 0 1 31 10M38.5 19A15.4 15.4 0 0 1 17 38" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M10 21Q2 30 5 34Q9 40 27 29T43 14Q41 11 33 13" stroke-width="3"/><circle cx="30" cy="27" r="3.7" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-space-helmet" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 33V19A15 15 0 0 1 39 19V33L34 39H14ZM9 20H4V30H9M39 20H44V30H39M16 39V44H32V39" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><rect x="15" y="16" width="18" height="15" rx="4.8" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-lunar-surface" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4.5 37C12 24 35 24 43.5 37M15 34Q18 38 24 36M31 41H34" stroke-width="3.2"/><circle cx="17" cy="14" r="9" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M36 4 38.2 10.2 44 12.5 38.2 14.8 36 21 33.8 14.8 28 12.5 33.8 10.2Z" fill="#5C9DFF" stroke="none"/><circle cx="14" cy="12" r="2.25" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-telescope" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M11 21 35 8 40 18 16 30ZM13 26 6 30M24 26V33M15 43 24 32 33 43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M33 5 42 21M26 13 31 22" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-tracked-robot" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="26" width="40" height="14" rx="7" stroke-width="3.2"/><path d="M12 26V20H36V26M24 20V13L17 10" stroke-width="3"/><circle cx="12" cy="33" r="2.6" fill="#FFFFFF" stroke="none"/><circle cx="24" cy="33" r="2.6" fill="#FFFFFF" stroke="none"/><circle cx="36" cy="33" r="2.6" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><path d="M10 5 18 8 16 15 8 12ZM8 8 5 7" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-mobile-command" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 35V20H28V35M28 23H37L44 31V35H40M4 35H8M17 35H31" stroke-width="3.1"/><circle cx="12.5" cy="36.5" r="4.5" stroke-width="3"/><circle cx="35.5" cy="36.5" r="4.5" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M9 5Q6 16 22 16ZM15 10 20 5M15 16V20" stroke-width="3"/></g></symbol>
+<symbol id="sl-field-camp" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 39 18 11H32L44 39H4M18 11 31 39M18 11 15 5M18 11 21 5" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M12 39 18 26 24 39Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-terrain-mobility" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="12" cy="26" r="7.5" stroke-width="3.2"/><circle cx="35" cy="14" r="7.5" stroke-width="3.2"/><path d="M18.7 22.4 28.3 17.6" stroke-width="3.2"/><circle cx="12" cy="26" r="2.2" fill="#FFFFFF" stroke="none"/><circle cx="35" cy="14" r="2.2" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><path d="M4 42H13L35 29H44" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-desert-operations" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 37Q14 31 24 37T44 37M16 34V8M16 24H10Q6 24 6 20V15M16 20H21Q25 20 25 16V12" stroke-width="3.4"/></g>
+  <g stroke="#5C9DFF"><circle cx="36" cy="12" r="6.6" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-bridge" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 11H44M4 18H44M9 11V18M19 11V18M29 11V18M39 11V18M7 18V32M41 18V32M7 32C12 17 36 17 41 32" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M4 39q5 4 10 0t10 0t10 0t10 0" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-field-supplies" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 21H43V36H5ZM24 21V36M13 21V7H35V21M5 42H43M10 36V42M38 36V42" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M20 7H28V16L24 14 20 16Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-fuel-depot" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 43H31M8 43V8L11 5H24L27 8V43M27 25H32V34A5 5 0 0 0 42 34V16L35 9M42 17H36V11" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="14" y="12" width="7" height="8" rx="1" stroke-width="3"/></g></symbol>
+<symbol id="sl-submarine" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M14 34C1 34 1 18 14 18H22L37 22V30L22 34ZM37 26H43M43 20V32M13 18V13H23V18M18 13V7H24" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><circle cx="12" cy="26" r="2" fill="#5C9DFF" stroke="none"/><circle cx="19" cy="26" r="2" fill="#5C9DFF" stroke="none"/><circle cx="26" cy="26" r="2" fill="#5C9DFF" stroke="none"/><path d="M9 40H25" stroke-width="3"/></g></symbol>
+<symbol id="sl-surface-drone" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 27H18L44 23 36 34H10ZM13 27V20H26L31 25M20 20V11M4 41H44" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><circle cx="20" cy="10" r="3.3" fill="#5C9DFF" stroke="none"/><path d="M26 5Q32 10 26 15M14 5Q8 10 14 15" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-sensor-buoy" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M15 35 10 25H38L33 35M18 25 22 14H26L30 25M24 14V8" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="7.5" r="3.3" fill="#5C9DFF" stroke="none"/><path d="M4 38q5 4 10 0t10 0t10 0t10 0" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-anchorage" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="9.5" r="5.5" stroke-width="3.2"/><path d="M24 15V43M6 28Q9 40 24 43Q39 40 42 28M4 34 6 27 13 30M35 30 42 27 44 34" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M14 21H34" stroke-width="3.8"/></g></symbol>
+<symbol id="sl-sonar" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 7q5 4 10 0t10 0t10 0t10 0" stroke-width="3.2"/><path d="M24 8V18M19 18H29V24H19Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M17 29Q24 34 31 29M12 34Q24 42 36 34M7 39Q24 49 41 39" stroke-width="3"/></g></symbol>
+<symbol id="sl-port-crane" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 42H22M10 42V11L15 5 19 11V42M5 12H43L35 19H19M37 19V28M10 29 19 22M10 40 19 33" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><rect x="29" y="28" width="15" height="12" rx="1.5" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-lighthouse" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 43H40M13 43 18 21H30L35 43M14 21H34M18 21V10H30V21M15 10 24 4 33 10M24 43V36" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M4 8 11 12M4 22 11 18M37 12 44 8M37 18 44 22" stroke-width="3"/></g></symbol>
+<symbol id="sl-sea-rescue" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="24" r="20" stroke-width="3.2"/><circle cx="24" cy="24" r="9" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M7 14 15.5 20M14 7 20 15.5M28 15.5 34 7M32.5 20 41 14M32.5 28 41 34M28 32.5 34 41M20 32.5 14 41M15.5 28 7 34" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-binoculars" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="12" cy="33" r="8" stroke-width="3.2"/><circle cx="36" cy="33" r="8" stroke-width="3.2"/><path d="M4 32 10 11H18L20 31H28L30 11H38L44 32M18.5 18H29.5" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M11 6H17M31 6H37" stroke-width="3.7"/></g></symbol>
+<symbol id="sl-sensor-gimbal" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 11V29Q7 35 13 35H35Q41 35 41 29V11M7 21H13M35 21H41M24 35V42M15 42H33" stroke-width="3.2"/><circle cx="24" cy="20" r="11" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="20" r="4.5" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-range-camera" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 17 10 6 44 16 38 28ZM15 21V33H25M25 33V42M18 42H32M37 28 35 33 29 31 31 26" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M11 13 23 17" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-rangefinder" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="9" width="15" height="30" rx="3" stroke-width="3.2"/><path d="M12 16V19M42 6V42" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M19 24H37M32 19 37 24 32 29" stroke-width="3.2"/><circle cx="11.5" cy="31" r="2.45" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-optical-tracking" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 16V7H16M32 7H44V16M44 32V41H32M16 41H4V32M24 4V9M24 39V44M4 24H9M39 24H44" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M16 24 24 16 32 24 24 32Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-flight-path" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="8.5" cy="36" r="4.5" stroke-width="3.2"/><circle cx="39.5" cy="36" r="4.5" stroke-width="3.2"/><path d="M9 25Q11 14 18 10M30 10Q37 14 39 25M19 36H29" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M24 4 30 9 24 14 18 9Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-noise-measurement" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="13" y="19" width="22" height="24" rx="3.5" stroke-width="3.2"/><path d="M24 14V19" stroke-width="3.2"/><circle cx="24" cy="9" r="5.3" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M19 35V32M24 35V29M29 35V25" stroke-width="2.8"/></g></symbol>
+<symbol id="sl-weather-station" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 21V43M15 43H33M24 21V13M24 21 13 27M24 21 35 27" stroke-width="3.2"/><circle cx="24" cy="21" r="3.4" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="8.5" r="4.5" stroke-width="3.2"/><circle cx="9" cy="29" r="4.5" stroke-width="3.2"/><circle cx="39" cy="29" r="4.5" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-oscilloscope" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="8" width="40" height="32" rx="4" stroke-width="3.2"/><path d="M32 8V40" stroke-width="3.2"/><circle cx="38" cy="18" r="2.2" fill="#FFFFFF" stroke="none"/><circle cx="38" cy="30" r="2.2" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><path d="M10 28 13 28 13 18H22V28H27" stroke-width="3"/></g></symbol>
+<symbol id="sl-spectrum-analyzer" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 5V41H44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M11 32H14L20 9 26 32H29L34 20 39 32H43" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-coaxial-cable" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 40H16Q29 40 29 27V23M20 22H38V11H20ZM29 11V4M24 22V27H34V22" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M18 16.5H40" stroke-width="3"/></g></symbol>
+<symbol id="sl-multimeter" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="10" y="4" width="28" height="40" rx="4" stroke-width="3.2"/><rect x="16" y="10" width="16" height="8" rx="1.5" stroke-width="2.9"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="31" r="7.2" stroke-width="3.2"/><path d="M24 31 28 26" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-warning-beacon" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M11 33V26A13 13 0 0 1 37 26V33M6 34H42V42H6Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 4V8M10 8 13 12M38 8 35 12M4 19 7 20M44 19 41 20M18 27Q18 22 22 21" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-navigation-compass" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="24" r="20" stroke-width="3.2"/><path d="M24 4V8M24 40V44M4 24H8M40 24H44M18.7 18.7 13 35 29.3 29.3Z" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M17.6 17.6 35.8 12.2 30.4 30.4Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-caliper" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 11H44V19H11V31L5 37ZM5 11V5M34 11V16M40 11V16" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M20 11V5M20 11H28V19H26V37L20 31Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-range-headset" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 21V19A18 15 0 0 1 42 19V21" stroke-width="3.2"/><rect x="4" y="20" width="9" height="15" rx="3" stroke-width="3.2"/><rect x="35" y="20" width="9" height="15" rx="3" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M39 35Q39 42 31 42H25" stroke-width="3.2"/><rect x="18" y="39" width="9" height="5" rx="2.5" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-mechanism" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M19.81 9.39 20.54 4.4 27.46 4.4 28.19 9.39 31.37 10.71 35.41 7.7 40.3 12.59 37.29 16.63 38.61 19.81 43.6 20.54 43.6 27.46 38.61 28.19 37.29 31.37 40.3 35.41 35.41 40.3 31.37 37.29 28.19 38.61 27.46 43.6 20.54 43.6 19.81 38.61 16.63 37.29 12.59 40.3 7.7 35.41 10.71 31.37 9.39 28.19 4.4 27.46 4.4 20.54 9.39 19.81 10.71 16.63 7.7 12.59 12.59 7.7 16.63 10.71Z" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="24" r="6.6" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-computer-aided-design" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M35 16V12L20 4 5 12V30L16 36M5 12 20 20 35 12M20 20V28" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M23 35 38 20 44 26 29 41 21 43ZM34 24 40 30" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-set-square" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 5V43H43ZM14 24V34H24Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M13 13 10.4 15.6M21 21 18.4 23.6M29 29 26.4 31.6" stroke-width="3"/></g></symbol>
+<symbol id="sl-microscopy" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 43H40M29 14A14 14 0 0 1 28 42M8 32H26M16 32V41" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M20 5 29 10 21 25 12 20ZM23 6 24 4M19 24 17.5 27" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-soldering" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M17 22 33 6 42 15 26 31ZM14 25 23 34M37.5 10.5 43 5M5 43H38" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M16 28 9 35 8 41 14 40 21 33M25 14 34 23" stroke-width="3"/></g></symbol>
+<symbol id="sl-additive-manufacturing" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 42V9L10 5H38L42 9V42ZM6 15H17M31 15H42M12 36H36" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M17 10H31V17L26 22H22L17 17ZM16 30H32M21 26H27" stroke-width="3"/></g></symbol>
+<symbol id="sl-factory" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 42V18L17 10V21L30 13V23H34L35 5H42L44 42Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M12 30V34M21 30V34M30 30V34M38 30V34" stroke-width="3.7"/></g></symbol>
+<symbol id="sl-assembly-line" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="26" width="40" height="13" rx="6.5" stroke-width="3.2"/><path d="M11 39V43M37 39V43" stroke-width="3.2"/><circle cx="11.5" cy="32.5" r="2.1" fill="#FFFFFF" stroke="none"/><circle cx="24" cy="32.5" r="2.1" fill="#FFFFFF" stroke="none"/><circle cx="36.5" cy="32.5" r="2.1" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><path d="M15 21V5H33V21ZM24 5V11" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-thermal-management" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><g transform="rotate(0 24 24)"><path d="M19 17Q15 4 27 4Q33 4 35 9Q28 10 27 17Z" stroke-width="2.9"/></g><g transform="rotate(90 24 24)"><path d="M19 17Q15 4 27 4Q33 4 35 9Q28 10 27 17Z" stroke-width="2.9"/></g><g transform="rotate(180 24 24)"><path d="M19 17Q15 4 27 4Q33 4 35 9Q28 10 27 17Z" stroke-width="2.9"/></g><g transform="rotate(270 24 24)"><path d="M19 17Q15 4 27 4Q33 4 35 9Q28 10 27 17Z" stroke-width="2.9"/></g></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="24" r="4.6" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-piston" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M12 17H20M28 17H36V39H12V17M8 17H12M8 39H40M36 17H40M19 39V44M29 39V44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M20 4H28V27H20ZM17 27H31" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-alternating-current" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="24" r="19.5" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M11 24C15 12 20 12 24 24S33 36 37 24" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-transformer" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 7H10V12C18 12 18 20 10 20C18 20 18 28 10 28C18 28 18 36 10 36V41H4M44 7H38V12C30 12 30 20 38 20C30 20 30 28 38 28C30 28 30 36 38 36V41H44" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M21 8V40M27 8V40" stroke-width="3"/></g></symbol>
+<symbol id="sl-magnet" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 16V25A17 17 0 0 0 41 25V16M17 16V25A7 7 0 0 0 31 25V16" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M7 6H17V16H7ZM31 6H41V16H31Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-fastener" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M10 7H38V13L34 17H14L10 13ZM18 17V38L24 44 30 38V17" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 7V11M15 26 33 21M15 33 33 28M18 39 33 35" stroke-width="3"/></g></symbol>
+<symbol id="sl-hex-nut" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M14 7H34L44 24 34 41H14L4 24ZM18 12H30" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="24" r="6.6" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-toolbox" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 24V18L9 13H39L44 18V40H4ZM4 24H11M17 24H31M37 24H44M16 13V7H32V13" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="11" y="20" width="6" height="10" rx="1.2" stroke-width="2.9"/><rect x="31" y="20" width="6" height="10" rx="1.2" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-strategy" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M10 43V37H39V43ZM14 37Q13 29 23 22L24 18 13 23 6 17 18 7 17 4 26 6Q39 11 35 29L37 37" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="18.5" cy="13.5" r="2.1" fill="#5C9DFF" stroke="none"/><path d="M30 12Q34 17 31 24" stroke-width="2.8"/></g></symbol>
+<symbol id="sl-portfolio" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 14H43V40H5ZM17 14V7H31V14M5 20 19 26M29 26 43 20" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="19" y="22" width="10" height="9" rx="1.4" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-lifecycle" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><g transform="rotate(0 24 24)"><path d="M8 16A18 18 0 0 1 34 9M26 12 34 9 32 5.4" stroke-width="3.1"/></g><g transform="rotate(120 24 24)"><path d="M8 16A18 18 0 0 1 34 9M26 12 34 9 32 5.4" stroke-width="3.1"/></g></g>
+  <g stroke="#5C9DFF"><g transform="rotate(240 24 24)"><path d="M8 16A18 18 0 0 1 34 9M26 12 34 9 32 5.4" stroke-width="3.1"/></g></g></symbol>
+<symbol id="sl-work-breakdown" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M10 14V38H20M10 24H20" stroke-width="3.2"/><rect x="20" y="20" width="22" height="8" rx="1" stroke-width="3.2"/><rect x="20" y="34" width="22" height="8" rx="1" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="5" y="5" width="26" height="9" rx="1" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-task-board" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="7" width="40" height="34" rx="2" stroke-width="3.2"/><path d="M17 7V41M31 7V41" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M10.5 14V18M10.5 25V31M24 14V25M37.5 14V17" stroke-width="4.4"/></g></symbol>
+<symbol id="sl-procurement" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 6H10L17 32H37M13 16H20M38 16H44L40 26H16" stroke-width="3.2"/><circle cx="19" cy="39" r="3.1" stroke-width="3"/><circle cx="35" cy="39" r="3.1" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M23 14 28 19 37 9" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-contract" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M38 25V5H9V43H38V39M16 13H31M16 20H27" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M14 35Q23 19 23 28L22 35 28 30 32 34Q37 30 43 32" stroke-width="3"/></g></symbol>
+<symbol id="sl-government" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 17 24 5 44 17ZM10 23V36M20 23V36M28 23V36M38 23V36M5 42H43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="12" r="2.1" fill="#5C9DFF" stroke="none"/><path d="M7 36H41" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-cost-estimate" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="8" y="4" width="32" height="40" rx="3" stroke-width="3.2"/><circle cx="16" cy="25" r="1.9" fill="#FFFFFF" stroke="none"/><circle cx="16" cy="32" r="1.9" fill="#FFFFFF" stroke="none"/><circle cx="16" cy="39" r="1.9" fill="#FFFFFF" stroke="none"/><circle cx="24" cy="25" r="1.9" fill="#FFFFFF" stroke="none"/><circle cx="24" cy="32" r="1.9" fill="#FFFFFF" stroke="none"/><circle cx="24" cy="39" r="1.9" fill="#FFFFFF" stroke="none"/><circle cx="32" cy="25" r="1.9" fill="#FFFFFF" stroke="none"/><circle cx="32" cy="32" r="1.9" fill="#FFFFFF" stroke="none"/><circle cx="32" cy="39" r="1.9" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><rect x="15" y="10" width="18" height="8" rx="1" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-proposal" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M12 15 4 21V42H44V21L36 15M4 21 24 34 44 21M4 42 18 30M44 42 30 30" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M12 21V5H36V21M19 12H29M19 19H26" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-deadline" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 5H39M9 43H39M12 5C12 15 13 17 24 24 35 17 36 15 36 5M12 43C12 33 13 31 24 24 35 31 36 33 36 43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M16 39L24 32 32 39Z" fill="#5C9DFF" stroke="none"/><path d="M19 13H29" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-contract-award" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M12 6H36V15Q36 29 24 29T12 15ZM12 11H4Q4 23 14 23M36 11H44Q44 23 34 23M24 29V36M14 43V37H34V43Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 10 25.8 14.5 31 15 27 18 28 23 24 20 20 23 21 18 17 15 22.2 14.5Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-inventory" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 6V43M43 6V43M5 22H43M5 39H43" stroke-width="3.2"/><rect x="10" y="9" width="12" height="13" rx="1" stroke-width="2.8"/><rect x="27" y="9" width="11" height="13" rx="1" stroke-width="2.8"/></g>
+  <g stroke="#5C9DFF"><rect x="13" y="27" width="22" height="12" rx="1" stroke-width="3"/><path d="M21 32H27" stroke-width="2.7"/></g></symbol>
+<symbol id="sl-deliverable" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 19 10 7H38L44 19V41H4ZM4 19H44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M21 7 19 19V27H29V19L27 7M11 34H18" stroke-width="3"/></g></symbol>
+<symbol id="sl-priority" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 29 24 18 40 29M8 41 24 30 40 41" stroke-width="3.8"/></g>
+  <g stroke="#5C9DFF"><path d="M8 17 24 6 40 17" stroke-width="3.8"/></g></symbol>
+<symbol id="sl-contingency" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 26Q12 18 22 18H29L37 15 36 23 40 27H44V35H39L35 38V43H29V40H20V43H14V38Q8 34 9 26ZM9 28Q3 28 4 22" stroke-width="3"/><circle cx="33" cy="28" r="1.95" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><circle cx="22" cy="9" r="5" stroke-width="3"/><path d="M17 24H25" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-field-engineer" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M14 21Q14 32 24 32T34 21M8 43Q8 36 18 36L24 42 30 36Q40 36 40 43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M8 20H40M11 20Q11 7 24 7T37 20M24 5V14" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-executive" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="13" r="8.3" stroke-width="3.2"/><path d="M7 43V38Q7 27 18 27H30Q41 27 41 38V43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M18 26H30L26 32 29 40 24 44 19 40 22 32Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-mentorship" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="13" cy="16" r="6.4" stroke-width="3.2"/><path d="M4 40V34Q4 27 12 27H15Q23 27 23 34V40" stroke-width="3.2"/><circle cx="35" cy="24" r="4.9" stroke-width="3"/><path d="M28 40V38Q28 33 35 33T42 38V40" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M31 3 33.5 8 39 8.5 35 12 36 17 31 14 26 17 27 12 23 8.5 28.5 8Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-recruiting" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="20" cy="20" r="15.7" stroke-width="3.2"/><path d="M31 31 43 43" stroke-width="4.4"/></g>
+  <g stroke="#5C9DFF"><circle cx="20" cy="16.5" r="4.7" stroke-width="3"/><path d="M11.5 29Q13 24 20 24T28.5 29" stroke-width="3"/></g></symbol>
+<symbol id="sl-briefing" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 9H43V32H5ZM24 9V5M24 32V38M16 43 24 38 32 43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M12 16H35M12 22H28M12 27H22" stroke-width="2.8"/></g></symbol>
+<symbol id="sl-immersive-simulation" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 16 10 9H38L43 16 44 33 40 37H30L24 31 18 37H8L4 33ZM5 16H43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="15" cy="25.5" r="4.1" stroke-width="3"/><circle cx="33" cy="25.5" r="4.1" stroke-width="3"/></g></symbol>
+<symbol id="sl-public-speaking" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 22H40V28H8ZM13 28 15 43H33L35 28M31 22V16L36 12" stroke-width="3.2"/><circle cx="37" cy="11" r="2.6" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><circle cx="20" cy="10" r="5.5" stroke-width="3.2"/><path d="M11 22Q12 18 20 18T29 22" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-online-learning" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 32V8H40V32M4 33H44L40 40H8Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="17" r="4.9" stroke-width="3"/><path d="M15 29Q15 25 24 25T33 29" stroke-width="3"/></g></symbol>
+<symbol id="sl-course-manual" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M39 6H14Q8 6 8 12V37Q8 42 14 42H39M8 38Q8 33 14 33H39V6M36 34V42" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M18 6H29V24L23.5 19 18 24Z" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-qualification" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M15 25 5 5H16L24 20M21 14 26 5H41L31 24" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="32" r="11.5" stroke-width="3.1"/><path d="M19 32 23 36 30 29" stroke-width="3"/></g></symbol>
+<symbol id="sl-problem-solving" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 14H17M29 14H36V24Q44 20 44 28T36 32V41H25Q29 33 21 33T17 41H7V32Q15 36 15 28T7 24V14" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M17 14Q12 4 23 4T29 14" stroke-width="3"/></g></symbol>
+<symbol id="sl-team-discussion" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="12" cy="27" r="5.1" stroke-width="3.2"/><circle cx="36" cy="27" r="5.1" stroke-width="3.2"/><path d="M4 43V41Q4 36 12 36T20 41V43M28 43V41Q28 36 36 36T44 41V43" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M11 5H37V16H26L20 21V16H11Z" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-roundtable" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><g transform="rotate(0 24 24)"><circle cx="24" cy="8" r="4.3" stroke-width="3"/><path d="M14 18Q17 13.5 24 13.5T34 18" stroke-width="3.1"/></g><g transform="rotate(120 24 24)"><circle cx="24" cy="8" r="4.3" stroke-width="3"/><path d="M14 18Q17 13.5 24 13.5T34 18" stroke-width="3.1"/></g><g transform="rotate(240 24 24)"><circle cx="24" cy="8" r="4.3" stroke-width="3"/><path d="M14 18Q17 13.5 24 13.5T34 18" stroke-width="3.1"/></g></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="24" r="6.2" stroke-width="3.3"/></g></symbol>
+<symbol id="sl-instructor" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="11" cy="17" r="5.7" stroke-width="3.2"/><path d="M4 43V31Q4 27 9 27H17L26 21M17 28V43M25 33H43V6H20V13" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M28 20 36 13" stroke-width="3.3"/></g></symbol>
+<symbol id="sl-remote-work" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 20 24 5 44 20M8 18V41H40V18" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="15" y="20" width="18" height="11" rx="1.4" stroke-width="3"/><path d="M24 31V36M20 36H28" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-wellbeing" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 28C-5 12 13 0 24 13C35 0 53 12 39 28L24 42Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M9 24H16L20 17 26 31 30 24H39" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-home" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 23 24 5 44 23M9 19V42H39V19" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M19 42V28H29V42" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-menu" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M15 11H42M15 24H42M15 37H42" stroke-width="3.6"/></g>
+  <g stroke="#5C9DFF"><circle cx="6" cy="11" r="2.8" fill="#5C9DFF" stroke="none"/><circle cx="6" cy="24" r="2.8" fill="#5C9DFF" stroke="none"/><circle cx="6" cy="37" r="2.8" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-search" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="20" cy="20" r="15.25" stroke-width="3.2"/><path d="M31 31 43 43" stroke-width="4.5"/></g>
+  <g stroke="#5C9DFF"><path d="M12 20A8 8 0 0 1 20 12" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-filter" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 10H44M10 20H38M16 30H32" stroke-width="3.6"/></g>
+  <g stroke="#5C9DFF"><path d="M24 30V40" stroke-width="4.3"/></g></symbol>
+<symbol id="sl-bookmark" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M10 5H33L38 10V43L24 34 10 43Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M17 15H31M17 22H26" stroke-width="3"/></g></symbol>
+<symbol id="sl-share" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M15 21 31 12M15 27 31 36" stroke-width="3.2"/><circle cx="9.5" cy="24" r="5.5" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="36" cy="9.5" r="5.5" stroke-width="3.2"/><circle cx="36" cy="38.5" r="5.5" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-download" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 29V39L8 42H40L43 39V29" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 5V31M13 20 24 31 35 20" stroke-width="3.8"/></g></symbol>
+<symbol id="sl-upload" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 29V39L8 42H40L43 39V29" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 32V5M13 16 24 5 35 16" stroke-width="3.8"/></g></symbol>
+<symbol id="sl-edit" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 32 33 5 42 14 15 41 5 42ZM27 11 36 20M6 32 15 41" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M25 42H43" stroke-width="3.7"/></g></symbol>
+<symbol id="sl-copy" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M10 33H5V5H31V10" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M15 15H36L43 22V43H15Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-print" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M12 33H5V17L8 14H40L43 17V33H36M12 14V5H36V14M12 27H36V43H12Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="35" cy="20.5" r="2" fill="#5C9DFF" stroke="none"/><path d="M18 35H30" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-archive" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4.5" y="7" width="39" height="10" rx="1.5" stroke-width="3.2"/><path d="M8 17V41H40V17" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M18 24V27H30V24" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-article" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 8H36V36Q36 41 40 41H10Q5 41 5 36ZM40 41Q44 41 44 36V15H41M27 16H30M27 23H30M12 30H29M12 35.5H22" stroke-width="2.9"/></g>
+  <g stroke="#5C9DFF"><rect x="12" y="15" width="9" height="9" rx="0" stroke-width="2.8"/></g></symbol>
+<symbol id="sl-email" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="9" width="40" height="30" rx="3.5" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M6 12 24 26 42 12" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-calendar" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="6" y="9" width="36" height="34" rx="3.5" stroke-width="3.2"/><path d="M6 18H42M15 5V13M33 5V13" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M13 24H20V31H13Z" fill="#5C9DFF" stroke="none"/><path d="M26 27.5H35M13 36H29" stroke-width="2.7"/></g></symbol>
+<symbol id="sl-clock" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="24" r="19.5" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 12V24L34 29" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-play" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="24" r="19.5" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M19 13 35 24 19 35Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-podcast" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M11 21A13 13 0 0 0 37 21M24 34V43M15 43H33" stroke-width="3.2"/><rect x="17" y="4.5" width="14" height="23" rx="7" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M17 13H23M17 19H23" stroke-width="2.7"/></g></symbol>
+<symbol id="sl-picture" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="7" width="40" height="34" rx="3.5" stroke-width="3.2"/><path d="M5 34 17 22 29 34M25 30 34 21 44 31" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="27" cy="16" r="3.7" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-presentation-screen" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 6H44M7 6V33H41V6M24 33V42M16 42H32" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M19 12 32 19.5 19 27Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-external-link" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M21 8H5V43H40V27" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M20 28 43 5M28 5H43V20" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-help" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="24" r="19.5" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M17 18C17 10 31 10 31 18C31 23 24 23 24 28" stroke-width="3.5"/><circle cx="24" cy="35" r="2.1" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-read-aloud" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 17H13L24 7V41L13 31H5Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M31 16Q39 24 31 32M37 10Q50 24 37 38" stroke-width="3.1"/></g></symbol>
+<symbol id="sl-dark-mode" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M21 5A19.5 19.5 0 1 0 43 27Q33 33 24 24Q16 16 21 5Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M34 4 36.7 11.3 44 14 36.7 16.7 34 24 31.3 16.7 24 14 31.3 11.3Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-generative-ai" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M13 6H35Q44 6 44 15V26Q44 35 35 35H20L10 43V34Q4 32 4 26V15Q4 6 13 6Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 9.5C22 16.7 21 17.9 13 20.5C20.7 22.7 21.8 24.1 24 31.5C26.2 24.1 27.3 22.7 35 20.5C27.2 18.1 26.1 16.7 24 9.5Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-document-retrieval" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 42V4H29L39 14V25M29 4V14H39M8 42H22" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M15 15H22M15 22H28M15 29H20" stroke-width="2.8"/><circle cx="32" cy="33" r="7.6" stroke-width="3.2"/><path d="M37.5 38.5 43 44" stroke-width="3.8"/></g></symbol>
+<symbol id="sl-computer-vision" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M3.8 24Q13 11 24 11T44.2 24Q35 37 24 37T3.8 24Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="24" r="6.7" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-speech-recognition" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 15V8L8 5H15M33 5H40L43 8V15M5 33V40L8 43H15M33 43H40L43 40V33" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M10 21V27M17 16V32M24 11V37M31 17V31M38 21V27" stroke-width="3.4"/></g></symbol>
+<symbol id="sl-fine-tuning" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 10H10M19 10H44M4 24H29M38 24H44M4 38H15M24 38H44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="14.5" cy="10" r="4.5" stroke-width="3.2"/><circle cx="33.5" cy="24" r="4.5" stroke-width="3.2"/><circle cx="19.5" cy="38" r="4.5" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-model-layers" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 14 24 4 44 14 24 24ZM10 31 4 34 24 44 44 34 38 31" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M10 21 4 24 24 34 44 24 38 21" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-ai-agent" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 12H36L40 16V36L36 40H12L8 36V12ZM24 12V6M4 22V30M44 22V30" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="5.25" r="3" fill="#5C9DFF" stroke="none"/><circle cx="17.5" cy="24" r="3" fill="#5C9DFF" stroke="none"/><circle cx="30.5" cy="24" r="3" fill="#5C9DFF" stroke="none"/><path d="M19 32H29" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-model-routing" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="8.8" cy="24" r="4.8" stroke-width="3.2"/><path d="M14 24H17Q23 24 23 18V16Q23 10 29 10H41M17 24Q23 24 23 30V32Q23 38 29 38H41" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M36.5 4 43 10 36.5 16M36.5 32 43 38 36.5 44" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-access-key" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24.5 19H40L44 23 40 27H37V33H31V28H25A11 11 0 1 1 24.5 19Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="13" cy="24" r="3" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-biometrics" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M5 15V8L8 5H15M33 5H40L43 8V15M5 33V40L8 43H15M33 43H40L43 40V33" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M10 22C12 6 37 5 38 23M12 32Q15 28 16 22C17 13 32 14 32 24Q32 30 29 36M18 36Q23 29 23 23M37 29L36 33" stroke-width="2.85"/></g></symbol>
+<symbol id="sl-security-policy" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 4 41 11V20Q41 35 24 44Q7 35 7 20V11Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M16 16H32M16 23H32M19 30H29" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-private-cloud" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M11 34A8.2 8.2 0 0 1 11 18A12.5 12.5 0 0 1 36 17A8.5 8.5 0 0 1 37 34" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><rect x="15" y="29" width="18" height="14" rx="2.5" stroke-width="3.2"/><path d="M19 29V25A5 5 0 0 1 29 25V29" stroke-width="3.2"/><circle cx="24" cy="36" r="1.95" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-identity" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M18 11H7L4 14V38L7 41H41L44 38V14L41 11H30M18 5H30V16H18Z" stroke-width="3.2"/><path d="M29 23H37M29 30H35" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><circle cx="16" cy="23.5" r="3.8" stroke-width="2.9"/><path d="M9.5 35C9.5 27 22.5 27 22.5 35" stroke-width="3"/></g></symbol>
+<symbol id="sl-server-rack" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="6" y="5" width="36" height="38" rx="4" stroke-width="3.2"/><path d="M6 17.7H42M6 30.3H42" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="28" cy="11.35" r="2.2" fill="#5C9DFF" stroke="none"/><circle cx="35.25" cy="11.35" r="2.2" fill="#5C9DFF" stroke="none"/><circle cx="28" cy="24" r="2.2" fill="#5C9DFF" stroke="none"/><circle cx="35.25" cy="24" r="2.2" fill="#5C9DFF" stroke="none"/><circle cx="28" cy="36.65" r="2.2" fill="#5C9DFF" stroke="none"/><circle cx="35.25" cy="36.65" r="2.2" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-audit-log" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M19 43H7V5H36L40 9V19M14 14H32M14 21H25M14 28H18" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="33" cy="33" r="10.6" stroke-width="3.2"/><path d="M33 27V33L37 35.5" stroke-width="2.8"/></g></symbol>
+<symbol id="sl-firewall" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 8H44V40H4ZM17 8V18.6M32 8V18.6M17 29.4V40M32 29.4V40" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M4 18.6H44M4 29.4H44M11 18.6V29.4M25 18.6V29.4M38 18.6V29.4" stroke-width="3"/></g></symbol>
+<symbol id="sl-uncrewed-aircraft" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="10.5" cy="10.5" r="6.4" stroke-width="3"/><circle cx="10.5" cy="37.5" r="6.4" stroke-width="3"/><circle cx="37.5" cy="10.5" r="6.4" stroke-width="3"/><circle cx="37.5" cy="37.5" r="6.4" stroke-width="3"/><path d="M15 15 20 21M33 15 28 21M15 33 20 27M33 33 28 27" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M18.5 17H29.5V28L26 32H18.5Z" fill="#5C9DFF" stroke="none"/><circle cx="10.5" cy="10.5" r="1.85" fill="#5C9DFF" stroke="none"/><circle cx="10.5" cy="37.5" r="1.85" fill="#5C9DFF" stroke="none"/><circle cx="37.5" cy="10.5" r="1.85" fill="#5C9DFF" stroke="none"/><circle cx="37.5" cy="37.5" r="1.85" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-maritime" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M10 34 4 24 24 18 44 24 38 34M24 18V34M10 22V13H38V22M17 13V8H31V13M24 8V4" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M4 40Q9 44 14 40T24 40T34 40T44 40" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-optical-sensor" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 13H15L18 7H30L33 13H41L44 16V37L41 40H7L4 37V17Z" stroke-width="3.2"/><circle cx="24" cy="26" r="8.8" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="26" r="4.1" fill="#5C9DFF" stroke="none"/><circle cx="37" cy="19" r="2.15" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-rotary-wing" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M12 17V9M36 17V9M6 29Q6 17 14 17H32Q39 17 43 27Q45 33 38 33H11Q6 33 6 29Z" stroke-width="3"/><circle cx="14" cy="38.5" r="3.3" stroke-width="2.8"/><circle cx="34" cy="38.5" r="3.3" stroke-width="2.8"/></g>
+  <g stroke="#5C9DFF"><path d="M4 8H20M28 8H44" stroke-width="3.6"/><circle cx="16" cy="25" r="2.15" fill="#5C9DFF" stroke="none"/><circle cx="24" cy="25" r="2.15" fill="#5C9DFF" stroke="none"/><circle cx="32" cy="25" r="2.15" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-test-range" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 40 16 23 22 30M13 40 29 19 44 40H4" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M29 19V5Q32 3 36 5T43 5V14Q40 16 36 14T29 14" stroke-width="3"/></g></symbol>
+<symbol id="sl-tactical-radio" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M13 14H34L38 18V40L34 44H13L10 41V17ZM16 14V4M30 14V9H34V14M6 21V28" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M17 22H31M17 28H31M17 34H26" stroke-width="3"/></g></symbol>
+<symbol id="sl-ground-vehicle" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7.6 34H4V21H9L14 12H30L36 22 44 25V34H40.4M18.4 34H29.6M9 21H35M17 12V6" stroke-width="3.1"/><circle cx="13" cy="34" r="5.4" stroke-width="3.2"/><circle cx="35" cy="34" r="5.4" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M22 12V21M19 26.5H26" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-telemetry" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 23 15 43H33ZM19 35H29" stroke-width="3.1"/><circle cx="24" cy="19" r="4.25" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><path d="M15 11Q7 19 15 27M33 11Q41 19 33 27M10 5Q-2 19 10 33M38 5Q50 19 38 33" stroke-width="3"/></g></symbol>
+<symbol id="sl-robotic-arm" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 44V42Q4 37 9 37H24Q29 37 29 42V44ZM12 37 10 28M22 37 16 26M7 17 23 5M17 24 28 14.7M31.5 9 38 15V19" stroke-width="3.2"/><circle cx="11" cy="22" r="6.5" stroke-width="3.2"/><circle cx="26" cy="9.5" r="5.5" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="11" cy="22" r="2.15" fill="#5C9DFF" stroke="none"/><circle cx="26" cy="9.5" r="1.9" fill="#5C9DFF" stroke="none"/><path d="M34 30 32 24 38 19 44 24 42 30" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-digital-twin" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M14 4 24 9V19L14 24 4 19V9ZM4 9 14 14 24 9M14 14V24" stroke-width="2.9"/><path d="M30 10H34V15M14 32V37H18" stroke-width="2.9"/></g>
+  <g stroke="#5C9DFF"><path d="M31 25.5 34 24 37 25.5M41 27.5 44 29V32M44 36V39L41 40.5M37 42.5 34 44 31 42.5M27 40.5 24 39V36M24 32V29L27 27.5M29.5 31.75 34 34 38.5 31.75M34 34V38" stroke-width="2.8"/></g></symbol>
+<symbol id="sl-experiment" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M15 4H33M18 4V18L5 38Q2 44 9 44H39Q46 44 43 38L30 18V4" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M13 26Q18 22 24 25T35 26" stroke-width="3.2"/><circle cx="19" cy="36" r="2.45" fill="#5C9DFF" stroke="none"/><circle cx="28" cy="32" r="2.1" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-circuit-board" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="4" y="4" width="40" height="40" rx="6" stroke-width="3.2"/><circle cx="11" cy="11" r="2.2" fill="#FFFFFF" stroke="none"/><circle cx="37" cy="37" r="2.2" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><path d="M5 24H13L19 18V15M5 32H15L28 19V5M23 43V33L32 24" stroke-width="3"/><circle cx="19" cy="12" r="3" stroke-width="2.9"/><circle cx="34.3" cy="21.7" r="3.2" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-blueprint" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="13" r="6" stroke-width="3.2"/><path d="M24 4V7M20 18 8 43M28 18 40 43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M5 24Q24 40 43 24M24 28V36" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-performance" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 39A20 20 0 1 1 41 39ZM11 29H13M15 18 17 20M24 14V17M35 29H37" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 30 34 18" stroke-width="3.5"/><circle cx="24" cy="30" r="3.75" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-maintenance" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M40.5 24.5Q36.5 28.5 29.5 27L14 42A5.7 5.7 0 0 1 6 34L21 18.5Q18 9.5 26 5.5Q30 3.5 34 4.5L26.5 12 36 21.5 43.5 14Q45 20 40.5 24.5Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="10.5" cy="37.5" r="2" fill="#5C9DFF" stroke="none"/><path d="M17 31 24 24" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-power" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M18 11H7Q4 11 4 14V34Q4 37 7 37H14M29 11H35Q38 11 38 14V34Q38 37 35 37H25M44 20V28" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M27 4 10 27H20L16 44 33 21H23Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-source-code" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M13 13 4 24 13 35M35 13 44 24 35 35" stroke-width="3.6"/></g>
+  <g stroke="#5C9DFF"><path d="M29 5 19 43" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-version-control" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M11 14V34M11 32C11 20 37 31 37 15.5" stroke-width="3.2"/><circle cx="11" cy="9" r="5" stroke-width="3.2"/><circle cx="11" cy="39" r="5" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="37" cy="10" r="5.5" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-api" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M13 6H4V42H13M35 6H44V42H35" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 16 31 20V28L24 32 17 28V20ZM17 24H11M31 24H37" stroke-width="3"/><circle cx="11" cy="24" r="2.35" fill="#5C9DFF" stroke="none"/><circle cx="37" cy="24" r="2.35" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-deployment" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M13 26Q22 5 43 5 43 26 22 35ZM17.6 18H10L4 27 13 26M30 30.35V38L21 44 22 35" stroke-width="3.2"/><circle cx="30.5" cy="17.5" r="4" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M9 33 5 37M15 39 11 43M14 34 5 43" stroke-width="3"/></g></symbol>
+<symbol id="sl-container" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 11H44V37H4ZM5 7V11M5 37V41M43 7V11M43 37V41" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M12 18V30M20 18V30M28 18V30M36 18V30" stroke-width="3"/></g></symbol>
+<symbol id="sl-cloud-sync" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M9 33A9.5 9.5 0 0 1 12 15 13 13 0 0 1 37 17 8.5 8.5 0 0 1 39 33" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M14 29A10 10 0 0 1 31 24L34 27M34 20V27H27M34 35A10 10 0 0 1 17 40L14 37M14 44V37H21" stroke-width="3"/></g></symbol>
+<symbol id="sl-edge-device" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><rect x="10" y="4" width="28" height="40" rx="5" stroke-width="3.2"/><path d="M21 38H27" stroke-width="2.8"/></g>
+  <g stroke="#5C9DFF"><rect x="18" y="16" width="12" height="12" rx="1.5" stroke-width="2.8"/><path d="M21 13V16M27 13V16M21 28V31M27 28V31M15 19H18M15 25H18M30 19H33M30 25H33" stroke-width="2.6"/></g></symbol>
+<symbol id="sl-web-app" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M19 39H8Q4 39 4 35V10Q4 6 8 6H40Q44 6 44 10V24M4 16H44" stroke-width="3.2"/><circle cx="10" cy="11" r="1.8" fill="#FFFFFF" stroke="none"/><circle cx="16" cy="11" r="1.8" fill="#FFFFFF" stroke="none"/></g>
+  <g stroke="#5C9DFF"><path d="M22 22 42 30 34 33 41 40 37 44 30 37 27 44Z" stroke-width="3"/></g></symbol>
+<symbol id="sl-technical-report" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 4H30L40 14V44H8ZM30 4V14H40M24 15H26M24 24H33" stroke-width="3.1"/></g>
+  <g stroke="#5C9DFF"><path d="M13 14 15 16 19 12M13 23 15 25 19 21" stroke-width="2.7"/><path d="M16 37V35M24 37V32M32 37V29" stroke-width="3.9"/></g></symbol>
+<symbol id="sl-site-map" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M21 10 17 8 4 14V43L17 37 31 43 44 37V26M17 8V37M31 32V43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M34 27C31 23 25 17 25 13A9 9 0 0 1 43 13C43 17 38 23 34 27Z" stroke-width="3"/><circle cx="34" cy="13" r="2.8" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-schedule" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 5V42H44M6 12H43M17 5V12M29 5V12M41 5V12" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M13 19H26M20 26.5H33M29 34H41" stroke-width="4.1"/></g></symbol>
+<symbol id="sl-budget" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 11A11 5 0 1 0 26 11A11 5 0 1 0 4 11ZM4 11V33Q4 38 18 38M26 11V19M4 18Q4 23 18 23M4 25.5Q4 30.5 17 30.5" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M23 28A10.5 4.75 0 1 0 44 28A10.5 4.75 0 1 0 23 28ZM23 28V37C23 43.5 44 43.5 44 37V28" stroke-width="3"/></g></symbol>
+<symbol id="sl-risk" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M21.4 7Q24 2.5 26.6 7L43.3 36.5Q46 41 40.5 41H7.5Q2 41 4.7 36.5Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 17V27" stroke-width="3.9"/><circle cx="24" cy="34" r="2.25" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-training" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 17 24 7 44 17 24 27ZM12 22V33Q24 42 36 33V22" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 17 43 23V33" stroke-width="3"/><circle cx="43" cy="35" r="2.3" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-partnership" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M25 32 18 39A8.5 8.5 0 0 1 6 27L13 20Q18 15 23 17" stroke-width="3.6"/><path d="M18 30 30 18" stroke-width="3.6"/></g>
+  <g stroke="#5C9DFF"><path d="M23 16 30 9A8.5 8.5 0 0 1 42 21L35 28Q30 33 25 31" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-decision" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 24 24 6 41 24 24 42ZM4 24H7M41 24H44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M16.5 24.5 22 30 31.5 19" stroke-width="3.6"/></g></symbol>
+<symbol id="sl-curiosity" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="20" cy="20" r="15" stroke-width="3.2"/><path d="M31 31 42 42" stroke-width="4.5"/></g>
+  <g stroke="#5C9DFF"><path d="M20 9.5 22 15.3Q22.5 17 24.6 18L30.5 20 24.6 22Q22.5 22.7 22 24.7L20 30.5 18 24.7Q17.3 22.7 15.4 22L9.5 20 15.4 18Q17.3 17 18 15.3Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-discipline" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M17 8H8V43H35L40 38V8H31M17 4H31V12H17ZM27 21H33M27 32H33" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M14 20 17 23 22 18M14 31 17 34 22 29" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-impact" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M25.1 5.3A18.8 18.8 0 1 0 42.7 22.9M22.7 13.6A10.5 10.5 0 1 0 34.4 25.3" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 24 39 9" stroke-width="3.2"/><path d="M32 16V9L39 2V9H46L39 16Z" fill="#5C9DFF" stroke="none"/><circle cx="24" cy="24" r="3.4" stroke="none" fill="#5C9DFF"/></g></symbol>
+<symbol id="sl-artificial-intelligence" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M11 43V34Q11 31 9 28A15.6 15.6 0 1 1 37 17L42.5 26H37V34L34 37H28V43" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M20 30V22L15 17M20 22H26L30 18M23 22V12" stroke-width="2.8"/><circle cx="15" cy="17" r="2.45" stroke="none" fill="#5C9DFF"/><circle cx="30" cy="18" r="2.45" stroke="none" fill="#5C9DFF"/><circle cx="23" cy="12" r="2.45" stroke="none" fill="#5C9DFF"/></g></symbol>
+<symbol id="sl-machine-learning" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M11 13 20 8M11 16 20 22M11 32 20 26M11 35 20 40M27 8 38 21M27 24H37M27 40 38 27" stroke-width="2.6"/><circle cx="7" cy="14" r="3.5" stroke-width="3.2"/><circle cx="7" cy="34" r="3.5" stroke-width="3.2"/><circle cx="41" cy="24" r="3.5" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="7" r="4" stroke="none" fill="#5C9DFF"/><circle cx="24" cy="24" r="4" stroke="none" fill="#5C9DFF"/><circle cx="24" cy="41" r="4" stroke="none" fill="#5C9DFF"/></g></symbol>
+<symbol id="sl-data" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 11C7 2 41 2 41 11S7 20 7 11ZM7 11V37C7 45.5 41 45.5 41 37V11M7 24C7 32.5 41 32.5 41 24" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="33" cy="22.8" r="2.1" stroke="none" fill="#5C9DFF"/><circle cx="33" cy="35.5" r="2.1" stroke="none" fill="#5C9DFF"/></g></symbol>
+<symbol id="sl-compute" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M10 10H33L38 15V38H10ZM17 4V10M24 4V10M31 4V10M17 38V44M24 38V44M31 38V44M4 17H10M4 24H10M4 31H10M38 17H44M38 24H44M38 31H44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M18 18H27L30 21V30H18Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-analytics" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 42H44M9 32V42M20 24V42M30 28V42M41 23V42" stroke-width="3.6"/></g>
+  <g stroke="#5C9DFF"><path d="M5 25 18 12 27 19 41 5M29 5H41V17" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-systems-engineering" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M14 21 4 26V36L14 41 24 36 34 41 44 36V26L34 21M4 26 14 31 24 26 34 31 44 26M14 31V41M24 26V36M34 31V41" stroke-width="2.9"/></g>
+  <g stroke="#5C9DFF"><path d="M24 6 34 11V21L24 26 14 21V11ZM14 11 24 16 34 11M24 16V26" stroke-width="2.9"/></g></symbol>
+<symbol id="sl-integration" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 24H9M9 16 14 11H18V37H14L9 32ZM30 11H34L39 16V32L34 37H30ZM39 24H44" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M18 19H24M18 29H24" stroke-width="3.8"/></g></symbol>
+<symbol id="sl-architecture" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 16V31M8 31V24H40V31M3 31H13V41H3ZM19 31H29V41H19ZM35 31H45V41H35Z" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M16 5H28L32 9V16H16Z" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-test-and-evaluation" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 7H38L44 13V36H4ZM17 42H31" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M10 23H15L20 14 26 30 31 21H38" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-verification" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 4 41 11V20Q41 34 24 44Q7 34 7 20V11Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M16 23 22 29 33 18" stroke-width="3.8"/></g></symbol>
+<symbol id="sl-security" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M7 20H36L41 25V42H7ZM14 20V14A10 10 0 0 1 34 14V20" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="29" r="3.65" stroke="none" fill="#5C9DFF"/><path d="M24 29V35" stroke-width="3.5"/></g></symbol>
+<symbol id="sl-network" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="9" cy="9" r="4.5" stroke-width="3.2"/><circle cx="39" cy="9" r="4.5" stroke-width="3.2"/><circle cx="9" cy="39" r="4.5" stroke-width="3.2"/><circle cx="39" cy="39" r="4.5" stroke-width="3.2"/><path d="M12.3 12.3 19 19M29 19 35.7 12.3M12.3 35.7 19 29M29 29 35.7 35.7" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M16.5 19.5 19.5 16.5H31.5V28.5L28.5 31.5H16.5Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-aerospace" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 4Q28 6 28 15L43 26V31L28 26 27 35 33 40V43L24 41 15 43V40L21 35 20 26 5 31V26L20 15Q20 6 24 4Z" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M24 14V24" stroke-width="3"/></g></symbol>
+<symbol id="sl-radar" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="24" cy="24" r="19" stroke-width="3.2"/><path d="M23 13A11 11 0 1 0 35 25" stroke-width="2.7"/></g>
+  <g stroke="#5C9DFF"><path d="M24 24 37.4 10.6" stroke-width="3.2"/><circle cx="24" cy="24" r="3" stroke="none" fill="#5C9DFF"/><circle cx="19.5" cy="28.5" r="2.05" stroke="none" fill="#5C9DFF"/><circle cx="36" cy="19" r="2.25" stroke="none" fill="#5C9DFF"/></g></symbol>
+<symbol id="sl-satellite" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M24 15 33 24 24 33 15 24ZM14.5 14.5 19.5 19.5M28.5 28.5 33.5 33.5M28.5 19.5 31.5 16.5M25 5Q29 19 43 23M31.5 16.5 40 8" stroke-width="2.9"/></g>
+  <g stroke="#5C9DFF"><path d="M4 12 12 4 19 11 11 19ZM29 37 37 29 44 36 36 44ZM8 8 15 15M33 33 40 40" stroke-width="2.6"/></g></symbol>
+<symbol id="sl-communications" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M8 8 36 36Q2 42 8 8ZM13 33 6 43H28L23 37M22 22 27 17" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><circle cx="27" cy="17" r="2.8" stroke="none" fill="#5C9DFF"/><path d="M24 4A19 19 0 0 1 43 23M24 10A13 13 0 0 1 37 23" stroke-width="3"/></g></symbol>
+<symbol id="sl-leadership" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><circle cx="10" cy="17" r="4.4" stroke-width="3"/><circle cx="38" cy="17" r="4.4" stroke-width="3"/><path d="M4 35V31Q4 26 10 26H12M44 35V31Q44 26 38 26H36" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><circle cx="24" cy="13" r="6" stroke-width="3.2"/><path d="M13 40V35A11 11 0 0 1 35 35V40" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-roadmap" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M13 38H35A7 7 0 0 0 35 24H13A7 7 0 0 1 13 10H28" stroke-width="3.2"/><circle cx="9" cy="38" r="4" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M28 18V4H43L39 9 43 14H28" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-milestone" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M6 10H42V37L37 42H6ZM6 18H42M15 5V13M33 5V13" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 22 32 30 24 38 16 30Z" fill="#5C9DFF" stroke="none"/></g></symbol>
+<symbol id="sl-growth" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M11 43H37M24 43V25M24 30Q25 10 8 10H5V14Q5 30 24 30Z" stroke-width="3.2"/></g>
+  <g stroke="#5C9DFF"><path d="M24 24Q24 5 40 5H43V9Q43 24 24 24ZM34 14 24 24" stroke-width="3.2"/></g></symbol>
+<symbol id="sl-publication" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#FFFFFF"><path d="M4 8Q18 6 24 12Q30 6 44 8V37Q30 35 24 41Q18 35 4 37ZM24 12V41" stroke-width="3"/></g>
+  <g stroke="#5C9DFF"><path d="M10 17Q14 17 18 19M10 25Q14 25 18 27M30 19Q34 17 38 17M30 27Q34 25 38 25" stroke-width="2.9"/></g></symbol>
+</svg>

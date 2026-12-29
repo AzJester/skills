@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Shane Turner — Palette Reference</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#1F2023;--slate:#6B6F76;--ash:#D7D8D5;--fog:#F4F5F3}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--fog);color:var(--ink);font-family:"Inter",system-ui,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1000px;margin:0 auto;background:#fff}
+  .top{padding:38px 46px 26px;border-bottom:1px solid var(--ash)}
+  .kicker{font-family:"Archivo";font-weight:500;text-transform:uppercase;letter-spacing:.22em;font-size:11px;color:var(--slate)}
+  h1{font-family:"Archivo";font-weight:600;font-size:28px;letter-spacing:-.015em;margin:8px 0 6px}
+  .top p{color:var(--slate);font-size:14px;max-width:70ch}
+  .sec{padding:26px 46px;border-bottom:1px solid var(--ash)}
+  .sec h2{font-family:"Archivo";font-weight:600;font-size:17px;margin-bottom:2px}
+  .sec .vibe{font-size:12.5px;color:var(--slate);font-style:italic;margin-bottom:14px}
+  .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+  .chip{border:1px solid var(--ash);border-radius:12px;overflow:hidden;cursor:pointer;transition:transform .08s}
+  .chip:hover{transform:translateY(-2px)}
+  .chip .c{height:64px}
+  .chip .m{padding:9px 11px}
+  .chip .role{font-family:"Archivo";font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink)}
+  .chip .hx{font-family:"IBM Plex Mono";font-size:12px;color:var(--slate);margin-top:3px;display:flex;align-items:center;gap:6px}
+  .neu h2{margin-bottom:10px}
+  .hint{padding:14px 46px 30px;color:var(--slate);font-size:12.5px}
+  .toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:var(--ink);color:#fff;font-family:"IBM Plex Mono";font-size:12px;padding:9px 16px;border-radius:8px;opacity:0;transition:opacity .2s;pointer-events:none}
+  .toast.show{opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="kicker">Dr. Shane Turner · st-dba.com</div>
+    <h1>Palette reference</h1>
+    <p>All six approved palettes plus the shared neutral spine. Click any swatch to copy its hex. Default palette is Deep Harbor.</p>
+  </div>
+
+  <div class="sec neu">
+    <h2>Shared neutrals (all palettes)</h2>
+    <div class="row" id="neu"></div>
+  </div>
+
+  <div id="palettes"></div>
+
+  <div class="hint">Ink carries body text, Slate secondary text, Ash hairlines, Fog fills, Paper the background. Primary leads headers and links, Secondary handles tags and sub-heads, Accent is for rules and key figures (≤10% of a surface). Primary-light is for text and links on dark surfaces.</div>
+</div>
+<div class="toast" id="toast">copied</div>
+<script>
+  const neutrals=[
+    ["Ink","#1F2023"],["Slate","#6B6F76"],["Ash","#D7D8D5"],["Fog","#F4F5F3"],["Paper","#FFFFFF"]
+  ];
+  const P=[
+    {name:"Deep Harbor (default)",vibe:"trustworthy, professional",c:[["Primary","#14284B"],["Secondary","#0E7C86"],["Accent","#E0A83D"],["Primary-light","#6E8CB8"],["Ink","#0F1115"],["Paper","#F7F8FA"]]},
+    {name:"Slate & Copper",vibe:"editorial, warm",c:[["Primary","#37414D"],["Secondary","#B5623A"],["Accent","#C99B6E"],["Primary-light","#9AA6B4"],["Ink","#1B1E22"],["Paper","#FAF7F3"]]},
+    {name:"Signal",vibe:"tech-forward, sharp",c:[["Primary","#1B39C4"],["Secondary","#5B8DEF"],["Accent","#12B3A6"],["Primary-light","#7C97F2"],["Ink","#0B0E14"],["Paper","#F5F7FB"]]},
+    {name:"Forest & Gold",vibe:"established, premium",c:[["Primary","#1C4A3A"],["Secondary","#6E8F7D"],["Accent","#C9A227"],["Primary-light","#7FB39E"],["Ink","#14201B"],["Paper","#F6F5EF"]]},
+    {name:"Oxblood & Ink",vibe:"academic, authoritative",c:[["Primary","#6E1F2E"],["Secondary","#3A4A63"],["Accent","#B08A46"],["Primary-light","#C98795"],["Ink","#171316"],["Paper","#F8F5F4"]]},
+    {name:"Violet Sharp",vibe:"intellectual, modern",c:[["Primary","#3B2E8C"],["Secondary","#6D5DE0"],["Accent","#16A5C0"],["Primary-light","#9E92E8"],["Ink","#12101C"],["Paper","#F6F5FB"]]}
+  ];
+  const border=h=>{const n=h.toUpperCase();return (n==="#FFFFFF"||n==="#F7F8FA"||n==="#FAF7F3"||n==="#F5F7FB"||n==="#F6F5EF"||n==="#F8F5F4"||n==="#F6F5FB")?"border-bottom:1px solid #D7D8D5":""};
+  const chip=([role,hx])=>`<div class="chip" data-hx="${hx}"><div class="c" style="background:${hx};${border(hx)}"></div><div class="m"><div class="role">${role}</div><div class="hx"><i class="ti"></i>${hx}</div></div></div>`;
+  document.getElementById('neu').innerHTML=neutrals.map(chip).join('');
+  document.getElementById('palettes').innerHTML=P.map(p=>`<div class="sec"><h2>${p.name}</h2><div class="vibe">${p.vibe}</div><div class="row">${p.c.map(chip).join('')}</div></div>`).join('');
+  const toast=document.getElementById('toast');let t;
+  document.addEventListener('click',e=>{const el=e.target.closest('.chip');if(!el)return;const hx=el.dataset.hx;navigator.clipboard&&navigator.clipboard.writeText(hx);toast.textContent='copied '+hx;toast.classList.add('show');clearTimeout(t);t=setTimeout(()=>toast.classList.remove('show'),1100);});
+</script>
+</body>
+</html>

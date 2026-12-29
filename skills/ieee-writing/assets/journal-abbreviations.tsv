@@ -1,0 +1,245 @@
+# IEEE journal and title-word abbreviations.
+# Two sections. Tab separated. Lines beginning with # are comments.
+#
+# This is a working subset covering the most frequently cited IEEE titles and
+# the common title words, not the complete IEEE list. For a title not found
+# here, apply the word rules in the WORD section and flag the entry as
+# unverified rather than guessing.
+#
+# SECTION: FULL   full journal name -> abbreviated form
+# SECTION: WORD   title word -> abbreviation (applies to any title)
+
+SECTION	FULL
+IEEE Transactions on Signal Processing	IEEE Trans. Signal Process.
+IEEE Transactions on Information Theory	IEEE Trans. Inf. Theory
+IEEE Transactions on Communications	IEEE Trans. Commun.
+IEEE Transactions on Wireless Communications	IEEE Trans. Wireless Commun.
+IEEE Transactions on Antennas and Propagation	IEEE Trans. Antennas Propag.
+IEEE Transactions on Microwave Theory and Techniques	IEEE Trans. Microw. Theory Techn.
+IEEE Transactions on Aerospace and Electronic Systems	IEEE Trans. Aerosp. Electron. Syst.
+IEEE Transactions on Automatic Control	IEEE Trans. Autom. Control
+IEEE Transactions on Robotics	IEEE Trans. Robot.
+IEEE Transactions on Pattern Analysis and Machine Intelligence	IEEE Trans. Pattern Anal. Mach. Intell.
+IEEE Transactions on Neural Networks and Learning Systems	IEEE Trans. Neural Netw. Learn. Syst.
+IEEE Transactions on Image Processing	IEEE Trans. Image Process.
+IEEE Transactions on Computers	IEEE Trans. Comput.
+IEEE Transactions on Software Engineering	IEEE Trans. Softw. Eng.
+IEEE Transactions on Dependable and Secure Computing	IEEE Trans. Dependable Secure Comput.
+IEEE Transactions on Information Forensics and Security	IEEE Trans. Inf. Forensics Security
+IEEE Transactions on Industrial Electronics	IEEE Trans. Ind. Electron.
+IEEE Transactions on Industrial Informatics	IEEE Trans. Ind. Informat.
+IEEE Transactions on Power Systems	IEEE Trans. Power Syst.
+IEEE Transactions on Power Electronics	IEEE Trans. Power Electron.
+IEEE Transactions on Smart Grid	IEEE Trans. Smart Grid
+IEEE Transactions on Vehicular Technology	IEEE Trans. Veh. Technol.
+IEEE Transactions on Intelligent Transportation Systems	IEEE Trans. Intell. Transp. Syst.
+IEEE Transactions on Systems, Man, and Cybernetics: Systems	IEEE Trans. Syst. Man Cybern. Syst.
+IEEE Transactions on Cybernetics	IEEE Trans. Cybern.
+IEEE Transactions on Instrumentation and Measurement	IEEE Trans. Instrum. Meas.
+IEEE Transactions on Biomedical Engineering	IEEE Trans. Biomed. Eng.
+IEEE Transactions on Medical Imaging	IEEE Trans. Med. Imag.
+IEEE Transactions on Nuclear Science	IEEE Trans. Nucl. Sci.
+IEEE Transactions on Plasma Science	IEEE Trans. Plasma Sci.
+IEEE Transactions on Electron Devices	IEEE Trans. Electron Devices
+IEEE Transactions on Circuits and Systems I: Regular Papers	IEEE Trans. Circuits Syst. I Reg. Papers
+IEEE Transactions on Circuits and Systems II: Express Briefs	IEEE Trans. Circuits Syst. II Express Briefs
+IEEE Transactions on Very Large Scale Integration Systems	IEEE Trans. Very Large Scale Integr. Syst.
+IEEE Transactions on Parallel and Distributed Systems	IEEE Trans. Parallel Distrib. Syst.
+IEEE Transactions on Mobile Computing	IEEE Trans. Mobile Comput.
+IEEE Transactions on Network and Service Management	IEEE Trans. Netw. Service Manage.
+IEEE Transactions on Cloud Computing	IEEE Trans. Cloud Comput.
+IEEE Transactions on Knowledge and Data Engineering	IEEE Trans. Knowl. Data Eng.
+IEEE Transactions on Visualization and Computer Graphics	IEEE Trans. Vis. Comput. Graphics
+IEEE Transactions on Human-Machine Systems	IEEE Trans. Human-Mach. Syst.
+IEEE Transactions on Geoscience and Remote Sensing	IEEE Trans. Geosci. Remote Sens.
+IEEE Transactions on Control Systems Technology	IEEE Trans. Control Syst. Technol.
+IEEE Transactions on Reliability	IEEE Trans. Rel.
+IEEE Transactions on Engineering Management	IEEE Trans. Eng. Manage.
+IEEE Transactions on Quantum Engineering	IEEE Trans. Quantum Eng.
+IEEE Transactions on Artificial Intelligence	IEEE Trans. Artif. Intell.
+IEEE Journal on Selected Areas in Communications	IEEE J. Sel. Areas Commun.
+IEEE Journal of Selected Topics in Signal Processing	IEEE J. Sel. Topics Signal Process.
+IEEE Journal of Solid-State Circuits	IEEE J. Solid-State Circuits
+IEEE Journal of Quantum Electronics	IEEE J. Quantum Electron.
+IEEE Journal of Lightwave Technology	IEEE J. Lightw. Technol.
+IEEE Journal of Oceanic Engineering	IEEE J. Ocean. Eng.
+IEEE Journal of Biomedical and Health Informatics	IEEE J. Biomed. Health Informat.
+IEEE Internet of Things Journal	IEEE Internet Things J.
+IEEE Signal Processing Letters	IEEE Signal Process. Lett.
+IEEE Communications Letters	IEEE Commun. Lett.
+IEEE Wireless Communications Letters	IEEE Wireless Commun. Lett.
+IEEE Antennas and Wireless Propagation Letters	IEEE Antennas Wireless Propag. Lett.
+IEEE Electron Device Letters	IEEE Electron Device Lett.
+IEEE Robotics and Automation Letters	IEEE Robot. Autom. Lett.
+IEEE Photonics Technology Letters	IEEE Photon. Technol. Lett.
+IEEE Access	IEEE Access
+IEEE Communications Magazine	IEEE Commun. Mag.
+IEEE Wireless Communications	IEEE Wireless Commun.
+IEEE Network	IEEE Netw.
+IEEE Security and Privacy	IEEE Security Privacy
+IEEE Software	IEEE Softw.
+IEEE Computer	Computer
+IEEE Spectrum	IEEE Spectr.
+IEEE Aerospace and Electronic Systems Magazine	IEEE Aerosp. Electron. Syst. Mag.
+IEEE Microwave Magazine	IEEE Microw. Mag.
+IEEE Power and Energy Magazine	IEEE Power Energy Mag.
+Proceedings of the IEEE	Proc. IEEE
+IEEE Open Journal of the Communications Society	IEEE Open J. Commun. Soc.
+ACM Transactions on Computer Systems	ACM Trans. Comput. Syst.
+ACM Computing Surveys	ACM Comput. Surv.
+Journal of Machine Learning Research	J. Mach. Learn. Res.
+Nature	Nature
+Science	Science
+
+SECTION	WORD
+Academy	Acad.
+Acoustics	Acoust.
+Administration	Admin.
+Advanced	Adv.
+Aerospace	Aerosp.
+Algorithms	Algorithms
+American	Amer.
+Analysis	Anal.
+Annals	Ann.
+Annual	Annu.
+Antennas	Antennas
+Applications	Appl.
+Applied	Appl.
+Artificial	Artif.
+Association	Assoc.
+Astronomy	Astron.
+Automatic	Autom.
+Automation	Autom.
+Biomedical	Biomed.
+British	Brit.
+Broadcasting	Broadcast.
+Bulletin	Bull.
+Canadian	Can.
+Chemistry	Chem.
+Circuits	Circuits
+Communications	Commun.
+Computer	Comput.
+Computers	Comput.
+Computing	Comput.
+Conference	Conf.
+Congress	Congr.
+Control	Control
+Convention	Conv.
+Correspondence	Corresp.
+Cybernetics	Cybern.
+Department	Dept.
+Design	Des.
+Development	Develop.
+Digest	Dig.
+Distributed	Distrib.
+Economics	Econ.
+Education	Educ.
+Electrical	Elect.
+Electronic	Electron.
+Electronics	Electron.
+Energy	Energy
+Engineering	Eng.
+Environment	Environ.
+Ergonomics	Ergonom.
+European	Eur.
+Evaluation	Eval.
+Exploratory	Explor.
+Forensics	Forensics
+Foundations	Found.
+Geoscience	Geosci.
+Graphics	Graphics
+Guidance	Guid.
+Human	Human
+Industrial	Ind.
+Industry	Ind.
+Information	Inf.
+Informatics	Informat.
+Institute	Inst.
+Instrumentation	Instrum.
+Intelligence	Intell.
+Intelligent	Intell.
+International	Int.
+Journal	J.
+Knowledge	Knowl.
+Laboratory	Lab.
+Language	Lang.
+Letters	Lett.
+Lightwave	Lightw.
+Machine	Mach.
+Magazine	Mag.
+Magnetics	Magn.
+Management	Manage.
+Manufacturing	Manuf.
+Mathematics	Math.
+Measurement	Meas.
+Mechanical	Mech.
+Medical	Med.
+Medicine	Med.
+Microwave	Microw.
+Military	Mil.
+Modeling	Model.
+National	Nat.
+Networks	Netw.
+Networking	Netw.
+Neural	Neural
+Nuclear	Nucl.
+Numerical	Numer.
+Oceanic	Ocean.
+Optical	Opt.
+Optics	Opt.
+Packaging	Packag.
+Parallel	Parallel
+Pattern	Pattern
+Photonics	Photon.
+Physics	Phys.
+Power	Power
+Practice	Pract.
+Proceedings	Proc.
+Processing	Process.
+Programming	Program.
+Propagation	Propag.
+Quantum	Quantum
+Quarterly	Quart.
+Radiation	Radiat.
+Record	Rec.
+Reliability	Rel.
+Remote	Remote
+Report	Rep.
+Research	Res.
+Review	Rev.
+Robotics	Robot.
+Royal	Roy.
+Science	Sci.
+Sciences	Sci.
+Security	Security
+Selected	Sel.
+Semiconductor	Semicond.
+Sensing	Sens.
+Sensors	Sensors
+Series	Ser.
+Signal	Signal
+Society	Soc.
+Software	Softw.
+Solid-State	Solid-State
+Special	Spec.
+Speech	Speech
+Standards	Standards
+Statistics	Statist.
+Studies	Stud.
+Supplement	Suppl.
+Symposium	Symp.
+Systems	Syst.
+Technical	Tech.
+Techniques	Techn.
+Technology	Technol.
+Telecommunications	Telecommun.
+Theory	Theory
+Transactions	Trans.
+Transportation	Transp.
+Ultrasonics	Ultrason.
+University	Univ.
+Vehicular	Veh.
+Very	Very
+Visualization	Vis.
+Wireless	Wireless
+Workshop	Workshop

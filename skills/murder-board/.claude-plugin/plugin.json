@@ -1,0 +1,10 @@
+{
+  "name": "murder-board",
+  "version": "0.1.0",
+  "description": "Runs a murder board on any presentation. Asks what type of presentation it is, seats independent reviewers who play the people in the room, and returns ranked findings, a readiness rating and an answer book.",
+  "author": {
+    "name": "Shane Turner"
+  },
+  "keywords": ["presentation", "review", "red-team", "briefing", "product-development"],
+  "skills": "./SKILL.md"
+}

@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "project": "Reduce late shipments",
+    "problem": "12% of shipments miss the promised delivery date, up from 5% in FY24.",
+    "method": "dmaic",
+    "owner": "Ops Excellence",
+    "date": "2026-07-07",
+    "goal": "Cut late-shipment rate from 12% to under 5% within two quarters."
+  },
+  "settings": {"rpn_high": 200, "rpn_medium": 100},
+  "charter": {
+    "business_case": "Late shipments drive churn and expedited-freight cost (~$1.4M/yr).",
+    "goal": "Late-shipment rate < 5% by Q4; expedite cost down 40%.",
+    "scope_in": ["Domestic parcel", "Regional DCs"],
+    "scope_out": ["International freight"],
+    "team": [{"name": "A. Rivera", "role": "Sponsor"}, {"name": "J. Okafor", "role": "Black Belt"}],
+    "ctqs": ["On-time delivery %", "Order-to-ship cycle time"]
+  },
+  "phases": [
+    {
+      "name": "Define",
+      "objective": "Agree the problem, scope, and customer requirements.",
+      "activities": ["Drafted charter", "Mapped process at SIPOC level", "Confirmed CTQs with sales"],
+      "findings": ["Problem concentrated in two regional DCs"],
+      "gate": "Charter signed; scope agreed.",
+      "gate_met": true,
+      "sipoc": {
+        "suppliers": ["Carriers", "Warehouse staff", "OMS"],
+        "inputs": ["Orders", "Inventory", "Carrier capacity"],
+        "process": ["Receive order", "Allocate stock", "Pick/pack", "Manifest", "Ship"],
+        "outputs": ["Shipped parcel", "Tracking event"],
+        "customers": ["End customer", "Retail partners"]
+      }
+    },
+    {
+      "name": "Measure",
+      "objective": "Baseline on-time performance and cycle time.",
+      "activities": ["Pulled 6 months of shipment data", "Validated timestamp accuracy"],
+      "findings": ["Baseline on-time 88%; DC-2 at 79%"],
+      "gate": "Baseline validated and representative.",
+      "gate_met": true,
+      "measurement_plan": [
+        {"metric": "On-time delivery %", "definition": "Delivered <= promised date", "source": "Carrier API", "frequency": "Daily", "owner": "Data team"},
+        {"metric": "Order-to-ship hours", "definition": "Order receipt to manifest", "source": "OMS", "frequency": "Daily", "owner": "Data team"}
+      ]
+    },
+    {
+      "name": "Analyze",
+      "objective": "Find and verify the root causes of lateness.",
+      "activities": ["Ran 5 Whys on DC-2", "Built fishbone", "Pareto on delay reasons", "FMEA on dispatch"],
+      "findings": ["Most delay hours trace to late carrier pickup and re-pick errors"],
+      "gate": "Root causes verified with data.",
+      "gate_met": true,
+      "five_whys": [
+        "Why are shipments late? Parcels miss the carrier pickup cutoff.",
+        "Why do they miss cutoff? Manifesting finishes after the truck arrives.",
+        "Why does manifesting finish late? Pick/pack runs long at DC-2.",
+        "Why does pick/pack run long? Frequent re-picks from stale bin locations.",
+        "Why are bin locations stale? No standard cycle-count cadence (root cause)."
+      ],
+      "fishbone": {
+        "People": ["Peak-shift understaffing", "Temp picker training gaps"],
+        "Process": ["No cycle-count cadence", "Manifest cutoff too close to pickup"],
+        "Machine/Technology": ["Handheld scanners drop connection"],
+        "Material": ["Mislabeled inbound stock"],
+        "Measurement": ["Timestamps not validated until this project"],
+        "Environment": ["Dock congestion at peak"]
+      },
+      "pareto": [
+        {"cause": "Late carrier pickup", "count": 210},
+        {"cause": "Re-pick from stale bins", "count": 165},
+        {"cause": "Scanner downtime", "count": 70},
+        {"cause": "Mislabeled inbound", "count": 35},
+        {"cause": "Dock congestion", "count": 20}
+      ],
+      "fmea": [
+        {"failure_mode": "Miss carrier cutoff", "effect": "Late delivery", "cause": "Late manifest", "severity": 8, "occurrence": 7, "detection": 6, "action": "Move cutoff 60 min earlier; alert at T-90"},
+        {"failure_mode": "Re-pick error", "effect": "Cycle-time spike", "cause": "Stale bin data", "severity": 6, "occurrence": 8, "detection": 7, "action": "Daily cycle counts on A-movers"},
+        {"failure_mode": "Scanner dropout", "effect": "Pick delay", "cause": "Wi-Fi dead zones", "severity": 5, "occurrence": 4, "detection": 3, "action": "AP survey; replace units"}
+      ]
+    },
+    {
+      "name": "Improve",
+      "objective": "Pilot fixes on the vital-few causes.",
+      "activities": ["Piloted earlier cutoff and daily cycle counts at DC-2"],
+      "findings": ["DC-2 on-time rose 79% to 94% over 6 weeks"],
+      "gate": "Pilot beats baseline with significance.",
+      "gate_met": true,
+      "tables": [
+        {"title": "Pilot results (DC-2)", "headers": ["Metric", "Before", "After", "Target"],
+         "rows": [["On-time %", "79%", "94%", "95%"], ["Order-to-ship hrs", "18.5", "11.2", "12"]]}
+      ]
+    },
+    {
+      "name": "Control",
+      "objective": "Lock in the gains and roll out.",
+      "activities": ["Wrote control plan", "Set weekly review", "Scheduled rollout to remaining DCs"],
+      "findings": ["Control plan owned by DC leads; SPC chart on on-time %"],
+      "gate": "Control plan live; owners assigned across all DCs.",
+      "gate_met": false,
+      "control_plan": [
+        {"metric": "On-time delivery %", "target": ">= 95%", "method": "SPC chart", "frequency": "Daily", "owner": "DC lead", "reaction": "Root-cause if 2 days < 92%"},
+        {"metric": "Cycle-count compliance", "target": "100% A-movers/day", "method": "WMS report", "frequency": "Daily", "owner": "Inventory lead", "reaction": "Escalate misses same day"}
+      ]
+    }
+  ],
+  "root_causes": [
+    {"cause": "No cycle-count cadence causing stale bins and re-picks", "verified": true, "evidence": "Re-pick rate correlates 0.8 with late hours"},
+    {"cause": "Manifest cutoff too close to carrier pickup", "verified": true, "evidence": "Pilot moving cutoff cut misses 60%"}
+  ],
+  "countermeasures": [
+    {"root_cause": "Stale bins", "action": "Daily cycle counts on A-movers", "owner": "Inventory lead", "due": "Q3"},
+    {"root_cause": "Tight cutoff", "action": "Move manifest cutoff 60 min earlier", "owner": "DC lead", "due": "Q3"}
+  ]
+}

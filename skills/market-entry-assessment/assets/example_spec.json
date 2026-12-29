@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "entrant": "Nordwind Energy",
+    "decision": "Which European market should Nordwind enter for home EV charging: Germany, Poland, or Spain?",
+    "analyst": "Corporate Development",
+    "date": "2026-07-07"
+  },
+  "settings": {
+    "weights": {"pestel": 0.30, "five_forces": 0.40, "swot": 0.30},
+    "verdict_go": 65,
+    "verdict_conditional": 45
+  },
+  "markets": [
+    {
+      "name": "Germany",
+      "pestel": {
+        "Political": {"favorability": 4, "factors": [
+          {"text": "Federal KfW grants for home charging", "tag": "opportunity", "impact": 4},
+          {"text": "Coalition instability could pause incentives", "tag": "risk", "impact": 3}
+        ]},
+        "Economic": {"favorability": 3, "factors": [
+          {"text": "High electricity prices dampen adoption economics", "tag": "risk", "impact": 4}
+        ]},
+        "Social": {"favorability": 4, "factors": [
+          {"text": "Strong environmental values and high EV uptake", "tag": "opportunity", "impact": 4}
+        ]},
+        "Technological": {"favorability": 4, "factors": [
+          {"text": "Mature smart-grid and ISO 15118 standards", "tag": "opportunity", "impact": 3}
+        ]},
+        "Environmental": {"favorability": 5, "factors": [
+          {"text": "Aggressive net-zero targets accelerating electrification", "tag": "opportunity", "impact": 4}
+        ]},
+        "Legal": {"favorability": 3, "factors": [
+          {"text": "Complex installation permitting and landlord-consent rules", "tag": "risk", "impact": 3}
+        ]}
+      },
+      "five_forces": {
+        "Competitive rivalry": {"intensity": 4, "drivers": ["Established players ABB, Wallbox, utilities", "Price competition intensifying"]},
+        "Threat of new entrants": {"intensity": 4, "drivers": ["Low hardware barriers", "Installer networks are the real moat"]},
+        "Threat of substitutes": {"intensity": 2, "drivers": ["Public charging complements rather than substitutes home charging"]},
+        "Buyer power": {"intensity": 3, "drivers": ["Fragmented but price-sensitive homeowners"]},
+        "Supplier power": {"intensity": 2, "drivers": ["Commoditized components", "Many contract manufacturers"]}
+      },
+      "swot": {
+        "strengths": [
+          {"text": "Proprietary load-balancing software", "impact": 5},
+          {"text": "Nordic installer network transferable to DACH", "impact": 3}
+        ],
+        "weaknesses": [
+          {"text": "No German brand recognition", "impact": 4},
+          {"text": "Thin local permitting expertise", "impact": 3}
+        ],
+        "opportunities": [
+          {"text": "Subsidy-driven demand spike over 3 years", "impact": 4},
+          {"text": "Utilities seeking white-label partners", "impact": 4}
+        ],
+        "threats": [
+          {"text": "Incumbents bundling chargers with vehicles", "impact": 4},
+          {"text": "Electricity-price volatility hitting adoption", "impact": 3}
+        ],
+        "options": {
+          "SO": ["Lead with load-balancing software as the differentiator into subsidy-driven demand"],
+          "WO": ["Enter via a utility white-label partnership to borrow brand and permitting reach"],
+          "ST": ["Use the software edge to counter incumbents' hardware bundling"],
+          "WT": ["Stage entry region-by-region to limit exposure while building local expertise"]
+        }
+      }
+    },
+    {
+      "name": "Poland",
+      "pestel": {
+        "Political": {"favorability": 3, "factors": [
+          {"text": "EU accession funds support electrification", "tag": "opportunity", "impact": 3}
+        ]},
+        "Economic": {"favorability": 4, "factors": [
+          {"text": "Fast-growing economy and rising disposable income", "tag": "opportunity", "impact": 4},
+          {"text": "Lower electricity prices than Western Europe", "tag": "opportunity", "impact": 3}
+        ]},
+        "Social": {"favorability": 3, "factors": [
+          {"text": "EV adoption early but accelerating", "tag": "opportunity", "impact": 3}
+        ]},
+        "Technological": {"favorability": 3, "factors": [
+          {"text": "Grid modernization underway but uneven", "tag": "risk", "impact": 3}
+        ]},
+        "Environmental": {"favorability": 3, "factors": [
+          {"text": "Coal-heavy grid slows the green case", "tag": "risk", "impact": 3}
+        ]},
+        "Legal": {"favorability": 4, "factors": [
+          {"text": "Simpler installation permitting than Germany", "tag": "opportunity", "impact": 3}
+        ]}
+      },
+      "five_forces": {
+        "Competitive rivalry": {"intensity": 2, "drivers": ["Few entrenched home-charging brands", "Market still forming"]},
+        "Threat of new entrants": {"intensity": 3, "drivers": ["Growing interest from regional players"]},
+        "Threat of substitutes": {"intensity": 2, "drivers": ["Limited public infrastructure keeps home charging essential"]},
+        "Buyer power": {"intensity": 3, "drivers": ["Price-sensitive early adopters"]},
+        "Supplier power": {"intensity": 2, "drivers": ["Same commoditized hardware base"]}
+      },
+      "swot": {
+        "strengths": [
+          {"text": "Proprietary load-balancing software", "impact": 5},
+          {"text": "First-mover potential in a forming market", "impact": 4}
+        ],
+        "weaknesses": [
+          {"text": "No local presence or installer base", "impact": 4},
+          {"text": "Brand unknown", "impact": 3}
+        ],
+        "opportunities": [
+          {"text": "Open competitive field with few strong incumbents", "impact": 5},
+          {"text": "EU funds subsidizing charging rollout", "impact": 3}
+        ],
+        "threats": [
+          {"text": "Slower near-term EV volume than Western Europe", "impact": 3}
+        ],
+        "options": {
+          "SO": ["Move first and set the software standard before incumbents form"],
+          "WO": ["Acquire or franchise a local installer to build presence fast"],
+          "ST": ["Differentiate on software to withstand later entrants"],
+          "WT": ["Keep initial fixed costs low until EV volumes scale"]
+        }
+      }
+    },
+    {
+      "name": "Spain",
+      "pestel": {
+        "Political": {"favorability": 3, "factors": [
+          {"text": "MOVES III incentive scheme supports charging", "tag": "opportunity", "impact": 3}
+        ]},
+        "Economic": {"favorability": 3, "factors": [
+          {"text": "Moderate growth, higher household price sensitivity", "tag": "risk", "impact": 3}
+        ]},
+        "Social": {"favorability": 3, "factors": [
+          {"text": "High apartment-dwelling share limits home-charging TAM", "tag": "risk", "impact": 4}
+        ]},
+        "Technological": {"favorability": 3, "factors": [
+          {"text": "Solar self-consumption pairs well with charging", "tag": "opportunity", "impact": 3}
+        ]},
+        "Environmental": {"favorability": 4, "factors": [
+          {"text": "Abundant solar strengthens the green value proposition", "tag": "opportunity", "impact": 4}
+        ]},
+        "Legal": {"favorability": 3, "factors": [
+          {"text": "Community-of-owners approval needed for multi-unit installs", "tag": "risk", "impact": 3}
+        ]}
+      },
+      "five_forces": {
+        "Competitive rivalry": {"intensity": 3, "drivers": ["Utilities (Iberdrola, Endesa) active in charging"]},
+        "Threat of new entrants": {"intensity": 3, "drivers": ["Moderate barriers, utility-led market"]},
+        "Threat of substitutes": {"intensity": 3, "drivers": ["Strong public/workplace charging reduces home-charging urgency"]},
+        "Buyer power": {"intensity": 3, "drivers": ["Price-sensitive, utility-bundled customers"]},
+        "Supplier power": {"intensity": 2, "drivers": ["Commoditized hardware base"]}
+      },
+      "swot": {
+        "strengths": [
+          {"text": "Load-balancing software plus solar integration angle", "impact": 4}
+        ],
+        "weaknesses": [
+          {"text": "No local presence", "impact": 4},
+          {"text": "Smaller addressable home-charging base", "impact": 4}
+        ],
+        "opportunities": [
+          {"text": "Solar-plus-charging bundles", "impact": 4}
+        ],
+        "threats": [
+          {"text": "Utilities dominating the customer relationship", "impact": 4},
+          {"text": "Apartment-heavy housing caps demand", "impact": 4}
+        ],
+        "options": {
+          "SO": ["Bundle charging with solar self-consumption to stand out"],
+          "WO": ["Partner with a solar installer to gain local reach"],
+          "ST": ["Target single-family-home segments utilities under-serve"],
+          "WT": ["Avoid head-on competition with utilities; niche first"]
+        }
+      }
+    }
+  ]
+}

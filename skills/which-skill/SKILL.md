@@ -21,10 +21,16 @@ Read `README.md` for the current list before answering — it is maintained alon
 | Turn an idea into requirements | Systems engineering | `requirements-dev`, `system-dev` for INCOSE rigor |
 | Build a system model | Test, evaluation & digital engineering | `mbse-sysml` for SysML practice; `digital-engineering` for the strategy around it |
 | Choose between options | Systems engineering | `trade-study-analysis` (DAU 9-step) |
+| Choose when the outcomes are uncertain | Strategy & business analysis | `decision-tree-ev` works from probabilities and payoffs; `trade-study-analysis` works from weighted criteria |
+| Structure a messy business problem | Strategy & business analysis | `issue-tree-decomposer`; `two-by-two-matrix` to sort a list quickly |
+| Assess a market, portfolio or organization | Strategy & business analysis | `market-entry-assessment`, `portfolio-analyzer`, `mckinsey-7s`, `vrio-analyzer`, `value-chain-analyzer` |
 | Sharpen thinking before committing | Productivity | `grilling` (model-invocable), `grill-me` (user-only), `grill-with-docs` (also writes ADRs) |
 | Turn a conversation into work items | Engineering workflow | `to-spec` then `to-tickets`; `wayfinder` when it exceeds one session |
 | Build the thing | Engineering workflow | `implement` drives `tdd`; `prototype` when the question is still open |
 | Review code | Engineering workflow | `code-review` |
+| Find out whether a design is ready for its gate | Reviewers | `engineering-gate-reviewer` tries to fail it; `technical-reviews` plans and runs the gate |
+| Get a paper or its citations checked | Reviewers | `research-referee` before a journal does it |
+| Get a pitch or briefing attacked before the real room | Reviewers | `pitch-deck-reviewer` for one skeptic; `murder-board` for a whole room |
 | Fix something broken | Engineering workflow / Operations & security | `diagnosing-bugs` if it can wait; `incident-response` if users are affected now |
 | Find out why something failed | Root cause & quality analysis (RCCA) | `rcca-master` routes the eight; use after the incident is closed, not during |
 | Secure a design | Operations & security | `threat-modeling` |
@@ -35,6 +41,8 @@ Read `README.md` for the current list before answering — it is maintained alon
 | Present analysis to people | Analytics communication | `data-storytelling` |
 | Turn delivered work into proposal material | Proposal bridge | `engineering-to-proposal` |
 | Work an opportunity before the RFP | Program & contract | `capture-management`; `teaming-and-subcontracts` for the team |
+| Score an opportunity or draft the capture plan | Federal capture & proposals | `bid-no-bid-scorecard`, `capture-plan-generator` |
+| Break down an RFP | Federal capture & proposals | `rfp-shredder` then `compliance-matrix-builder` |
 | Respond to an RFP | Executive & professional practice / Technical writing | `solution-shaping` decides the offer, `proposal-writing` writes it |
 | Estimate what something costs | Program & contract / Artificial intelligence | `cost-estimating-and-boe`; `ai-cost-modeling` for AI workloads |
 | Plan and schedule the work | Program & contract | `wbs-and-scheduling` builds what `earned-value-management` reads |
@@ -76,6 +84,11 @@ Read `README.md` for the current list before answering — it is maintained alon
 | Write instructions someone follows | Technical writing | `procedural-documentation` |
 | Report what a test found | Technical writing | `test-report` |
 | Brief leadership | Technical writing | `briefing-deck`; `executive-decision-memo` when a deck is wrong |
+| Build a consulting-style deck from notes | Decks & storylines | `mck-workflow` runs all five steps; `mck-ghost-deck` for a fast outline |
+| Turn a meeting into a record | Writing, notes & research | `executive-meeting-notes` for the full record; `meeting-notes` for actions only |
+| Research a contested topic from several sides | Writing, notes & research | `storm-research` |
+| Make prose sound like a person wrote it | Writing, notes & research | `ai-fingerprint` |
+| Apply a brand | Brands & images | `brand-kit` for the personal palettes; `sl-advanced-systems` for S&L |
 | Protect an idea before publishing | Technical writing | `invention-disclosure` — before submission, not after |
 | Build or test a skill | Documentation, research & tooling | `plugin-creator`, `skill-tester`, `writing-for-agents` |
 | Hand off to another session | Productivity / In progress (beta) | `handoff` writes a document; `claude-handoff` spawns an agent |
@@ -107,6 +120,14 @@ These are the overlaps people actually get wrong.
 **Product versus program.** The contract skills — `requirements-dev`, `sow-and-pws`, `program-startup`, `earned-value-management` — assume a customer who specified the work and is funding it. `product-management` inverts that: you decide, you fund it, you recover across units. Running a product like a program produces something built to one customer's specification and sold once.
 
 **Surviving versus fitting.** `ruggedization-and-environmental-qual` is about surviving the environment — shock, vibration, temperature, ingress. `swap-and-thermal-budgeting` is about fitting the envelope — size, weight, power, cooling. Thermal appears in both: thermal *design* is a budgeting problem and lives in SWaP; thermal *testing* is a qualification method and lives in ruggedization.
+
+**The reviewers versus the builders.** `engineering-gate-reviewer`, `research-referee`, `pitch-deck-reviewer` and `murder-board` judge finished work and change nothing. If the work does not exist yet, use the skill that builds it: `technical-reviews` for the gate package, `manuscript-submission` for the paper, `mck-workflow` or `briefing-deck` for the deck. `code-review` stays the choice for a diff; `engineering-gate-reviewer` looks at the whole package behind it.
+
+**One skeptic or a whole room.** `pitch-deck-reviewer` reads a pitch as the single person who has to say yes, and redoes the numbers. `murder-board` takes any presentation, seats several independent reviewers who play the people attending, and ends with an answer book to rehearse from. Pitch first, board second, if there is time for both.
+
+**Capture: judgment versus artifact.** `capture-management` is how to run a pursuit. `bid-no-bid-scorecard`, `capture-plan-generator`, `rfp-shredder`, `compliance-matrix-builder`, `win-theme-discriminator-generator`, `executive-summary-builder` and `past-performance-volume-drafter` each produce one document in it.
+
+**Skills that overlap on purpose.** Install one from each pair: `ai-fingerprint` over `anti-ai-writing`, `mck-action-title-reviewer` over `action-title-reviewer`, `sl-advanced-systems` over `sl-milestone-branding`, `brand-kit` over `shane-turner-branding`. `ieee-writing` formats citations and text; `ieee-publishing` enforces the format through LaTeX. `six-sigma-walkthrough` runs an improvement project; the RCCA family investigates one failure.
 
 **The three planning skills.** `wbs-and-scheduling` builds the WBS and the schedule. `cost-estimating-and-boe` prices them. `earned-value-management` measures performance against the resulting baseline. They run in that order and each depends on the one before.
 

@@ -8,7 +8,18 @@ Each skill lives in its own directory under `skills/`, with a `SKILL.md` entry p
 
 ## Skills
 
-Vendored from several upstream collections, plus skills written for this repository. See [Attribution](#attribution) for provenance and licensing.
+Vendored from several upstream collections, plus skills written for this repository and skills from the owner's Claude account. See [Attribution](#attribution) for provenance and licensing.
+
+### Reviewers
+
+Independent reviews of finished work. Each one tries to find what is wrong before someone else does.
+
+| Skill | Description |
+|-------|-------------|
+| [engineering-gate-reviewer](skills/engineering-gate-reviewer/) | Try to fail a design package at a named gate: SRR, PDR, CDR, TRR, production or release readiness, sustainment, or drift and retraining. Covers software, hardware, AI models, embedded AI, and LLM or agent products across the whole life cycle. Returns a recommended decision and a findings register that carries open items to the next gate, with a script that checks the register. `technical-reviews` plans and runs the gate; this reviews the package. |
+| [research-referee](skills/research-referee/) | Referee a paper the way a tough journal reviewer would and check every citation against the published record, or answer a question from peer-reviewed work only. Uses scholarly databases where they are connected and web search where they are not, and says plainly what it could not check. Declines confidential manuscripts sent for journal review. |
+| [pitch-deck-reviewer](skills/pitch-deck-reviewer/) | Read a pitch deck cold as the skeptic who has to say yes: redo the numbers, score each claim by the evidence behind it, and rank the reasons for a no with what would change it. Works on your own deck or on one you were sent. |
+| [murder-board](skills/murder-board/) | Seat five to seven independent reviewers who play the people in the room, then merge their attacks into a readiness rating, ranked findings and an answer book of the hardest questions. Always asks what type of presentation it is first. Runs a rehearsal and re-boards a revision. Carries its two reviewer agents in `agents/` and a 16-seat library. |
 
 ### Systems engineering
 
@@ -277,6 +288,84 @@ Developing a physical product — tactical edge compute, networking and sensor p
 | [negotiation](skills/negotiation/) | Preparing for and running a negotiation, which `contract-vehicles-and-clauses` explicitly scopes out: interests rather than positions, both walk-aways decided in advance, bundling issues so there is something to trade, never conceding without getting, and negotiating with someone you will work alongside for years — where a deal the other side cannot perform is not a win. |
 | [business-unit-finance](skills/business-unit-finance/) | The numbers a business unit is run on: bookings, backlog, revenue and cash as four different things, indirect rates as a competitiveness lever engineering rarely knows about, where program margin actually goes, B&P and IRAD as investment budgets with rules, and reading a program's financial health while intervention is still cheap. Not accounting advice. |
 
+### Strategy & business analysis
+
+Working frameworks, not explanations of them. Every skill here takes your inputs as a small spec, runs a script, and writes finished files: an Excel workbook, plus a Word memo and an interactive HTML page in most cases.
+
+| Skill | Description |
+|-------|-------------|
+| [issue-tree-decomposer](skills/issue-tree-decomposer/) | Break a messy problem into a MECE logic tree, either a why-tree for causes or a how-tree for levers, then rank the branches so the team knows what to test first. |
+| [decision-tree-ev](skills/decision-tree-ev/) | Choose under uncertainty: decisions, chances and payoffs rolled back to expected value, the best path, and a recommendation. `trade-study-analysis` scores options on criteria; this one works from probabilities. |
+| [two-by-two-matrix](skills/two-by-two-matrix/) | Sort any list into four quadrants on two dimensions, impact versus effort by default, with an action for each quadrant. |
+| [market-entry-assessment](skills/market-entry-assessment/) | PESTEL, Five Forces and SWOT chained into one weighted score and a go, conditional go or no-go verdict. Handles one market in depth or several ranked against each other. |
+| [portfolio-analyzer](skills/portfolio-analyzer/) | Classify business units or products on the GE-McKinsey nine-box and the BCG growth-share matrix, with an allocation table and a strategy memo. |
+| [three-horizons-planner](skills/three-horizons-planner/) | Sort initiatives into core, emerging and future bets, total the investment in each, and flag a portfolio that is starving the future. |
+| [value-chain-analyzer](skills/value-chain-analyzer/) | Score the nine Porter activities on cost share, strength and differentiation to show where the business creates value and where it only spends. |
+| [vrio-analyzer](skills/vrio-analyzer/) | Test which resources and capabilities are a lasting advantage, which are temporary, and which are only parity. |
+| [mckinsey-7s](skills/mckinsey-7s/) | Score the seven elements of an organization against where they need to be and flag the pairs that pull against each other. |
+| [influence-model-planner](skills/influence-model-planner/) | A change plan built on four levers: role modeling, understanding, reinforcement and skills. Any lever scored 2 or below is flagged as a gap that can sink the change. |
+| [kpi-scorecard-builder](skills/kpi-scorecard-builder/) | Break a top metric into the drivers that roll up to it, or lay KPIs out as a Balanced Scorecard with targets, status and owners. |
+| [raci-sipoc-builder](skills/raci-sipoc-builder/) | Assign who is responsible, accountable, consulted and informed, with the rules checked automatically, and map the process from supplier to customer. |
+| [six-sigma-walkthrough](skills/six-sigma-walkthrough/) | Fix or design a process in phases: root cause analysis, DMAIC for an existing process, DMADV for a new one. The RCCA skills go deeper on a single failure. |
+
+### Decks & storylines
+
+Consulting-style decks, from raw notes to build instructions. Start with `mck-workflow` for the whole pipeline, or run one step on its own.
+
+| Skill | Description |
+|-------|-------------|
+| [mck-workflow](skills/mck-workflow/) | Run the five steps in order with a checkpoint after each: deck content, title review, storyline review, content review, build instructions. |
+| [mck-ghost-deck](skills/mck-ghost-deck/) | Turn meeting notes or a transcript into a titles-only outline and a three-sentence story. The fast first pass. |
+| [mck-deck-builder](skills/mck-deck-builder/) | Build full deck content from project context: action titles, proving bullets, callouts, speaker notes and source tags. |
+| [mck-action-title-reviewer](skills/mck-action-title-reviewer/) | Score every slide title from 0 to 100 and revise until each one reaches 90. |
+| [mck-storyline-reviewer](skills/mck-storyline-reviewer/) | Read the titles in order and judge whether they tell a complete story: situation, complication, resolution. |
+| [mck-slide-content-reviewer](skills/mck-slide-content-reviewer/) | Check that every bullet proves its title instead of sitting near it, and check the numbers against the source documents. |
+| [mck-pyramid-checker](skills/mck-pyramid-checker/) | Audit a memo, one-pager or executive summary for answer-first structure. The one skill in this group that is not about slides. |
+| [mck-pptx-briefing-generator](skills/mck-pptx-briefing-generator/) | Turn finished slide content into paste-ready build instructions for Claude in PowerPoint, with colors, layouts and dimensions. |
+| [action-title-reviewer](skills/action-title-reviewer/) | An earlier copy of `mck-action-title-reviewer` that points at older skill names. Install the `mck-` version instead. |
+
+### Federal capture & proposals
+
+These produce the document or the spreadsheet. The judgment behind them lives in `capture-management`, `solution-shaping` and `proposal-writing`.
+
+| Skill | Description |
+|-------|-------------|
+| [bid-no-bid-scorecard](skills/bid-no-bid-scorecard/) | Score an opportunity on the Shipley five-factor weighted model and return a recommendation, the flags, and what is still missing. |
+| [capture-plan-generator](skills/capture-plan-generator/) | Draft a Shipley-format capture plan where every element carries evidence or is marked as an open question. |
+| [rfp-shredder](skills/rfp-shredder/) | Pull every requirement out of a solicitation word for word into a structured matrix, with the section it came from. |
+| [compliance-matrix-builder](skills/compliance-matrix-builder/) | Take the shredded RFP and crosswalk Sections L, M, C and J with owners and status, and list the orphans that match nothing. |
+| [win-theme-discriminator-generator](skills/win-theme-discriminator-generator/) | Write themes as feature, benefit, proof and discriminator, and sort claimed strengths into real discriminators, me-toos and ghosts. |
+| [executive-summary-builder](skills/executive-summary-builder/) | Draft the four-box executive summary: customer first, themes worked in, strengths called out. |
+| [past-performance-volume-drafter](skills/past-performance-volume-drafter/) | Build the relevance matrix and the per-contract narratives in the order CPARS evaluates them. |
+
+### Writing, notes & research
+
+| Skill | Description |
+|-------|-------------|
+| [ai-fingerprint](skills/ai-fingerprint/) | Write in the owner's voice and strip the patterns that make text read as machine-written. Holds the guardrails and the voice profile. Replaces `anti-ai-writing` when both are installed. |
+| [anti-ai-writing](skills/anti-ai-writing/) | The general rules without the personal voice profile, with before and after examples for each pattern. |
+| [army-writing](skills/army-writing/) | Army memorandums, correspondence, staff papers and military email: bottom line up front, active voice, and the regulation's format. |
+| [ste-writing](skills/ste-writing/) | Write or audit procedures, warnings and maintenance steps against ASD-STE100 Simplified Technical English, with a checker script. |
+| [ste-explain](skills/ste-explain/) | The everyday version: explain or rewrite ordinary prose in that clear, short style without the compliance check. |
+| [ieee-writing](skills/ieee-writing/) | IEEE citations, reference lists and manuscript structure, including converting from other styles, with a checker script. `ieee-publishing` goes further, enforcing the format through the LaTeX class and a validator. |
+| [executive-meeting-notes](skills/executive-meeting-notes/) | Turn a transcript into a record that survives scrutiny: bottom line first, then 14 sections covering decisions, votes, dissent, actions, risks and gaps. It extracts; it does not summarize. |
+| [meeting-notes](skills/meeting-notes/) | The short version: action items, owners and deadlines from a transcript. |
+| [storm-research](skills/storm-research/) | Research a contested topic from five viewpoints, map where they contradict, then deliver an HTML briefing with every citation checked at its source. The bundled report template is missing from this copy, so it builds the page from its written spec. |
+
+### Brands & images
+
+Each brand skill carries its own colors, fonts, logos and layout rules. Install one per brand; two for the same brand will compete.
+
+| Skill | Description |
+|-------|-------------|
+| [brand-kit](skills/brand-kit/) | Every personal palette and the S&L Milestone brand in one skill: six approved palettes, eleven candidate systems, 120 icons, and scripts for tokens and avatars. Name the brand or palette and it applies it. |
+| [sl-advanced-systems](skills/sl-advanced-systems/) | S&L Advanced Systems: the Signal Blue palette, logo, fonts, icon library and Word rules, with scripts that build and check documents and decks. The current brand for the consulting practice. |
+| [sl-milestone-branding](skills/sl-milestone-branding/) | The earlier consulting brand, replaced by `sl-advanced-systems`. |
+| [shane-turner-branding](skills/shane-turner-branding/) | The personal brand and its six palettes on their own. `brand-kit` covers the same ground and more. |
+| [astrion-branding](skills/astrion-branding/) | The 2025 Astrion standards, kept for older documents. The company has since moved to a 2026 identity. |
+| [mcbranding](skills/mcbranding/) | A high-contrast consulting look: deep blue on white, serif headlines, and numbered exhibits whose titles state the finding. |
+| [ai-image-prompt-builder](skills/ai-image-prompt-builder/) | Turn a rough picture idea into a detailed prompt for an image generator, using seven elements. |
+
 ### Technical publishing
 
 | Skill | Description |
@@ -291,7 +380,7 @@ Developing a physical product — tactical edge compute, networking and sensor p
 
 ## Attribution
 
-Most skills here are vendored from their upstream repositories, each redistributed under the MIT License (a copy is included in every skill directory). Skills written for this repository are listed under [Original skills](#original-skills) and carry no third-party license.
+Most skills here are vendored from their upstream repositories, each redistributed under the MIT License (a copy is included in every skill directory). Skills written for this repository are listed under [Original skills](#original-skills) and carry no third-party license. Skills copied from the owner's Claude account are covered under [Account skills](#account-skills).
 
 One repo-wide edit is applied on top of every vendored copy: British spellings in prose are converted to US English, so the whole collection reads in one dialect. Nothing else is touched — no logic, no structure, no code identifiers, and no data files, since font names, icon names, CSS keywords and lookup keys are not prose. The 17 vendored skills this affected are named in the sections below; every other vendored skill was already US English and remains byte-identical to upstream.
 
@@ -415,6 +504,21 @@ Written for this repository, not vendored:
 - [technical-pilot](skills/technical-pilot/) — POCs with criteria, lead times and a transition plan.
 - [business-unit-finance](skills/business-unit-finance/) — bookings and backlog, indirect rates, where margin goes.
 - [architecture-diagrams](skills/architecture-diagrams/) — spec-driven draw.io/SVG/PNG/HTML renderer with 36 styles. Added from a bundle supplied by the repo owner; it carries no upstream license or authorship of its own.
+
+### Account skills
+
+Copied from the repository owner's Claude account on December 29, 2026: everything under [Reviewers](#reviewers), [Strategy & business analysis](#strategy--business-analysis), [Decks & storylines](#decks--storylines), [Federal capture & proposals](#federal-capture--proposals), [Writing, notes & research](#writing-notes--research) and [Brands & images](#brands--images). None of them names an upstream source or ships a license of its own.
+
+Two carry third-party files with their licenses alongside. `sl-advanced-systems` bundles Inter, Manrope and DM Mono under the SIL Open Font License. `brand-kit` bundles Lucide icons under the ISC License.
+
+These copies differ from the account versions:
+
+- `portfolio-analyzer`: stray null bytes at the end of its script stopped Python from running it. Removed, and the script now runs. The same padding was removed from eight other files, where it did no harm.
+- `anti-ai-writing`: `PATTERNS.md` moved into `references/`, where the skill looks for it. A packaged duplicate of the skill inside its own folder was dropped.
+- `action-title-reviewer`: a colon in the description made the header invalid YAML. Reworded.
+- `executive-meeting-notes`: its five reference files were missing. Restored from the chat that wrote them, with every person, company and pursuit in the examples replaced by an invented one.
+- `murder-board`: no longer on the account. Rebuilt from the chat that wrote it.
+- `storm-research`: `assets/report-template.html` is missing here and on the account.
 
 ### ieee-publishing
 
