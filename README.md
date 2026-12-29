@@ -338,7 +338,7 @@ These produce the document or the spreadsheet. The judgment behind them lives in
 | [executive-summary-builder](skills/executive-summary-builder/) | Draft the four-box executive summary: customer first, themes worked in, strengths called out. |
 | [past-performance-volume-drafter](skills/past-performance-volume-drafter/) | Build the relevance matrix and the per-contract narratives in the order CPARS evaluates them. |
 
-### Writing, notes & research
+### Writing & notes
 
 | Skill | Description |
 |-------|-------------|
@@ -350,7 +350,7 @@ These produce the document or the spreadsheet. The judgment behind them lives in
 | [ieee-writing](skills/ieee-writing/) | IEEE citations, reference lists and manuscript structure, including converting from other styles, with a checker script. `ieee-publishing` goes further, enforcing the format through the LaTeX class and a validator. |
 | [executive-meeting-notes](skills/executive-meeting-notes/) | Turn a transcript into a record that survives scrutiny: bottom line first, then 14 sections covering decisions, votes, dissent, actions, risks and gaps. It extracts; it does not summarize. |
 | [meeting-notes](skills/meeting-notes/) | The short version: action items, owners and deadlines from a transcript. |
-| [storm-research](skills/storm-research/) | Research a contested topic from five viewpoints, map where they contradict, then deliver an HTML briefing with every citation checked at its source. The bundled report template is missing from this copy, so it builds the page from its written spec. |
+| [astrion-ai-weekly-brief](skills/astrion-ai-weekly-brief/) | Package a week's AI defense news into the branded Word brief: masthead, bottom line, three sections and a closing So What. It formats what you give it and does not do the research. |
 
 ### Brands & images
 
@@ -362,7 +362,9 @@ Each brand skill carries its own colors, fonts, logos and layout rules. Install 
 | [sl-advanced-systems](skills/sl-advanced-systems/) | S&L Advanced Systems: the Signal Blue palette, logo, fonts, icon library and Word rules, with scripts that build and check documents and decks. The current brand for the consulting practice. |
 | [sl-milestone-branding](skills/sl-milestone-branding/) | The earlier consulting brand, replaced by `sl-advanced-systems`. |
 | [shane-turner-branding](skills/shane-turner-branding/) | The personal brand and its six palettes on their own. `brand-kit` covers the same ground and more. |
-| [astrion-branding](skills/astrion-branding/) | The 2025 Astrion standards, kept for older documents. The company has since moved to a 2026 identity. |
+| [astrion-2026-brand](skills/astrion-2026-brand/) | The 2026 Astrion identity for decks, documents, web pages and social posts: palette, type, wordmark, voice, imagery, the PowerPoint template, and builders for Word and HTML. |
+| [brand-check](skills/brand-check/) | Audit a finished file against the 2026 Astrion brand: retired colors and fonts, leftover template copy, style slips, and markings to verify. |
+| [astrion-branding](skills/astrion-branding/) | The 2025 Astrion standards, replaced by `astrion-2026-brand`. Kept for older documents. |
 | [mcbranding](skills/mcbranding/) | A high-contrast consulting look: deep blue on white, serif headlines, and numbered exhibits whose titles state the finding. |
 | [ai-image-prompt-builder](skills/ai-image-prompt-builder/) | Turn a rough picture idea into a detailed prompt for an image generator, using seven elements. |
 
@@ -507,9 +509,9 @@ Written for this repository, not vendored:
 
 ### Account skills
 
-Copied from the repository owner's Claude account on December 29, 2026: everything under [Reviewers](#reviewers), [Strategy & business analysis](#strategy--business-analysis), [Decks & storylines](#decks--storylines), [Federal capture & proposals](#federal-capture--proposals), [Writing, notes & research](#writing-notes--research) and [Brands & images](#brands--images). None of them names an upstream source or ships a license of its own.
+Copied from the repository owner's Claude account on December 29, 2026: everything under [Reviewers](#reviewers), [Strategy & business analysis](#strategy--business-analysis), [Decks & storylines](#decks--storylines), [Federal capture & proposals](#federal-capture--proposals), [Writing & notes](#writing--notes) and [Brands & images](#brands--images). None of them names an upstream source or ships an open-source license.
 
-Two carry third-party files with their licenses alongside. `sl-advanced-systems` bundles Inter, Manrope and DM Mono under the SIL Open Font License. `brand-kit` bundles Lucide icons under the ISC License.
+Three carry third-party files with their licenses alongside. `sl-advanced-systems` bundles Inter, Manrope and DM Mono, and `astrion-2026-brand` bundles Archivo, JetBrains Mono and Space Grotesk, all under the SIL Open Font License. `brand-kit` bundles Lucide icons under the ISC License.
 
 These copies differ from the account versions:
 
@@ -518,7 +520,7 @@ These copies differ from the account versions:
 - `action-title-reviewer`: a colon in the description made the header invalid YAML. Reworded.
 - `executive-meeting-notes`: its five reference files were missing. Restored from the chat that wrote them, with every person, company and pursuit in the examples replaced by an invented one.
 - `murder-board`: no longer on the account. Rebuilt from the chat that wrote it.
-- `storm-research`: `assets/report-template.html` is missing here and on the account.
+- `astrion-2026-brand` and `brand-check`: one plugin on the account, split here into two folders. The plugin's README and manifest sit with the first.
 
 ### ieee-publishing
 

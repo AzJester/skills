@@ -85,10 +85,10 @@ Read `README.md` for the current list before answering — it is maintained alon
 | Report what a test found | Technical writing | `test-report` |
 | Brief leadership | Technical writing | `briefing-deck`; `executive-decision-memo` when a deck is wrong |
 | Build a consulting-style deck from notes | Decks & storylines | `mck-workflow` runs all five steps; `mck-ghost-deck` for a fast outline |
-| Turn a meeting into a record | Writing, notes & research | `executive-meeting-notes` for the full record; `meeting-notes` for actions only |
-| Research a contested topic from several sides | Writing, notes & research | `storm-research` |
-| Make prose sound like a person wrote it | Writing, notes & research | `ai-fingerprint` |
-| Apply a brand | Brands & images | `brand-kit` for the personal palettes; `sl-advanced-systems` for S&L |
+| Turn a meeting into a record | Writing & notes | `executive-meeting-notes` for the full record; `meeting-notes` for actions only |
+| Package the weekly AI brief | Writing & notes | `astrion-ai-weekly-brief` |
+| Make prose sound like a person wrote it | Writing & notes | `ai-fingerprint` |
+| Apply a brand | Brands & images | `brand-kit` for the personal palettes; `sl-advanced-systems` for S&L; `astrion-2026-brand` for Astrion, then `brand-check` on the result |
 | Protect an idea before publishing | Technical writing | `invention-disclosure` — before submission, not after |
 | Build or test a skill | Documentation, research & tooling | `plugin-creator`, `skill-tester`, `writing-for-agents` |
 | Hand off to another session | Productivity / In progress (beta) | `handoff` writes a document; `claude-handoff` spawns an agent |
@@ -127,7 +127,7 @@ These are the overlaps people actually get wrong.
 
 **Capture: judgment versus artifact.** `capture-management` is how to run a pursuit. `bid-no-bid-scorecard`, `capture-plan-generator`, `rfp-shredder`, `compliance-matrix-builder`, `win-theme-discriminator-generator`, `executive-summary-builder` and `past-performance-volume-drafter` each produce one document in it.
 
-**Skills that overlap on purpose.** Install one from each pair: `ai-fingerprint` over `anti-ai-writing`, `mck-action-title-reviewer` over `action-title-reviewer`, `sl-advanced-systems` over `sl-milestone-branding`, `brand-kit` over `shane-turner-branding`. `ieee-writing` formats citations and text; `ieee-publishing` enforces the format through LaTeX. `six-sigma-walkthrough` runs an improvement project; the RCCA family investigates one failure.
+**Skills that overlap on purpose.** Install one from each pair: `ai-fingerprint` over `anti-ai-writing`, `mck-action-title-reviewer` over `action-title-reviewer`, `sl-advanced-systems` over `sl-milestone-branding`, `brand-kit` over `shane-turner-branding`, `astrion-2026-brand` over `astrion-branding`. `ieee-writing` formats citations and text; `ieee-publishing` enforces the format through LaTeX. `six-sigma-walkthrough` runs an improvement project; the RCCA family investigates one failure.
 
 **The three planning skills.** `wbs-and-scheduling` builds the WBS and the schedule. `cost-estimating-and-boe` prices them. `earned-value-management` measures performance against the resulting baseline. They run in that order and each depends on the one before.
 

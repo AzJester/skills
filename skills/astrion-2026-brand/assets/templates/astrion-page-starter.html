@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astrion | Page title</title>
+<!-- Tokens, fonts and components. scripts/embed_fonts.py replaces this link with an inline <style>. -->
+<link rel="stylesheet" href="../tokens/astrion-2026-tokens.css">
+<style>
+  /* Page layout only. Colors, type and components come from the tokens file. */
+  .wrap { max-width: 1400px; margin: 0 auto; padding: 0 24px; }
+  @media (min-width: 768px) { .wrap { padding: 0 40px; } }
+  @media (min-width: 1024px) { .wrap { padding: 0 64px; } }
+
+  .site-header { position: fixed; inset: 0 0 auto 0; z-index: 10; padding: 28px 0;
+    background: linear-gradient(180deg, rgb(5 6 7 / .75), transparent); }
+  .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .site-header .wordmark { color: var(--color-bone); text-decoration: none; font-size: 18px; }
+  .site-header nav { display: flex; gap: 40px; }
+  .site-header nav a { color: rgb(238 237 231 / .75); text-decoration: none; transition: color .3s; }
+  .site-header nav a:hover { color: var(--color-flare); }
+  @media (max-width: 860px) { .site-header nav { display: none; } }
+
+  /* Cinematic dark: hero loop with the site's scrims */
+  .hero { position: relative; min-height: 100svh; overflow: hidden; background: var(--color-void); display: flex; align-items: flex-end; }
+  .hero video, .hero img.poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .hero::after { content: ""; position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgb(5 6 7 / .88) 0%, rgb(5 6 7 / .35) 45%, transparent 70%),
+                linear-gradient(0deg, rgb(5 6 7 / .85) 0%, transparent 45%); }
+  .hero .wrap { position: relative; z-index: 1; width: 100%; padding-bottom: 12vh; }
+  .hero h1 { margin: 0; font-size: clamp(3rem, 7.4vw, 5.6rem); color: var(--color-bone); max-width: 12ch; }
+  .hero .body-copy { margin: 2rem 0 2.5rem; }
+
+  section.band { padding: 112px 0; }
+  .band.carbon { background: var(--color-carbon); }
+  .split { display: grid; gap: 48px; }
+  @media (min-width: 1024px) { .split { grid-template-columns: 1.15fr 1fr; align-items: end; } }
+  .band h2.display { margin: 18px 0 0; font-size: clamp(2.5rem, 6vw, 4rem); }
+
+  /* Domain cards: text-free kit artwork, label set in mono at bottom left like the kit's labeled cards */
+  .cards { display: grid; gap: 16px; margin-top: 64px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .card { position: relative; aspect-ratio: 1122 / 1402; overflow: hidden; border-radius: 0; background: var(--color-carbon); }
+  .card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 1s var(--ease-out-expo); }
+  .card:hover img { transform: scale(1.03); }
+  .card .label-mono { position: absolute; left: 18px; bottom: 16px; color: var(--color-bone); }
+  .card::after { content: ""; position: absolute; inset: auto 0 0 0; height: 35%; background: linear-gradient(0deg, rgb(5 6 7 / .7), transparent); }
+  .card .label-mono { z-index: 1; }
+
+  .statement { text-align: left; }
+  .statement .display { font-size: clamp(2.5rem, 6vw, 4.5rem); margin: 0 0 40px; max-width: 16ch; }
+  .statement .seam-line { max-width: 520px; margin-bottom: 28px; }
+
+  .site-footer { background: var(--color-carbon); padding: 96px 0 0; }
+  .site-footer .tagline { font-size: clamp(2.25rem, 5vw, 3.75rem); margin: 0 0 64px; }
+  .site-footer .cols { display: grid; gap: 32px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); padding-bottom: 72px; }
+  .site-footer p, .site-footer a { margin: 0; font-size: 15px; line-height: 1.6; color: rgb(238 237 231 / .75); text-decoration: none; }
+  .site-footer .label-mono { display: block; margin-bottom: 20px; }
+  .legal { background: var(--color-void); padding: 14px 0; }
+  .legal p { margin: 0; font-family: var(--font-mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--color-steel); }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="#">Astrion</a>
+    <nav class="nav-mono" aria-label="Primary">
+      <a href="#">Missions</a><a href="#">Tech</a><a href="#">Orchestration</a><a href="#">Edge</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Cinematic dark -->
+  <section class="hero">
+    <video autoplay muted loop playsinline preload="metadata" poster="../hero/astrion-hero-calm-pulse-poster.jpg" aria-hidden="true">
+      <source src="../hero/astrion-hero-calm-pulse.mp4" type="video/mp4">
+    </video>
+    <div class="wrap">
+      <h1 class="display">Missions are won at the seams</h1>
+      <p class="body-copy">One or two sentences that say what Astrion does for this reader, with concrete verbs and no adjectives doing the work.</p>
+      <a class="flare-cta" href="#">Build The Mission</a>
+    </div>
+  </section>
+
+  <!-- Operational dark -->
+  <section class="band">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="label-mono">01 · Domains</span>
+          <h2 class="display">The domain changes. The standard doesn't</h2>
+        </div>
+        <div>
+          <p class="body-copy">State the consequence or the proof here. Keep it to two or three sentences.</p>
+          <a class="link-arrow" href="#">Explore Missions <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="cards">
+        <figure class="card" style="margin:0"><img src="../domains/Orbit.jpg" alt="Orbit domain artwork"><figcaption class="label-mono">Orbit</figcaption></figure>
+        <figure class="card" style="margin:0"><img src="../domains/Maritime.jpg" alt="Maritime domain artwork"><figcaption class="label-mono">Maritime</figcaption></figure>
+        <figure class="card" style="margin:0"><img src="../domains/Cyber.jpg" alt="Cyber domain artwork"><figcaption class="label-mono">Cyber</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signal light: data and tables -->
+  <section class="band surface-light">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="label-mono">02 · Decision path</span>
+          <h2 class="display">Make the decision path visible</h2>
+        </div>
+        <p class="body-copy">Exact mappings, requirements, owners and decisions belong on the light surface. One row carries the cyan signal.</p>
+      </div>
+      <table class="brand-table" style="margin-top:56px">
+        <thead><tr><th>Requirement</th><th>Evidence</th><th>Gap</th><th>Owner</th><th>Decision</th></tr></thead>
+        <tbody>
+          <tr><td>Mission fit</td><td>Field validation</td><td>Interface</td><td>Program</td><td>Confirm</td></tr>
+          <tr><td>Integration</td><td>Test results</td><td>Timing</td><td>Engineering</td><td>Sequence</td></tr>
+          <tr class="is-signal"><td>Readiness</td><td>Review gate</td><td>Authority</td><td>Executive</td><td>Approve</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Statement on void -->
+  <section class="band statement">
+    <div class="wrap">
+      <span class="label-mono">Governing thesis</span>
+      <p class="display" style="margin-top:18px">The mission breaks between systems</p>
+      <div class="seam-line"></div>
+      <p class="body-copy">The decisive risk lives in the space between sensor, command, platform and effect.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="display tagline" style="color:var(--color-bone)">Defend this world. Build the next.™</p>
+    <div class="cols">
+      <div><span class="label-mono">Headquarters</span><p>1100 Redstone Gateway<br>Suite 300<br>Huntsville, AL 35808</p></div>
+      <div><span class="label-mono">Explore</span><p><a href="#">Missions</a><br><a href="#">Tech</a><br><a href="#">Orchestration</a><br><a href="#">Edge</a></p></div>
+      <div><span class="label-mono">Connect</span><p><a href="https://www.linkedin.com/company/astrion/">LinkedIn</a><br><a href="https://x.com/astrion_x">X</a></p></div>
+    </div>
+  </div>
+  <div class="legal"><div class="wrap"><p>© 2026 Astrion. All rights reserved.</p></div></div>
+</footer>
+
+<script>
+  // Respect reduced motion: show the poster frame instead of the loop.
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
+  }
+</script>
+</body>
+</html>
