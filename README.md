@@ -20,6 +20,9 @@ Independent reviews of finished work. Each one tries to find what is wrong befor
 | [research-referee](skills/research-referee/) | Referee a paper the way a tough journal reviewer would and check every citation against the published record, or answer a question from peer-reviewed work only. Uses scholarly databases where they are connected and web search where they are not, and says plainly what it could not check. Declines confidential manuscripts sent for journal review. |
 | [pitch-deck-reviewer](skills/pitch-deck-reviewer/) | Read a pitch deck cold as the skeptic who has to say yes: redo the numbers, score each claim by the evidence behind it, and rank the reasons for a no with what would change it. Works on your own deck or on one you were sent. |
 | [murder-board](skills/murder-board/) | Seat five to seven independent reviewers who play the people in the room, then merge their attacks into a readiness rating, ranked findings and an answer book of the hardest questions. Always asks what type of presentation it is first. Runs a rehearsal and re-boards a revision. Carries its two reviewer agents in `agents/` and a 16-seat library. |
+| [code-checker](skills/code-checker/) | Check code before anyone relies on it, above all code nobody in the room wrote: bugs, security holes, missing error handling, fake tests, and the mistakes AI coding tools make. Runs the real tools it can find, proves each problem, and says what to fix first. |
+| [data-notebook-reviewer](skills/data-notebook-reviewer/) | Review Databricks and Microsoft Fabric notebooks, Spark and SQL pipelines, and job settings for numbers that come out wrong: joins that multiply or drop rows, unsafe reruns, hidden failures, and jobs that burn money. Gives a query that proves each problem. |
+| [ai-red-team](skills/ai-red-team/) | Attack an AI product you own, with written permission, before someone else does: prompt injection, planted instructions, leaked data, unsafe tool use, made-up answers, and runaway cost. Runs harmless marked tests by script or by hand, counts how often each one works, and says how to retest the fix. |
 
 ### Systems engineering
 
@@ -53,6 +56,7 @@ Test prompts for the RCCA toolkit: [skills/RCCA_TEST_PROMPTS.md](skills/RCCA_TES
 | [documentation-architect](skills/documentation-architect/) | Transform documentation using the Diátaxis framework. |
 | [speckit-generator](skills/speckit-generator/) | Specification and task management with PLANS taxonomy, ADR-style decisions, SMART acceptance criteria, anti-pattern detection, verification levels, and execution orchestration. |
 | [research-opportunity-investigator](skills/research-opportunity-investigator/) | Research and opportunity investigation for protocols. |
+| [deep-research-analyst](skills/deep-research-analyst/) | Research a question a decision depends on. Keeps a ledger of who said it, when, and where it started, gives each finding a confidence level the evidence can carry, and says what was not found. |
 | [which-skill](skills/which-skill/) | Router across the whole collection: picks the right skill by what stage of work you are in rather than by keyword, and spells out the overlaps people actually get wrong (incident versus root cause, bug versus incident, the diagram skills, requirements versus spec). |
 | [plugin-creator](skills/plugin-creator/) | Automatically generate Claude plugins from user prompts. |
 | [skill-tester](skills/skill-tester/) | Deep test, analyze, and audit Claude skills. |
@@ -246,6 +250,8 @@ Developing a physical product — tactical edge compute, networking and sensor p
 | Skill | Description |
 |-------|-------------|
 | [ai-governance](skills/ai-governance/) | Govern an AI system so its risk is managed and demonstrable: the NIST AI RMF functions, use-case mapping with an explicit operating envelope, impact determination, DoD Responsible AI principles, and human oversight designed so the reviewer can actually disagree. Consumes `ai-evaluation` as its Measure function. |
+| [ai-policy-and-training](skills/ai-policy-and-training/) | Write the company's AI use policy with a source marked on every clause, then build the staff training deck from it, with speaker notes, a quiz, and a policy reference on every slide. For one AI system use `ai-governance`. |
+| [ai-vendor-vetter](skills/ai-vendor-vetter/) | Decide whether an AI tool may be used at work, with which information, on what conditions, and who has to sign. Covers banned sources, the model underneath, training and retention, FedRAMP and DFARS, and export control, and keeps a dated evidence record. |
 | [ai-evaluation](skills/ai-evaluation/) | Prove an AI system is good enough to field: acceptance criteria set before measuring, evaluation sets representative of deployment rather than training, metrics matched to the decision, validated human review, per-case regression diffing, and a failure taxonomy that says which failures are caught downstream. AI TEVV sits inside `test-and-evaluation`. |
 | [ai-solution-architecture](skills/ai-solution-architecture/) | Choose and justify an AI architecture: prompting through retrieval, fine-tuning and agentic in ascending order of commitment, model selection as a trade, and the failure design — unavailability, malformed output, confidently wrong output, refusal, logging — that separates a system from a demo. |
 | [ai-cost-modeling](skills/ai-cost-modeling/) | What an AI solution costs at contract volume: cost per unit of work rather than per token, the consumers people miss (system prompts, retrieved context, retries, agentic step tails, conversation growth), the levers in order of effect, and the commercial shape under a given contract type. |
@@ -511,6 +517,8 @@ Written for this repository, not vendored:
 
 Copied from the repository owner's Claude account on December 29, 2026: everything under [Reviewers](#reviewers), [Strategy & business analysis](#strategy--business-analysis), [Decks & storylines](#decks--storylines), [Federal capture & proposals](#federal-capture--proposals), [Writing & notes](#writing--notes) and [Brands & images](#brands--images). None of them names an upstream source or ships an open-source license.
 
+Six more followed on December 30, 2026: `code-checker`, `data-notebook-reviewer` and `ai-red-team` under [Reviewers](#reviewers), `ai-policy-and-training` and `ai-vendor-vetter` under [Artificial intelligence](#artificial-intelligence), and `deep-research-analyst` under [Documentation, research & tooling](#documentation-research--tooling). The federal rules, vendor bans and platform facts in them were checked on December 29, 2026. Those move, so each skill says to look them up again.
+
 Three carry third-party files with their licenses alongside. `sl-advanced-systems` bundles Inter, Manrope and DM Mono, and `astrion-2026-brand` bundles Archivo, JetBrains Mono and Space Grotesk, all under the SIL Open Font License. `brand-kit` bundles Lucide icons under the ISC License.
 
 These copies differ from the account versions:
@@ -520,6 +528,7 @@ These copies differ from the account versions:
 - `action-title-reviewer`: a colon in the description made the header invalid YAML. Reworded.
 - `executive-meeting-notes`: its five reference files were missing. Restored from the chat that wrote them, with every person, company and pursuit in the examples replaced by an invented one.
 - `murder-board`: no longer on the account. Rebuilt from the chat that wrote it.
+- `deep-research-analyst`: the description no longer points to two skills that are not in this repository, and one word moved to US spelling.
 - `astrion-2026-brand` and `brand-check`: one plugin on the account, split here into two folders. The plugin's README and manifest sit with the first.
 
 ### ieee-publishing

@@ -1,0 +1,207 @@
+{
+ "about": "A finished record for a made-up tool. None of this is real. Check it with: python scripts/check_record.py assets/example-record.json --today 2026-12-29",
+ "date": "2026-12-29",
+ "tool": {
+  "name": "Notewell",
+  "edition": "Business, US region",
+  "vendor": "Notewell Example, Inc.",
+  "owner": "Its founders",
+  "website": "https://notewell.example.com",
+  "models_underneath": [
+   "Example Model 3, made by Example Labs"
+  ],
+  "hosted_by": "Example Cloud",
+  "region": "United States",
+  "other_companies": [
+   "Example Support Desk, customer support, United States"
+  ]
+ },
+ "use": {
+  "what_for": "Turning meeting notes into action lists",
+  "who": "Project managers, about 40 people",
+  "data": [
+   "Internal",
+   "Customer",
+   "CUI"
+  ],
+  "customers": [
+   "Commercial",
+   "Department of War"
+  ],
+  "acts_on_its_own": false
+ },
+ "evidence": [
+  {
+   "id": "V1",
+   "kind": "Registry",
+   "shows": "No exclusions or supply chain orders for the vendor, its owner, its host or the model maker",
+   "source": "SAM.gov search",
+   "link": "https://sam.gov/search/",
+   "date": "2026-12-28",
+   "expires": "",
+   "opened": true,
+   "covers_this_edition": true
+  },
+  {
+   "id": "V2",
+   "kind": "Vendor answer",
+   "shows": "Names the model, the host and every company that receives prompts. All in the United States",
+   "source": "Email from their head of security",
+   "link": "mail/notewell-answers-2026-12-15.pdf",
+   "date": "2026-12-15",
+   "expires": "",
+   "opened": true,
+   "covers_this_edition": true
+  },
+  {
+   "id": "V3",
+   "kind": "Contract",
+   "shows": "Section 4: no training on customer content by the vendor or its suppliers. Section 6: deleted in 30 days, backups in 60",
+   "source": "Business terms, version 7",
+   "link": "https://notewell.example.com/legal/business-terms-v7",
+   "date": "2026-12-20",
+   "expires": "",
+   "opened": true,
+   "covers_this_edition": true
+  },
+  {
+   "id": "V4",
+   "kind": "Audit report",
+   "shows": "SOC 2 Type 2, October 2025 to September 2026. The Business edition and its AI features are in scope. One exception, fixed",
+   "source": "Auditor's report",
+   "link": "reports/notewell-soc2-2026.pdf",
+   "date": "2026-09-30",
+   "expires": "",
+   "opened": true,
+   "covers_this_edition": true
+  },
+  {
+   "id": "V5",
+   "kind": "Registry",
+   "shows": "Not listed on the FedRAMP Marketplace",
+   "source": "FedRAMP Marketplace search",
+   "link": "https://www.fedramp.gov/marketplace/products/",
+   "date": "2026-12-28",
+   "expires": "",
+   "opened": true,
+   "covers_this_edition": true
+  }
+ ],
+ "gates": [
+  {
+   "gate": "Banned source",
+   "answer": "Clear",
+   "only_for": [],
+   "evidence": [
+    "V1",
+    "V2"
+   ],
+   "notes": ""
+  },
+  {
+   "gate": "Which product",
+   "answer": "Clear",
+   "only_for": [],
+   "evidence": [
+    "V2"
+   ],
+   "notes": ""
+  },
+  {
+   "gate": "Where the data goes",
+   "answer": "Clear",
+   "only_for": [],
+   "evidence": [
+    "V2",
+    "V4"
+   ],
+   "notes": ""
+  },
+  {
+   "gate": "Training on our data",
+   "answer": "Clear",
+   "only_for": [],
+   "evidence": [
+    "V3"
+   ],
+   "notes": ""
+  },
+  {
+   "gate": "Keeping and deleting",
+   "answer": "Clear",
+   "only_for": [],
+   "evidence": [
+    "V3"
+   ],
+   "notes": ""
+  },
+  {
+   "gate": "Security basics",
+   "answer": "Clear",
+   "only_for": [],
+   "evidence": [
+    "V4"
+   ],
+   "notes": ""
+  },
+  {
+   "gate": "Contract terms",
+   "answer": "Unknown",
+   "only_for": [],
+   "evidence": [],
+   "notes": "They have our data agreement and have not signed it"
+  },
+  {
+   "gate": "Cloud status",
+   "answer": "Blocked",
+   "only_for": [],
+   "evidence": [
+    "V5"
+   ],
+   "notes": "Not certified, and they do not claim to be equivalent"
+  },
+  {
+   "gate": "Incident notice",
+   "answer": "Unknown",
+   "only_for": [],
+   "evidence": [],
+   "notes": "Not asked. The Cloud status gate already rules out CUI"
+  }
+ ],
+ "counsel_answers": [],
+ "other_findings": [
+  "Their sales page says CUI is fine. The business terms, section 11, say it is not. The terms are what bind them"
+ ],
+ "decision": {
+  "recommendation": "Approve with conditions",
+  "why": "Good enough for our own notes. Not for customer information yet, and not for CUI at all",
+  "allowed_data": [
+   "Internal"
+  ],
+  "not_for_customers": [],
+  "conditions": [
+   {
+    "what": "No customer information until the data agreement is signed",
+    "owner": "Contracts lead",
+    "due": "2027-01-31"
+   },
+   {
+    "what": "No CUI",
+    "owner": "Every user",
+    "due": "always"
+   },
+   {
+    "what": "Turn off sharing links in the admin page before the first account",
+    "owner": "IT help desk",
+    "due": "2027-01-08"
+   }
+  ],
+  "decided_by": "Chief information officer",
+  "review_by": "2027-06-30"
+ },
+ "reviewer": {
+  "name": "Security analyst",
+  "ai_maker": "None",
+  "conflict_note": ""
+ }
+}

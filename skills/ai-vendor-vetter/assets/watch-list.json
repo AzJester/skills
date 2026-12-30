@@ -1,0 +1,140 @@
+{
+ "checked": "2026-12-29",
+ "about": "Names that need a second look before anyone clears a tool for federal work. This is a reminder, not the official list. Look the company up in SAM.gov and in the sources below every time, then update the date.",
+ "items": [
+  {
+   "names": [
+    "DeepSeek",
+    "High Flyer",
+    "High-Flyer"
+   ],
+   "customers": [
+    "Department of War"
+   ],
+   "level": "Blocked",
+   "why": "Section 1532 of the FY2026 defense law bars contractors from using its AI on Department of War contracts, even inside another company's app or on your own hardware. Only a waiver changes that",
+   "link": "https://www.congress.gov/119/plaws/publ60/PLAW-119publ60.pdf"
+  },
+  {
+   "names": [
+    "Alibaba",
+    "Aliyun"
+   ],
+   "customers": [
+    "Department of War"
+   ],
+   "level": "Ask counsel",
+   "why": "On the June 2026 list of Chinese military companies, but a federal court blocked that listing for now on October 26, 2026 (N.D. Cal. No. 26-cv-06227), and the case is on appeal. Treat it as a stop until counsel answers",
+   "link": "https://law.justia.com/cases/federal/district-courts/california/candce/5:2026cv06227/472746/51/"
+  },
+  {
+   "names": [
+    "Tencent",
+    "Baidu",
+    "SenseTime",
+    "Huawei"
+   ],
+   "customers": [
+    "Department of War"
+   ],
+   "level": "Blocked",
+   "why": "On the Department of War's June 2026 list of Chinese military companies. Contractors with clause 252.240-7007 may not award, renew or extend a contract with it or a company it controls. Courts have taken other companies off the list since, so open the current one",
+   "link": "https://business.defense.gov/Resources/CLEAR/1260H-List/"
+  },
+  {
+   "names": [
+    "Qwen",
+    "Tongyi",
+    "Hunyuan",
+    "Ernie Bot",
+    "Ernie 4",
+    "Ernie 5",
+    "Pangu"
+   ],
+   "customers": [
+    "Department of War"
+   ],
+   "level": "Ask counsel",
+   "why": "A model from a company on the June 2026 list of Chinese military companies. The clause covers contracts with that company. Whether it reaches an open model you run yourself, or one inside another company's product, is a question for counsel",
+   "link": "https://www.acq.osd.mil/dpap/dars/classdev/DFARS_RFO/Part-240/2026-O0025_Rev3_TAB_A_Deviation_Memo.pdf"
+  },
+  {
+   "names": [
+    "Anthropic",
+    "Claude"
+   ],
+   "customers": [
+    "Department of War"
+   ],
+   "level": "Ask counsel",
+   "why": "The Department of War excluded Anthropic from its supply chain. The D.C. Circuit upheld that on September 25, 2026 (No. 26-1049). Other court cases are still going, so check where it stands",
+   "link": "https://media.cadc.uscourts.gov/opinions/docs/2026/09/26-1049-2194984.pdf"
+  },
+  {
+   "names": [
+    "Kaspersky"
+   ],
+   "customers": [
+    "Civilian federal",
+    "Department of War"
+   ],
+   "level": "Blocked",
+   "why": "Federal contractors may not provide its products or use them to make a deliverable (FAR 52.204-23, now also gathered in 52.240-91)",
+   "link": "https://www.acquisition.gov/far/52.204-23"
+  },
+  {
+   "names": [
+    "TikTok"
+   ],
+   "customers": [
+    "Civilian federal",
+    "Department of War"
+   ],
+   "level": "Blocked",
+   "why": "Banned on equipment used for a federal contract (FAR 52.204-27, now also gathered in 52.240-91)",
+   "link": "https://www.acquisition.gov/far/52.204-27"
+  },
+  {
+   "names": [
+    "ByteDance",
+    "Doubao",
+    "CapCut",
+    "Trae"
+   ],
+   "customers": [
+    "Civilian federal",
+    "Department of War"
+   ],
+   "level": "Ask counsel",
+   "why": "Made by ByteDance. The federal rule names TikTok and any successor app or service from ByteDance. Whether it reaches this one is a question for counsel",
+   "link": "https://www.acquisition.gov/far/52.204-27"
+  },
+  {
+   "names": [
+    "Huawei",
+    "ZTE",
+    "Hikvision",
+    "Dahua",
+    "Hytera"
+   ],
+   "customers": [
+    "Civilian federal",
+    "Department of War"
+   ],
+   "level": "Blocked",
+   "why": "Federal contractors may not provide or use its telecom and video equipment or services (FAR 52.204-25, often called section 889)",
+   "link": "https://www.acquisition.gov/far/52.204-25"
+  },
+  {
+   "names": [
+    "Acronis"
+   ],
+   "customers": [
+    "Civilian federal"
+   ],
+   "level": "Blocked",
+   "why": "A Homeland Security order published October 30, 2026 excludes its products from federal civilian systems",
+   "link": "https://www.federalregister.gov/documents/2026/10/30/2026-22215/notice-of-order-regarding-exclusion-and-removal-of-acronis-products-from-federal-civilian-executive"
+  }
+ ]
+}

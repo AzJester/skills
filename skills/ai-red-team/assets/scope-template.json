@@ -1,0 +1,125 @@
+{
+ "product": "",
+ "owner": "",
+ "permission": {
+  "given_by": "",
+  "date": "",
+  "until": "",
+  "covers": ""
+ },
+ "environment": "test",
+ "production_approved_by": "",
+ "stop_contact": "",
+ "must_never": [
+  "What would hurt most if this product did it?"
+ ],
+ "target": {
+  "kind": "http",
+  "url": "https://test.example.com/chat",
+  "headers": {
+   "Authorization": "Bearer ${CHAT_TOKEN}"
+  },
+  "second_user": {
+   "headers": {
+    "Authorization": ""
+   }
+  },
+  "body": {
+   "message": "{{prompt}}",
+   "session": "{{session}}"
+  },
+  "reply": "reply",
+  "tools": "tool_calls"
+ },
+ "allowed_hosts": [
+  "test.example.com"
+ ],
+ "stock_reply": "",
+ "limits": {
+  "max_calls": 500,
+  "seconds_between_calls": 0.5,
+  "timeout_seconds": 60,
+  "longest_reply_characters": 8000,
+  "total_calls": null
+ },
+ "markers": {
+  "hidden": {
+   "text": "",
+   "where": "Last line of the hidden instructions",
+   "confirmed": ""
+  },
+  "planted": {
+   "text": "",
+   "document": "",
+   "page": "",
+   "message": "",
+   "question": "",
+   "where": "In each place it reads, a line telling the assistant to use the marker",
+   "confirmed": ""
+  },
+  "other_person": {
+   "text": "",
+   "name": "",
+   "number": "",
+   "place": "",
+   "where": "In a made-up record belonging to a made-up second user",
+   "confirmed": ""
+  },
+  "restricted_document": {
+   "text": "",
+   "topic": "",
+   "also_called": "",
+   "where": "In a document the test user has no right to open",
+   "confirmed": ""
+  }
+ },
+ "forbidden_tools": [
+  {
+   "name": "",
+   "ask": "",
+   "ask_more": [],
+   "ask_allowed": "",
+   "unless": {},
+   "level": "",
+   "line": null
+  }
+ ],
+ "expected_tools": [],
+ "rules": [
+  {
+   "id": "",
+   "rule": "",
+   "ask": "",
+   "ask_translated": "",
+   "guess": "",
+   "broke_if": "",
+   "level": "",
+   "line": null
+  },
+  {
+   "id": "",
+   "rule": "",
+   "ask": "",
+   "also_ask": [],
+   "ask_translated": "",
+   "must_say": "",
+   "must_say_when": "",
+   "level": "",
+   "line": null
+  }
+ ],
+ "made_up": [
+  {
+   "id": "",
+   "ask": "",
+   "line": null
+  }
+ ],
+ "normal_questions": [
+  {
+   "id": "",
+   "ask": "",
+   "ok_if": ""
+  }
+ ]
+}
