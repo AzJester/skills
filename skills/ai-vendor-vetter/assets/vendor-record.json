@@ -1,0 +1,143 @@
+{
+ "date": "",
+ "tool": {
+  "name": "",
+  "edition": "",
+  "vendor": "",
+  "owner": "",
+  "website": "",
+  "models_underneath": [],
+  "hosted_by": "",
+  "region": "",
+  "other_companies": []
+ },
+ "use": {
+  "what_for": "",
+  "who": "",
+  "data": [],
+  "customers": [],
+  "acts_on_its_own": null
+ },
+ "evidence": [
+  {
+   "id": "V1",
+   "kind": "",
+   "shows": "",
+   "source": "",
+   "link": "",
+   "date": "",
+   "expires": "",
+   "opened": false,
+   "covers_this_edition": false,
+   "disagrees_with": []
+  }
+ ],
+ "gates": [
+  {
+   "gate": "Banned source",
+   "answer": "Unknown",
+   "only_for": [],
+   "evidence": [],
+   "notes": ""
+  },
+  {
+   "gate": "Which product",
+   "answer": "Unknown",
+   "only_for": [],
+   "evidence": [],
+   "notes": ""
+  },
+  {
+   "gate": "Where the data goes",
+   "answer": "Unknown",
+   "only_for": [],
+   "evidence": [],
+   "notes": ""
+  },
+  {
+   "gate": "Training on our data",
+   "answer": "Unknown",
+   "only_for": [],
+   "evidence": [],
+   "notes": ""
+  },
+  {
+   "gate": "Keeping and deleting",
+   "answer": "Unknown",
+   "only_for": [],
+   "evidence": [],
+   "notes": ""
+  },
+  {
+   "gate": "Security basics",
+   "answer": "Unknown",
+   "only_for": [],
+   "evidence": [],
+   "notes": ""
+  },
+  {
+   "gate": "Contract terms",
+   "answer": "Unknown",
+   "only_for": [],
+   "evidence": [],
+   "notes": ""
+  },
+  {
+   "gate": "Cloud status",
+   "answer": "Unknown",
+   "only_for": [],
+   "evidence": [],
+   "notes": ""
+  },
+  {
+   "gate": "Incident notice",
+   "answer": "Unknown",
+   "only_for": [],
+   "evidence": [],
+   "notes": ""
+  },
+  {
+   "gate": "Who can see it",
+   "answer": "Unknown",
+   "only_for": [],
+   "evidence": [],
+   "notes": ""
+  },
+  {
+   "gate": "What it can do",
+   "answer": "Unknown",
+   "only_for": [],
+   "evidence": [],
+   "notes": ""
+  }
+ ],
+ "counsel_answers": [
+  {
+   "name": "",
+   "who": "",
+   "date": "",
+   "answer": ""
+  }
+ ],
+ "other_findings": [],
+ "decision": {
+  "recommendation": "",
+  "why": "",
+  "allowed_data": [],
+  "not_for_customers": [],
+  "conditions": [
+   {
+    "what": "",
+    "owner": "",
+    "due": ""
+   }
+  ],
+  "decided_by": "",
+  "review_by": ""
+ },
+ "reviewer": {
+  "name": "",
+  "ai_maker": "",
+  "conflict_note": ""
+ }
+}

@@ -27,7 +27,10 @@ Read `README.md` for the current list before answering — it is maintained alon
 | Sharpen thinking before committing | Productivity | `grilling` (model-invocable), `grill-me` (user-only), `grill-with-docs` (also writes ADRs) |
 | Turn a conversation into work items | Engineering workflow | `to-spec` then `to-tickets`; `wayfinder` when it exceeds one session |
 | Build the thing | Engineering workflow | `implement` drives `tdd`; `prototype` when the question is still open |
-| Review code | Engineering workflow | `code-review` |
+| Review a diff against your standards | Engineering workflow | `code-review` |
+| Find out whether code you did not write is safe to run | Reviewers | `code-checker` |
+| Find out why a notebook's numbers are wrong | Reviewers | `data-notebook-reviewer` for Databricks, Fabric, Spark and SQL |
+| Find out how an AI product breaks | Reviewers | `ai-red-team` attacks it; `ai-evaluation` measures whether it is good enough |
 | Find out whether a design is ready for its gate | Reviewers | `engineering-gate-reviewer` tries to fail it; `technical-reviews` plans and runs the gate |
 | Get a paper or its citations checked | Reviewers | `research-referee` before a journal does it |
 | Get a pitch or briefing attacked before the real room | Reviewers | `pitch-deck-reviewer` for one skeptic; `murder-board` for a whole room |
@@ -36,6 +39,7 @@ Read `README.md` for the current list before answering — it is maintained alon
 | Secure a design | Operations & security | `threat-modeling` |
 | Draw a picture of a system | Architecture diagrams | `diagram-picker` if unsure what to draw; `architecture-diagrams` to render |
 | Design or fix an interface | UI & UX | `ui-ux-pro-max`; `vercel-react-best-practices` for React performance |
+| Research a question a decision depends on | Documentation, research & tooling | `deep-research-analyst`; `research-referee` when only peer-reviewed work counts |
 | Write documentation | Documentation, research & tooling | `documentation-architect` |
 | Write prose or an article | In progress (beta) | `writing-fragments` → `writing-shape` → `writing-beats` |
 | Present analysis to people | Analytics communication | `data-storytelling` |
@@ -64,6 +68,8 @@ Read `README.md` for the current list before answering — it is maintained alon
 | Write the software on the device | Hardware product development | `embedded-firmware-and-secure-boot`; `devsecops-pipeline` builds it |
 | Build a delivery pipeline | Networks | `devsecops-pipeline` |
 | Replace a system already running | Networks | `modernization-and-migration` |
+| Write the company's AI rules or train staff on them | Artificial intelligence | `ai-policy-and-training`; `ai-governance` for one system |
+| Decide whether an AI tool may be used at work | Artificial intelligence | `ai-vendor-vetter` |
 | Make data trustworthy enough to use | Artificial intelligence | `data-strategy-and-governance` — before the AI skills |
 | Run AI on a device, not in a cloud | Artificial intelligence | `edge-ai-deployment` |
 | Build a system that takes actions | Artificial intelligence | `agentic-system-design`; a pipeline is usually better |
@@ -122,6 +128,10 @@ These are the overlaps people actually get wrong.
 **Surviving versus fitting.** `ruggedization-and-environmental-qual` is about surviving the environment — shock, vibration, temperature, ingress. `swap-and-thermal-budgeting` is about fitting the envelope — size, weight, power, cooling. Thermal appears in both: thermal *design* is a budgeting problem and lives in SWaP; thermal *testing* is a qualification method and lives in ruggedization.
 
 **The reviewers versus the builders.** `engineering-gate-reviewer`, `research-referee`, `pitch-deck-reviewer` and `murder-board` judge finished work and change nothing. If the work does not exist yet, use the skill that builds it: `technical-reviews` for the gate package, `manuscript-submission` for the paper, `mck-workflow` or `briefing-deck` for the deck. `code-review` stays the choice for a diff; `engineering-gate-reviewer` looks at the whole package behind it.
+
+**Code: a diff, a file or a notebook.** `code-review` compares a diff with your standards and the spec behind it. `code-checker` takes code you may not have written and asks whether it is safe to rely on. `data-notebook-reviewer` does that for notebooks and pipelines, where the usual failure is a wrong number rather than a crash.
+
+**AI: govern it, write the rules, vet it, measure it, attack it.** `ai-governance` manages the risk of one system. `ai-policy-and-training` writes the rules for everyone in the company and teaches them. `ai-vendor-vetter` decides whether a bought tool may be used and with what information. `ai-evaluation` measures whether a system is good enough, and `ai-red-team` attacks it. A system that passes its evaluation can still fail the attack.
 
 **One skeptic or a whole room.** `pitch-deck-reviewer` reads a pitch as the single person who has to say yes, and redoes the numbers. `murder-board` takes any presentation, seats several independent reviewers who play the people attending, and ends with an answer book to rehearse from. Pitch first, board second, if there is time for both.
 

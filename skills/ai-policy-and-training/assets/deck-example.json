@@ -1,0 +1,420 @@
+{
+ "meta": {
+  "title": "Using AI at work",
+  "company": "[Company]",
+  "policy_title": "AI Use Policy",
+  "policy_version": "0.1",
+  "minutes": 20
+ },
+ "slides": [
+  {
+   "id": "S01",
+   "layout": "title",
+   "title": "Using AI at work",
+   "subtitle": "What you can do, what to watch for and who to ask",
+   "policy": [
+    "1.1",
+    "1.2"
+   ],
+   "notes": "Welcome. This takes about twenty minutes. We want people here to use AI. It is good at first drafts, summaries and the dull parts of a job. A few habits keep it from hurting a customer or a coworker, and most of them you already have. I am not going to read you a rulebook. I am going to walk through things that really come up in our work, say what we would do and say why. Stop me when your job does not fit what is on the slide. Those questions are the useful part."
+  },
+  {
+   "id": "S02",
+   "layout": "points",
+   "title": "Four habits cover almost everything",
+   "points": [
+    {
+     "lead": "Approved tools",
+     "text": "Use the ones on our list."
+    },
+    {
+     "lead": "Right information",
+     "text": "Know what you are pasting before you paste it."
+    },
+    {
+     "lead": "Check it",
+     "text": "You own what you send, whoever wrote the first draft."
+    },
+    {
+     "lead": "Speak up",
+     "text": "Tell us the same day when something goes wrong."
+    }
+   ],
+   "policy": [
+    "2.1",
+    "3.1",
+    "4.1",
+    "7.1"
+   ],
+   "notes": "If you only remember one slide, make it this one. Use the tools on our list. Know what you are about to paste. Check what comes back. Tell us when something goes wrong. Everything else today is one of these four with an example attached. Notice what is not here. Nobody is asking you to become an expert, and nobody is asking you to avoid AI. You would not hand a customer's file to a stranger on the street, and you would not sign a letter you had not read. This is the same thing with a faster typist."
+  },
+  {
+   "id": "S03",
+   "layout": "points",
+   "title": "AI is in more places than the chatbot",
+   "points": [
+    {
+     "lead": "Chat and writing",
+     "text": "Chatbots, email drafts, coding assistants."
+    },
+    {
+     "lead": "Meetings",
+     "text": "Notetakers that listen, record and summarize."
+    },
+    {
+     "lead": "Pictures and voices",
+     "text": "Tools that make images, audio and video."
+    },
+    {
+     "lead": "Built in",
+     "text": "AI buttons that turn up in software you already use."
+    }
+   ],
+   "policy": [
+    "1.1",
+    "2.3"
+   ],
+   "notes": "When people hear AI they picture a chat window. Look at what else is on your screen. The meeting tool offers to take notes. The email program offers to write the reply. The drawing tool makes pictures. Some of these switched themselves on after an update and nobody here chose them. That matters because each one sends our words to somebody else's computers. So the question is never whether something is called AI. Ask whether it reads our work and sends it somewhere. If it does and it is not on the list, ask us before you use it."
+  },
+  {
+   "id": "S04",
+   "layout": "scenario",
+   "title": "Can I paste this customer document into a chatbot?",
+   "situation": "A customer sends a 40-page requirements document. The meeting is in an hour. An AI tool could summarize it in a minute.",
+   "answer_text": "Only if the list clears that tool for customer information.",
+   "why": "The AI service is another company. Pasting the document hands it over, and our agreement says we will not.",
+   "do_instead": "Look the tool up on the approved list. If it is not cleared, ask us or read it yourself.",
+   "policy": [
+    "2.1",
+    "3.1",
+    "3.3"
+   ],
+   "notes": "This is the one that comes up most. You have a long document from a customer and an hour to get through it. The pull is strong, and nobody doing this means any harm. Here is what is really happening, though. The AI service is another company. When you paste the document you have handed it to them. We signed an agreement that says we would not do that without permission. So the answer depends on the tool, and the list tells you. Some tools are cleared for customer information and some are not. It takes less than a minute to look. If it is not cleared, tell us. If five people need the same thing, that is how a tool gets added."
+  },
+  {
+   "id": "S05",
+   "layout": "table",
+   "title": "Three kinds of information",
+   "columns": [
+    "Kind",
+    "What it is",
+    "Where it can go"
+   ],
+   "widths": [
+    2,
+    5,
+    5
+   ],
+   "rows": [
+    [
+     "Public",
+     "Anyone outside the company can already see it",
+     "Any approved tool"
+    ],
+    [
+     "Internal",
+     "Ours, and would not hurt a customer or a person if it got out",
+     "Approved tools marked Internal"
+    ],
+    [
+     "Restricted",
+     "Customer and partner information, personal details, CUI, export-controlled data, passwords",
+     "Nowhere, unless the list names that exact kind next to that tool"
+    ],
+    [
+     "Not sure",
+     "Anything you had to think about twice",
+     "Stop and ask. Treat it as Restricted until you hear back"
+    ]
+   ],
+   "policy": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.7"
+   ],
+   "notes": "You do not need to memorize labels. Ask one question: what happens if this shows up somewhere it should not? If the answer is nothing, it is Public. If it is a little embarrassment, it is Internal. If a customer, a coworker or the government would have a real problem, it is Restricted. The last row matters most. When you cannot tell, stop and ask, and treat it as Restricted until somebody answers. Guessing low is how these stories start. Think about the last three things you worked on this week. Which row would each one go in?"
+  },
+  {
+   "id": "S06",
+   "layout": "dos",
+   "title": "Some things never go in the wrong tool",
+   "do": [
+    "Look for a marking before you open an AI tool",
+    "Check that the list names that exact kind for that tool",
+    "Ask when a document reads as if it should be marked"
+   ],
+   "dont": [
+    "Paste CUI or export-controlled data into a tool that is not cleared, even one paragraph",
+    "Take the names out and assume the rest is fine",
+    "Put classified information in any AI tool on an unclassified system"
+   ],
+   "policy": [
+    "3.4",
+    "3.5",
+    "3.6"
+   ],
+   "notes": "Three kinds of information have the law behind them. CUI is government information that is not classified but still has to be protected. Export-controlled data is technical information that people outside the country may not see. Classified is classified. An AI tool has to read your words to answer you, so locking the file on the way there does not help. That is why the list names these kinds one by one. Taking the customer's name out does not fix it either. The drawing is still the drawing. If something has no marking but reads as if it should, trust that feeling and ask."
+  },
+  {
+   "id": "S07",
+   "layout": "scenario",
+   "title": "My own account is better. Can I use that?",
+   "situation": "You pay for an AI app at home. It is faster than the one at work, and you only want to clean up a draft.",
+   "answer_text": "No. Company work stays in the company account.",
+   "why": "In your account we cannot see what went in, get it back or tell a customer where it is.",
+   "do_instead": "Tell us what the work tool cannot do. That is how new tools get added.",
+   "policy": [
+    "2.1",
+    "2.2"
+   ],
+   "notes": "Plenty of people pay for one of these at home, and the home version is sometimes ahead of ours. I understand the frustration. The trouble is what happens afterward. If the work is in your account, the company cannot see what went in and cannot get it back. If you leave, it leaves with you. If a customer asks where their information is, we have no honest answer. It also puts the problem on you personally, which is not fair to you. So company work stays in the company account. If ours cannot do something you need, say so. That is the best reason we get to add a tool."
+  },
+  {
+   "id": "S08",
+   "layout": "scenario",
+   "title": "Can I just run DeepSeek on my own laptop?",
+   "situation": "A coworker says DeepSeek is free and good. You could run it on your own machine, so nothing would leave the room.",
+   "answer_text": "No. Not for company work, on any computer.",
+   "why": "A 2025 defense law bars DeepSeek models from Department of War contract work, wherever they run.",
+   "do_instead": "Use a tool on the list. If an app will not say which model is underneath, ask us before you use it.",
+   "policy": [
+    "2.4"
+   ],
+   "notes": "This is the one model we call out by name, because the law does. It covers any model DeepSeek made, whether it is on their site, inside somebody else's app or on your own laptop. Running it at your desk does keep the words in the room, and it still breaks the rule. Watch for it inside other tools. A free app may not tell you what it runs on. If you cannot find out, ask us and we will."
+  },
+  {
+   "id": "S09",
+   "layout": "scenario",
+   "title": "The answer sounds right. Can I send it?",
+   "situation": "You ask for sources for a customer briefing. The AI gives you three, with titles, authors and page numbers.",
+   "answer_text": "Not until you have opened all three.",
+   "why": "AI writes what sounds likely. It will invent a source, a number or a quote and sound certain about it.",
+   "do_instead": "Open each source and find the exact line. If you cannot find it, leave it out.",
+   "policy": [
+    "4.1"
+   ],
+   "notes": "These tools are built to write what sounds likely. Most of the time likely and true are the same thing. When they are not, nothing in the tone gives it away. It will invent a report, give it an author and a page number and never blink. People have put made-up sources in court filings and customer reports, and their own names were on them. So the rule is simple. You own what you send. Open the source and find the number. If you cannot find it, leave it out. Asking the AI whether it is sure does not count, because it will happily say yes."
+  },
+  {
+   "id": "S10",
+   "layout": "dos",
+   "title": "When a customer is paying for it",
+   "do": [
+    "Ask the contracts team whether this job allows AI and whether we have to say so",
+    "Label pictures, voices and video made with AI",
+    "Add your own thinking, so the work is ours to own"
+   ],
+   "dont": [
+    "Assume it is fine because the last contract allowed it",
+    "Pass off an AI picture or voice of a real person as real",
+    "Hand over whatever came out as finished work"
+   ],
+   "policy": [
+    "4.2",
+    "4.3",
+    "4.4"
+   ],
+   "notes": "Contracts now say things about AI, and they do not all say the same thing. Some allow it. Some want to be told. Some say no. The last contract does not tell you about this one, so ask the contracts team before you start and not the night before it is due. Two smaller points. If you make a picture or a voice with AI, say so, because passing off a fake as real is the quickest way to lose a customer's trust. And put yourself into the work. Material that came only from prompts may not be ours to protect. Your thinking is the part that makes it ours."
+  },
+  {
+   "id": "S11",
+   "layout": "scenario",
+   "title": "An AI notetaker wants to join the call",
+   "situation": "You open a customer call and see a new name on the list: an AI notetaker that came with someone's calendar app.",
+   "answer_text": "Take it out until it is approved and everyone has said yes.",
+   "why": "Some states need everyone's consent to record, and nobody has checked where that recording goes.",
+   "do_instead": "Use the approved notetaker, ask the room first and keep Restricted topics out.",
+   "policy": [
+    "2.3",
+    "6.2"
+   ],
+   "notes": "You have seen this one. A meeting starts and there is an extra name in the list. Somebody's calendar app sent a notetaker, and often that person does not even know. Two problems. In some states everyone has to agree before a private conversation is recorded. California and Illinois are two of them. And nobody here has checked where that recording goes. So take it out first and sort it out second. It is not rude. Say you need to check with everyone before anything records. If you want notes, use our approved tool, ask the room and keep Restricted topics out of it."
+  },
+  {
+   "id": "S12",
+   "layout": "points",
+   "title": "AI can help. A person still decides",
+   "points": [
+    {
+     "lead": "Decisions about people",
+     "text": "AI never makes the final call on hiring, pay, promotion, discipline or firing."
+    },
+    {
+     "lead": "Actions",
+     "text": "Nothing gets sent, published, bought, deleted or changed until a person approves that action."
+    },
+    {
+     "lead": "The test",
+     "text": "If someone asks why, a person can explain it."
+    }
+   ],
+   "policy": [
+    "5.1",
+    "6.1"
+   ],
+   "notes": "AI can sort, summarize and suggest. It does not get the last word on somebody's job. If you are ranking applicants or writing a review, a person makes that decision and can explain it out loud. Several states now have laws about this, and even without them it is the right way to treat people. The same idea covers tools that act for you. Some can send the email, place the order or delete the file. Before that happens, a person looks at that one action and says yes. Not yes to everything for the afternoon. Yes to this one. If someone asks why it happened, a person has to be able to answer."
+  },
+  {
+   "id": "S13",
+   "layout": "steps",
+   "title": "You pasted the wrong thing. Now what?",
+   "steps": [
+    {
+     "lead": "Stop",
+     "text": "Delete nothing. The record helps us fix it."
+    },
+    {
+     "lead": "Tell us today",
+     "text": "[Name, phone, address]. Say what went in, which tool and when."
+    },
+    {
+     "lead": "Let us take it",
+     "text": "Security decides who else must know. Some customers need word within 72 hours."
+    },
+    {
+     "lead": "Late counts",
+     "text": "Report it even if it was last week, or you are not sure."
+    }
+   ],
+   "policy": [
+    "7.1",
+    "7.2"
+   ],
+   "notes": "It will happen to somebody in this room, and it may be me. What matters is the next hour. First, stop. Do not delete the chat. We need to see what went in, and deleting it makes that harder and looks worse. Second, tell us today. Say what went in, which tool and roughly when. Third, let us take it from there. Some of our customers have to be told within 72 hours, and that clock does not wait for a good time to bring it up. Last, late counts. If it only hits you next week, tell us next week. [Add what leadership has agreed happens to someone who reports an honest mistake.]"
+  },
+  {
+   "id": "S14",
+   "layout": "points",
+   "title": "Want a tool we do not have?",
+   "points": [
+    {
+     "lead": "Ask",
+     "text": "[Link or address]"
+    },
+    {
+     "lead": "Tell us",
+     "text": "What you want to do and what kind of information goes in."
+    },
+    {
+     "lead": "Wait for yes",
+     "text": "Trials, plug-ins and features that switch themselves on all count."
+    },
+    {
+     "lead": "Our side",
+     "text": "You get an answer within [number] working days."
+    }
+   ],
+   "policy": [
+    "2.3",
+    "9.3"
+   ],
+   "notes": "Please ask. A list that never changes is a list people go around. Tell us what you want to do with it, because the job matters more than the brand name. Sometimes we already have something that does it. Tell us what kind of information would go in, because that decides most of it. Then wait for the answer before you sign up. Free trials count, and so do plug-ins and the button that showed up this morning. We owe you an answer within the number of days on the slide, and if you do not get one, chase us. You will see this training again once a year, with new examples."
+  },
+  {
+   "id": "S15",
+   "layout": "close",
+   "title": "What to remember tomorrow morning",
+   "points": [
+    "Is this tool on the list?",
+    "What kind of information am I about to paste?",
+    "Have I checked what came back?",
+    "If something went wrong, have I told anyone today?"
+   ],
+   "policy": [
+    "2.1",
+    "3.1",
+    "4.1",
+    "7.1"
+   ],
+   "notes": "Here are the four habits again, this time as questions you can ask yourself. Is this tool on the list? What kind of information am I about to paste? Have I checked what came back? If something went wrong, have I told anyone? You will get most of it right by asking the first two. We have a few questions to finish. They are not a trap. They are the situations people really get wrong, so shout out answers and argue with each other. If you disagree with one, tell me why, because that usually means the policy needs a clearer sentence."
+  },
+  {
+   "id": "Q1",
+   "layout": "quiz",
+   "question": "A supplier sends you a price list under a nondisclosure agreement. You want AI to compare it with last year's. What comes first?",
+   "options": [
+    "Take out the supplier's name, then paste it",
+    "Check whether the tool is cleared for that kind of information",
+    "Paste it, since the prices will be public soon enough anyway",
+    "Use your personal account so it stays off company systems"
+   ],
+   "answer": 2,
+   "why": "The agreement covers the prices, not only the name. The list tells you whether that tool may hold them.",
+   "policy": [
+    "3.1",
+    "3.3"
+   ],
+   "notes": "Read the question out loud and give people a few seconds before anyone answers. Ask for a show of hands on each choice. Most of the talk will be about the first one, because taking the name out feels safe."
+  },
+  {
+   "id": "Q2",
+   "layout": "quiz",
+   "question": "AI gives you a statistic you have never seen and names a real agency as the source. What do you do?",
+   "options": [
+    "Use it, since the agency is real and the number looks about right",
+    "Ask the AI whether it is sure",
+    "Write \"according to AI\" and send it",
+    "Find it on the agency's own site or leave it out"
+   ],
+   "answer": 4,
+   "why": "A real agency's name does not make the number real. Asking the AI again gets you the same guess with more confidence.",
+   "policy": [
+    "4.1"
+   ],
+   "notes": "Give people a moment, then ask who has seen this happen. Someone usually has a story about a source that did not exist. Let them tell it, because it will do more than the slide does."
+  },
+  {
+   "id": "Q3",
+   "layout": "quiz",
+   "question": "When is it fine to turn on an AI notetaker?",
+   "options": [
+    "The tool is approved, everyone agreed and nothing Restricted will come up",
+    "The tool is approved and you will delete the recording right after you have used it",
+    "The customer turned theirs on first",
+    "It is a short meeting"
+   ],
+   "answer": 1,
+   "why": "You need all three. Deleting the recording later does not undo recording someone who never agreed.",
+   "policy": [
+    "6.2"
+   ],
+   "notes": "Ask which of the three parts people forget most often. It is usually the consent, because asking feels awkward. Offer them a line they can use: I would like to turn on notes, is everyone all right with that?"
+  },
+  {
+   "id": "Q4",
+   "layout": "quiz",
+   "question": "You realize you pasted a page marked CUI into the wrong tool yesterday. What is the best move?",
+   "options": [
+    "Delete the chat and be more careful next time",
+    "Wait and see whether anything comes of it",
+    "Report it now, even though it is a day late",
+    "Ask the AI to forget the page and confirm that it did"
+   ],
+   "answer": 3,
+   "why": "Late is far better than never, and some deadlines are only 72 hours. Leave the chat alone so we can see what went in.",
+   "policy": [
+    "7.1",
+    "7.2"
+   ],
+   "notes": "This is the most important question of the five, so slow down here. Someone will ask what happens to the person who reports. [Answer with what leadership has agreed to, and nothing more.]"
+  },
+  {
+   "id": "Q5",
+   "layout": "quiz",
+   "question": "The software you use every day adds an AI button overnight. Can you use it for company work?",
+   "options": [
+    "Yes, because we already approved the software",
+    "Not until you have asked and it is on the list",
+    "Yes, as long as you only use it for Internal information",
+    "Only in the personal version"
+   ],
+   "answer": 2,
+   "why": "The new button may send our words somewhere the old software never did. Ask first, and you may be the reason it gets approved.",
+   "policy": [
+    "2.3"
+   ],
+   "notes": "People split on this one because the software really was approved. That is the point. The approval covered what it did on the day we looked at it, and the button does something new."
+  }
+ ]
+}
