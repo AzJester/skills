@@ -374,6 +374,12 @@ Each brand skill carries its own colors, fonts, logos and layout rules. Install 
 | [mcbranding](skills/mcbranding/) | A high-contrast consulting look: deep blue on white, serif headlines, and numbered exhibits whose titles state the finding. |
 | [ai-image-prompt-builder](skills/ai-image-prompt-builder/) | Turn a rough picture idea into a detailed prompt for an image generator, using seven elements. |
 
+### 3D & video
+
+| Skill | Description |
+|-------|-------------|
+| [sketch-to-3d](skills/sketch-to-3d/) | Turn a 3D model into a marker sketch that draws itself on, then wipes to the real render. Makes a video at any size, with a see-through version for editing over footage, or a live version for a website. Opens GLB, OBJ, STL, FBX and other mesh files, STEP parts after a short conversion, and objects written in three.js. Needs Node 18 and ffmpeg; its setup script installs the rest once. |
+
 ### Technical publishing
 
 | Skill | Description |
@@ -390,7 +396,7 @@ Each brand skill carries its own colors, fonts, logos and layout rules. Install 
 
 Most skills here are vendored from their upstream repositories, each redistributed under the MIT License (a copy is included in every skill directory). Skills written for this repository are listed under [Original skills](#original-skills) and carry no third-party license. Skills copied from the owner's Claude account are covered under [Account skills](#account-skills).
 
-One repo-wide edit is applied on top of every vendored copy: British spellings in prose are converted to US English, so the whole collection reads in one dialect. Nothing else is touched — no logic, no structure, no code identifiers, and no data files, since font names, icon names, CSS keywords and lookup keys are not prose. The 17 vendored skills this affected are named in the sections below; every other vendored skill was already US English and remains byte-identical to upstream.
+One repo-wide edit is applied on top of every vendored copy: British spellings in prose are converted to US English, so the whole collection reads in one dialect. Nothing else is touched — no logic, no structure, no code identifiers, and no data files, since font names, icon names, CSS keywords and lookup keys are not prose. The 18 vendored skills this affected are named in the sections below; every other vendored skill was already US English and remains byte-identical to upstream. One of the 18, `sketch-to-3d`, was also extended, and [its section](#dannystuartsketch-to-3d) says how.
 
 ### ddunnock/claude-plugins
 
@@ -530,6 +536,18 @@ These copies differ from the account versions:
 - `murder-board`: no longer on the account. Rebuilt from the chat that wrote it.
 - `deep-research-analyst`: the description no longer points to two skills that are not in this repository, and one word moved to US spelling.
 - `astrion-2026-brand` and `brand-check`: one plugin on the account, split here into two folders. The plugin's README and manifest sit with the first.
+
+### dannystuart/sketch-to-3d
+
+[sketch-to-3d](skills/sketch-to-3d/) comes from [dannystuart/sketch-to-3d](https://github.com/dannystuart/sketch-to-3d) at commit [`7c471f0`](https://github.com/dannystuart/sketch-to-3d/tree/7c471f0a7ec0d88ec7037985774c2dbe4e400078) (version 1.0.0), MIT licensed, Copyright (c) 2026 sketch-to-3d contributors. The boombox model in its test cases is from [Poly Haven](https://polyhaven.com), released as CC0.
+
+Unlike the other vendored skills, this copy is extended, and is numbered 1.1.0. The drawing itself is the author's and is unchanged. Most of the work went into where it runs: a setup script keeps the tools in the user's cache folder, any installed Chrome, Edge or Chromium will do, an interrupted render resumes, and the web preview is a single file that opens anywhere. It also draws in the user's own colors, and fixes colors that shifted in the video, a see-through version that turned solid on colored paper, and OBJ files that lost their colors. The [skill's README](skills/sketch-to-3d/README.md#what-changed-from-the-original) has the full list.
+
+Also modified: the US English spelling conversion described above, in the instructions, the test cases and code comments. A fourth test case, for a STEP part, was added.
+
+Omitted from the copy: the upstream demo site (`site/`), its preview image (`docs/`), `.github/`, and `pnpm-lock.yaml`, which an npm lock file replaces.
+
+Verified at vendoring time, on Linux only: 381 frames drawn by both versions in the same browser match to the pixel; 19 test files covering every listed format open; and setup, a video and a web page work on Node 18, 20, 22 and 24. The Windows and Mac paths have not been run.
 
 ### ieee-publishing
 

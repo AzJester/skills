@@ -38,6 +38,7 @@ Read `README.md` for the current list before answering — it is maintained alon
 | Find out why something failed | Root cause & quality analysis (RCCA) | `rcca-master` routes the eight; use after the incident is closed, not during |
 | Secure a design | Operations & security | `threat-modeling` |
 | Draw a picture of a system | Architecture diagrams | `diagram-picker` if unsure what to draw; `architecture-diagrams` to render |
+| Show a 3D model or CAD part as a sketch that draws itself | 3D & video | `sketch-to-3d`; it draws an object, where the diagram skills draw a system |
 | Design or fix an interface | UI & UX | `ui-ux-pro-max`; `vercel-react-best-practices` for React performance |
 | Research a question a decision depends on | Documentation, research & tooling | `deep-research-analyst`; `research-referee` when only peer-reviewed work counts |
 | Write documentation | Documentation, research & tooling | `documentation-architect` |

@@ -1,0 +1,16 @@
+{
+  "name": "sketch-to-3d",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Marker-sketch draw-on for any three.js object: video and web output.",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "esbuild": "0.28.1",
+    "playwright": "1.58.2",
+    "three": "0.186.1"
+  }
+}
